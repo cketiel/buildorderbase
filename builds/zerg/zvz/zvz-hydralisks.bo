@@ -1,0 +1,142 @@
+BuildOrderStudio build-order 1
+origin = scratch
+title = Hydralisks
+race = Zerg
+matchup = ZvZ
+id = zvz-hydralisks
+type = balanced
+difficulty = advanced
+era = modern
+map-strong = Fighting Spirit
+map-strong = Heartbeat
+map-weak = Colosseum
+map-weak = Circuit Breakers
+map-weak = Destination
+reference = https://www.youtube.com/watch?v=PMhpJ5bXrrQ | eOnzErg: 2 base Hydralisks with Plague
+reference = https://liquipedia.net/starcraft/Hydralisks_(vs._Zerg) | Liquipedia
+timing = estimated
+source = BuildOrderBase
+contributor = Build Order Studio | first version | 2026-12-05 | https://github.com/cketiel/buildorderstudio
+
+[steps]
+# time  frame  supply  item  | note
+0:00    0      4/9     Drone
+0:09    223    5/9     Drone
+0:17    408    6/9     Drone
+0:23    567    7/9     Drone
+0:29    706    8/9     Drone
+0:43    1026   9/9     Overlord
+1:08    1626   9/17    Drone
+1:11    1710   10/17   Drone
+1:26    2052   11/17   Drone
+1:26    2052   12/17   Spawning Pool
+1:26    2052   11/17   Extractor
+1:46    2542   10/17   Hatchery  | Natural, at 11
+2:16    3252   9/17    Zergling @done(Spawning Pool)
+2:16    3252   10/17   Zergling @done(Spawning Pool)
+2:16    3252   11/17   Zergling @done(Spawning Pool)
+2:30    3578   12/17   Metabolic Boost @gas(100)  | Drones off gas
+2:31    3597   12/17   Drone
+2:45    3936   13/17   Drone
+2:59    4278   14/17   Drone
+3:17    4698   15/18   Hatchery  | Third, natural or main
+3:26    4906   14/18   Creep Colony  | Optional
+3:38    5206   13/18   Sunken Colony
+3:39    5224   13/18   Drone
+3:45    5363   14/18   Drone
+3:50    5486   15/18   Drone
+3:55    5598   16/18   Drone
+3:59    5699   17/18   Drone
+4:32    6498   18/19   Drone
+4:32    6498   19/19   Overlord
+4:58    7098   19/27   Drone
+4:58    7098   20/27   Drone
+4:58    7098   21/27   Drone
+4:58    7098   22/27   Drone
+4:58    7098   23/27   Drone
+4:58    7098   24/27   Drone
+4:58    7098   25/27   Drone
+5:01    7182   26/27   Drone
+5:01    7182   27/27   Hatchery  | Fourth
+5:04    7256   26/27   Evolution Chamber  | Just before his Spire finishes
+5:17    7556   25/27   Creep Colony @pct(50 Evolution Chamber)
+5:17    7556   24/27   Creep Colony
+5:29    7856   23/27   Spore Colony @done(Evolution Chamber)
+5:29    7856   23/27   Spore Colony
+5:29    7856   23/27   Zerg Carapace 1
+6:53    9856   23/28   Hydralisk Den @pct(50 Zerg Carapace 1)
+6:53    9856   22/28   Extractor
+7:27    10656  21/28   Lair @pct(70 Zerg Carapace 1)
+7:27    10656  21/28   Muscular Augments @done(Hydralisk Den)
+7:27    10656  21/28   Grooved Spines
+7:27    10656  21/28   Hydralisk
+7:27    10656  22/28   Hydralisk
+7:27    10656  23/28   Hydralisk
+7:27    10656  24/28   Hydralisk
+7:27    10656  25/28   Hydralisk
+7:27    10656  26/28   Hydralisk
+7:27    10656  27/28   Evolution Chamber
+7:52    11256  26/28   Zerg Missile Attacks 1 @done(Evolution Chamber)
+8:30    12156  26/28   Lurker Aspect @done(Lair)
+8:30    12156  26/28   Hydralisk
+8:30    12156  27/28   Hydralisk
+8:30    12156  28/28   Overlord
+8:55    12756  28/36   Hydralisk
+8:55    12756  29/36   Hydralisk
+8:55    12756  30/36   Hydralisk
+8:55    12756  31/36   Hydralisk
+8:55    12756  32/36   Hydralisk
+8:57    12804  33/36   Hydralisk
+9:02    12920  34/36   Hydralisk
+9:07    13036  35/36   Hydralisk
+9:07    13036  36/36   Overlord
+9:32    13636  36/44   Hydralisk
+9:32    13636  37/44   Hydralisk
+9:46    13956  38/44   Lurker
+9:56    14193  39/44   Lurker  | Out with four groups and two Lurkers
+9:56    14193  40/44   Hatchery  | Third base
+
+[variation 1 "Early mass Hydralisks" from 39]
+trigger = | Over two minutes sooner, no Lair or Lurkers
+5:04    7256   26/27   Evolution Chamber
+5:17    7556   25/27   Creep Colony @pct(50 Evolution Chamber)
+5:17    7556   24/27   Creep Colony
+5:29    7856   23/27   Spore Colony @done(Evolution Chamber)
+5:29    7856   23/27   Spore Colony
+5:29    7856   23/27   Zerg Missile Attacks 1
+5:29    7856   23/27   Hydralisk Den
+5:55    8456   22/27   Extractor @done(Hydralisk Den)
+5:55    8456   21/27   Muscular Augments
+5:55    8456   21/27   Grooved Spines
+5:55    8456   21/27   Drone
+5:55    8456   22/27   Drone
+5:56    8498   23/27   Drone
+5:59    8560   24/27   Drone
+6:01    8618   25/27   Drone
+6:04    8674   26/27   Drone
+6:17    8982   27/28   Drone
+6:17    8982   28/28   Overlord
+6:42    9582   28/36   Drone
+6:42    9582   29/36   Drone
+6:42    9582   30/36   Drone
+6:42    9582   31/36   Drone
+6:42    9582   32/36   Hydralisk
+6:42    9582   33/36   Hydralisk
+6:42    9582   34/36   Hydralisk
+6:42    9582   35/36   Hydralisk
+6:42    9586   36/36   Overlord
+7:07    10186  36/44   Hydralisk
+7:07    10186  37/44   Hydralisk
+7:07    10186  38/44   Hydralisk
+7:07    10186  39/44   Hydralisk
+7:07    10186  40/44   Hydralisk
+7:07    10186  41/44   Hydralisk
+7:11    10266  42/44   Hydralisk
+7:11    10270  43/44   Hydralisk
+7:14    10350  44/44   Overlord
+7:39    10950  44/52   Hydralisk  | Out with about three groups
+7:39    10950  45/52   Hydralisk
+7:39    10950  46/52   Hydralisk
+7:39    10950  47/52   Hydralisk
+7:39    10950  48/52   Hydralisk
+7:39    10950  49/52   Hydralisk

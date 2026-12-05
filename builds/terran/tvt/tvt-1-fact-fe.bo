@@ -1,0 +1,60 @@
+BuildOrderStudio build-order 1
+origin = scratch
+title = 1 Fact FE
+race = Terran
+matchup = TvT
+id = tvt-1-fact-fe
+type = balanced
+difficulty = beginner
+era = modern
+reference = https://www.youtube.com/watch?v=hRwUzRpc8mE | Fighting Spirit, Flash, 2017: tutorial with English subtitles
+reference = https://www.youtube.com/watch?v=x-jSmbjxk88 | Fighting Spirit, Flash vs Sea, 2016: first person
+reference = https://www.youtube.com/watch?v=WFn2wNwP14g | Eclipse, Rush, 2021: into 3 Fact Vulture, with English subtitles
+reference = https://liquipedia.net/starcraft/1_Fact_FE_(vs._Terran) | Liquipedia
+timing = estimated
+source = BuildOrderBase
+contributor = Build Order Studio | first version | 2026-12-05 | https://github.com/cketiel/buildorderstudio
+
+[steps]
+# time  frame  supply  item  | note
+0:00    0      4/10    SCV
+0:12    300    5/10    SCV
+0:25    600    6/10    SCV
+0:37    900    7/10    SCV
+0:50    1200   8/10    SCV
+0:50    1200   9/10    Supply Depot
+1:03    1500   9/10    SCV
+1:15    1800   10/18   SCV
+1:28    2100   11/18   SCV
+1:28    2100   12/18   Barracks
+1:28    2100   12/18   Refinery
+1:40    2400   12/18   SCV
+1:53    2700   13/18   SCV  | Scout
+2:06    3000   14/18   SCV
+2:18    3300   15/18   SCV
+2:18    3300   16/18   Supply Depot
+2:32    3626   16/18   Factory
+2:32    3626   16/18   Marine @done(Barracks)  | Zero to three, then lift the Barracks to scout
+2:32    3626   17/18   SCV
+2:44    3926   18/26   SCV
+2:57    4226   19/26   SCV
+2:57    4226   20/26   Command Center
+3:22    4826   20/26   Vulture @done(Factory)
+3:22    4826   22/26   SCV
+3:22    4826   23/26   Supply Depot
+3:35    5126   23/26   SCV
+3:41    5276   24/26   Vulture
+3:41    5276   26/26   Machine Shop
+4:06    5876   26/34   Spider Mines @done(Machine Shop)
+
+[variation 1 "Tank first" from 19]
+trigger = | Fact Port or 2 Fact feared: CC on the high ground
+3:22    4826   17/26   Machine Shop @done(Factory)
+3:22    4826   17/26   SCV
+3:35    5126   18/26   SCV
+3:47    5426   19/26   SCV
+3:47    5426   20/26   Command Center  | On the high ground
+3:47    5426   20/26   Siege Tank @done(Machine Shop)
+4:00    5726   22/26   SCV
+4:00    5726   23/26   Supply Depot
+4:00    5726   23/26   Armory  | Goliaths against aggression

@@ -1,0 +1,119 @@
+BuildOrderStudio build-order 1
+origin = scratch
+title = 9 Gas 10 Pool
+race = Zerg
+matchup = ZvZ
+id = zvz-9-gas-10-pool
+type = balanced
+difficulty = advanced
+era = both
+counters-soft = zvz-overpool
+counters-soft = zvz-9-gas-9-pool
+reference = https://www.youtube.com/watch?v=Yu1L9Rfw0pw | EffOrt vs Nal_rA, Rush Hour 3: against 12 Hatch
+reference = https://tl.net/tlpd/games/10673_Calm_vs_EffOrt/vod | EffOrt vs Calm, Destination: against 12 Pool
+reference = https://tl.net/tlpd/games/10574_FireFist_vs_July/vod | FireFist vs July, Destination: against 9 Pool
+reference = https://liquipedia.net/starcraft/9_Gas,_10_Pool_(vs._Zerg) | Liquipedia
+timing = estimated
+source = BuildOrderBase
+contributor = Build Order Studio | first version | 2026-12-05 | https://github.com/cketiel/buildorderstudio
+
+[steps]
+# time  frame  supply  item  | note
+0:00    0      4/9     Drone
+0:09    223    5/9     Drone
+0:17    408    6/9     Drone
+0:23    567    7/9     Drone
+0:29    706    8/9     Drone
+0:43    1026   9/9     Overlord
+0:45    1076   9/9     Extractor @min(50)
+0:57    1368   8/9     Drone
+1:11    1710   9/17    Drone
+1:19    1904   10/17   Spawning Pool
+1:27    2089   9/17    Drone
+1:40    2394   10/17   Drone
+1:54    2736   11/17   Drone
+2:10    3104   12/17   Lair @gas(100)  | Larvae saved
+2:29    3553   12/17   Hatchery  | At 14; delayed against 9 Pool
+3:13    4604   11/17   Spire @done(Lair)
+3:13    4604   10/17   Drone
+3:13    4604   11/17   Drone
+3:13    4604   12/17   Drone
+3:27    4946   13/17   Drone
+3:42    5288   14/17   Drone
+3:44    5353   15/18   Drone
+3:56    5630   16/18   Drone
+3:59    5695   17/18   Overlord
+4:10    5972   17/18   Overlord  | One if a Zergling fight is planned
+4:28    6404   17/26   Mutalisk @done(Spire)  | Some Scourge if minerals allow
+4:28    6404   19/26   Mutalisk @done(Spire)
+4:44    6769   21/34   Mutalisk @done(Spire)
+5:23    7695   23/34   Mutalisk @done(Spire)
+6:02    8621   25/34   Mutalisk @done(Spire)
+6:40    9547   27/34   Mutalisk @done(Spire)
+
+[variation 1 "vs 9 Pool" from 14]
+trigger = | Six Zerglings may break the ramp
+2:09    3078   12/17   Drone  | At 12
+2:09    3078   13/17   Creep Colony
+2:21    3378   12/17   Sunken Colony
+2:21    3378   12/17   Lair @gas(100)
+2:23    3420   12/17   Zergling @done(Spawning Pool)
+2:38    3762   13/17   Zergling @done(Spawning Pool)
+3:24    4878   14/17   Spire @done(Lair)
+
+[variation-opponent 1]
+0:00    0      4/9     Drone
+0:09    223    5/9     Drone
+0:17    408    6/9     Drone
+0:23    567    7/9     Drone
+0:29    706    8/9     Drone
+0:50    1200   9/9     Spawning Pool
+0:56    1338   8/9     Extractor
+1:09    1656   7/9     Overlord
+1:16    1815   7/9     Drone
+1:22    1963   8/9     Drone
+1:40    2400   9/17    Zergling @done(Spawning Pool)
+1:40    2400   10/17   Zergling @done(Spawning Pool)
+1:54    2736   11/17   Zergling @done(Spawning Pool)
+2:01    2889   12/17   Metabolic Boost @gas(100)
+2:09    3078   12/17   Zergling
+2:23    3420   13/17   Zergling
+2:38    3762   14/17   Zergling
+
+[variation 2 "vs 12 Pool or 12 Hatch" from 14]
+trigger = | He expands fast
+2:10    3104   12/17   Lair @gas(100)
+2:29    3553   12/17   Hatchery
+2:40    3831   11/17   Metabolic Boost @gas(100)
+2:46    3969   11/17   Zergling @done(Spawning Pool)  | Only Zerglings until the Spire is at 150-200 hp
+2:52    4108   12/17   Zergling @done(Spawning Pool)
+2:58    4247   13/17   Zergling @done(Spawning Pool)
+3:04    4386   14/17   Zergling
+3:15    4653   15/17   Zergling
+3:29    4995   16/17   Zergling
+3:39    5219   17/17   Spire @done(Lair)
+3:52    5537   16/18   Overlord
+4:54    7019   16/26   Mutalisk @done(Spire)
+4:54    7019   18/26   Mutalisk @done(Spire)
+5:23    7695   20/26   Mutalisk @done(Spire)
+6:02    8621   22/26   Mutalisk @done(Spire)
+6:40    9547   24/26   Mutalisk @done(Spire)
+6:40    9547   26/26   Overlord
+7:19    10473  26/34   Mutalisk @done(Spire)
+
+[variation-opponent 2]
+0:00    0      4/9     Drone
+0:09    223    5/9     Drone
+0:17    408    6/9     Drone
+0:23    567    7/9     Drone
+0:29    706    8/9     Drone
+0:43    1026   9/9     Overlord
+1:08    1626   9/17    Drone
+1:11    1710   10/17   Drone
+1:26    2052   11/17   Drone
+1:26    2052   12/17   Spawning Pool
+1:26    2052   11/17   Extractor
+1:46    2542   10/17   Hatchery  | Natural
+2:16    3252   9/17    Zergling @done(Spawning Pool)
+2:16    3252   10/17   Zergling @done(Spawning Pool)
+2:16    3252   11/17   Zergling @done(Spawning Pool)

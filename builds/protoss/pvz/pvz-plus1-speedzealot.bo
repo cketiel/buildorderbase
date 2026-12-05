@@ -1,0 +1,114 @@
+BuildOrderStudio build-order 1
+origin = scratch
+title = +1 Speedzealot
+race = Protoss
+matchup = PvZ
+id = pvz-plus1-speedzealot
+type = aggressive
+difficulty = intermediate
+era = classic
+parent = pvz-forge-fe
+map-strong = Python
+map-strong = Longinus
+map-strong = Tau Cross
+map-strong = Circuit Breakers
+map-strong = Outsider
+reference = https://tl.net/tlpd/games/19728_Calm_vs_JangBi/vod | Proleague 08-09, Colosseum II, JangBi vs Calm: double Stargate
+reference = https://liquipedia.net/starcraft/%2B1_Speedzealot_(vs_Zerg) | Liquipedia
+timing = estimated
+source = BuildOrderBase
+contributor = Build Order Studio | first version | 2026-12-05 | https://github.com/cketiel/buildorderstudio
+
+[steps]
+# time  frame  supply  item  | note
+0:00    0      4/9     Probe
+0:12    300    5/9     Probe
+0:25    600    6/9     Probe
+0:37    900    7/9     Probe
+0:38    920    8/9     Pylon  | Natural
+0:50    1200   8/9     Probe
+1:03    1500   9/17    Probe
+1:05    1562   10/17   Forge
+1:15    1800   10/17   Probe
+1:28    2100   11/17   Probe
+1:40    2400   12/17   Probe
+1:53    2700   13/17   Probe
+1:53    2711   14/17   Nexus
+2:03    2949   14/17   Photon Cannon
+2:07    3028   14/17   Probe
+2:19    3328   15/17   Probe
+2:19    3328   16/17   Gateway  | Natural
+2:25    3464   16/17   Assimilator  | Main
+3:09    4511   16/26   Zealot @done(Nexus)
+3:09    4511   18/26   Probe
+3:09    4511   19/26   Probe
+3:22    4811   20/26   Probe
+3:22    4811   21/26   Cybernetics Core
+3:29    4990   21/26   Protoss Ground Weapons 1 @gas(100)
+3:29    4990   21/26   Probe
+3:34    5111   22/26   Probe
+3:42    5290   23/26   Probe
+3:42    5290   24/26   Pylon  | Main
+3:47    5411   24/26   Probe
+3:54    5590   25/26   Probe
+4:01    5740   26/34   Probe
+4:08    5916   27/34   Citadel of Adun
+4:08    5916   27/34   Gateway
+4:08    5916   27/34   Gateway
+5:06    7305   27/34   Leg Enhancements @done(Citadel of Adun)
+5:06    7305   27/34   Assimilator  | Natural
+5:06    7305   27/34   Zealot  | Without pause
+5:06    7305   29/34   Zealot
+5:06    7305   31/34   Zealot
+5:06    7305   33/34   Pylon
+5:32    7905   33/42   Zealot
+5:32    7905   35/42   Zealot
+5:32    7905   37/42   Zealot
+6:26    9205   39/42   Zealot @pct(95 Leg Enhancements)  | Move out
+6:26    9205   41/42   Templar Archives
+
+[variation 1 "Expand" from 44]
+trigger = | The attack did enough
+6:26    9205   39/42   Zealot @pct(95 Leg Enhancements)  | Move out
+6:26    9205   41/42   Templar Archives @gas(200)
+6:26    9205   41/42   Pylon
+7:04    10105  41/50   Dark Templar @done(Templar Archives)
+7:04    10105  43/50   High Templar
+7:16    10383  45/50   High Templar
+7:16    10383  47/50   Gateway
+7:16    10383  47/50   Gateway
+7:54    11309  47/50   Psionic Storm @done(High Templar)
+8:04    11541  47/50   Dragoon
+8:04    11541  49/50   Pylon
+8:23    11991  49/58   Dragoon
+8:24    12004  51/58   Dragoon
+8:33    12235  53/58   Dragoon
+8:43    12466  55/58   Dragoon
+8:43    12466  57/58   Nexus  | Third
+8:43    12466  57/58   Gateway
+8:43    12466  57/58   Gateway
+8:43    12466  57/58   Gateway
+9:22    13392  57/58   Robotics Facility
+9:41    13855  57/58   Observatory
+
+[variation 1.1 "Lurkers are out" from 59]
+trigger = | Lurkers answer the Zealots
+9:22    13392  57/58   Robotics Facility
+9:41    13855  57/58   Observatory
+10:12   14592  57/58   Observer
+10:12   14592  58/58   Nexus  | Third, a little later
+10:12   14592  58/58   Gateway
+10:12   14592  58/58   Gateway
+10:12   14592  58/58   Gateway
+
+[variation 2 "Air superiority" from 44]
+trigger = | Jangbi variation; Zerg without Mutalisks
+6:26    9205   39/42   Zealot @pct(95 Leg Enhancements)  | Move out
+6:26    9205   41/42   Stargate @gas(300)
+6:26    9205   41/42   Stargate
+6:56    9920   41/42   Templar Archives @gas(200)
+6:56    9920   41/42   Pylon
+7:34    10820  41/50   Dark Templar @done(Templar Archives)
+7:35    10846  43/50   Corsair
+7:54    11309  45/50   Corsair
+8:14    11772  47/50   Corsair  | Without pause

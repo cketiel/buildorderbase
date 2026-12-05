@@ -1,0 +1,163 @@
+BuildOrderStudio build-order 1
+origin = scratch
+title = 1 Rax FE
+race = Terran
+matchup = TvZ
+id = tvz-1-rax-fe
+type = economic
+difficulty = beginner
+era = both
+counters-soft = zvt-3-hatch-muta
+reference = https://tl.net/tlpd/games/34970_Calm_vs_Flash/vod | Flash vs Calm, Eye of the Storm: aggressive 3 Rax tech vs economic 2 Hatch
+reference = https://tl.net/tlpd/games/30573_Flash_vs_Kwanro | Flash vs Kwanro, Fighting Spirit: Muta defence and 2 Rax tech timing
+reference = https://tl.net/tlpd/games/34843_Flash_vs_Jaedong | Flash vs Jaedong, Fighting Spirit: delaying the third vs 3 Hatch Muta
+reference = https://tl.net/tlpd/games/11189_Flash_vs_Jaedong | Flash vs Jaedong: SK Terran vs 2 Hatch Muta
+reference = https://liquipedia.net/starcraft/1_Rax_FE_(vs._Zerg) | Liquipedia
+timing = estimated
+source = BuildOrderBase
+contributor = Build Order Studio | first version | 2026-12-05 | https://github.com/cketiel/buildorderstudio
+
+[steps]
+# time  frame  supply  item  | note
+0:00    0      4/10    SCV
+0:12    300    5/10    SCV
+0:25    600    6/10    SCV
+0:37    900    7/10    SCV
+0:50    1200   8/10    SCV
+0:50    1200   9/10    Supply Depot
+1:03    1500   9/10    SCV
+1:15    1800   10/18   SCV
+1:15    1800   11/18   Barracks  | Scout
+1:28    2100   11/18   SCV
+1:40    2400   12/18   SCV
+1:53    2700   13/18   SCV
+2:06    3000   14/18   SCV
+2:06    3000   15/18   Command Center  | Natural, at 15-18
+2:06    3000   15/18   Marine @done(Barracks)
+2:07    3026   16/18   Supply Depot
+2:21    3360   16/18   Marine
+2:21    3360   17/18   SCV
+2:33    3660   18/26   SCV
+2:46    3960   19/26   SCV
+2:46    3960   20/26   Barracks
+2:46    3960   20/26   Refinery
+2:46    3960   20/26   Academy
+2:49    4027   20/26   Engineering Bay
+3:26    4927   20/36   Missile Turret @done(Engineering Bay)
+3:50    5486   20/36   Factory
+
+[variation 1 "vs 12 Hatch: CC at 15" from 10]
+trigger = | Hatchery first scouted
+1:28    2100   11/18   SCV
+1:40    2400   12/18   SCV
+1:53    2700   13/18   SCV
+2:06    3000   14/18   SCV
+2:06    3000   15/18   Command Center  | No Marine before the second Depot
+2:06    3000   15/18   Supply Depot
+2:07    3026   15/18   Marine @done(Barracks)
+
+[variation-opponent 1]
+0:00    0      4/9     Drone
+0:09    223    5/9     Drone
+0:17    408    6/9     Drone
+0:23    567    7/9     Drone
+0:29    706    8/9     Drone
+0:43    1026   9/9     Overlord
+1:08    1626   9/17    Drone
+1:11    1710   10/17   Drone
+1:26    2052   11/17   Drone
+1:26    2052   12/17   Hatchery  | Natural
+1:40    2396   11/17   Spawning Pool
+1:45    2507   10/17   Drone
+1:49    2608   11/17   Extractor
+
+[variation 2 "vs 9 Pool: CC in the main" from 10]
+trigger = | Early Zerglings coming
+2:06    3000   11/18   Marine @done(Barracks)  | Two or three SCVs on the ramp
+2:21    3360   12/18   Marine
+2:21    3360   13/18   Command Center  | In the main, floated later
+2:21    3360   13/18   Supply Depot
+2:36    3720   13/18   Marine
+
+[variation-opponent 2]
+0:00    0      4/9     Drone
+0:09    223    5/9     Drone
+0:17    408    6/9     Drone
+0:23    567    7/9     Drone
+0:29    706    8/9     Drone
+0:50    1200   9/9     Spawning Pool
+0:56    1338   8/9     Drone
+1:06    1585   9/9     Overlord
+1:40    2400   9/17    Zergling @done(Spawning Pool)
+1:40    2400   10/17   Zergling @done(Spawning Pool)
+1:40    2400   11/17   Zergling @done(Spawning Pool)
+1:53    2697   12/17   Hatchery
+
+[variation 3 "2 Rax Tech (Flash)" from 10]
+trigger = | Against 2 Hatch; +1 when the Mutalisks arrive
+1:28    2100   11/18   SCV
+1:40    2400   12/18   SCV
+1:53    2700   13/18   SCV
+2:06    3000   14/18   SCV
+2:06    3000   15/18   Command Center
+2:06    3000   15/18   Marine @done(Barracks)
+2:07    3026   16/18   Supply Depot
+2:18    3300   16/18   SCV
+2:31    3600   17/18   SCV
+2:43    3900   18/26   SCV
+2:56    4200   19/26   SCV
+3:09    4500   20/26   SCV
+3:21    4800   21/36   SCV
+3:21    4800   22/36   Barracks
+3:21    4800   22/36   Refinery
+3:46    5400   22/36   Engineering Bay @done(Refinery)
+4:25    6326   22/36   Terran Infantry Weapons 1 @done(Engineering Bay)
+4:25    6326   22/36   Academy
+5:16    7526   22/36   Stim Packs @done(Academy)
+5:43    8178   22/36   Factory
+6:33    9378   22/36   Starport
+6:33    9378   22/36   Barracks
+6:33    9378   22/36   Barracks
+
+[variation 4 "3 Rax Tech" from 10]
+trigger = | Delay his third gas; handles some Zerglings
+1:28    2100   11/18   SCV
+1:40    2400   12/18   SCV
+1:53    2700   13/18   SCV
+2:06    3000   14/18   SCV
+2:06    3000   15/18   Command Center
+2:06    3000   15/18   Marine @done(Barracks)
+2:07    3026   16/18   Supply Depot
+2:13    3175   16/18   Refinery
+2:22    3397   16/18   Academy
+2:31    3619   16/18   Barracks
+2:42    3858   16/26   Barracks
+3:17    4701   16/26   Factory  | Tanks as soon as possible
+4:07    5901   16/36   Machine Shop @done(Factory)
+4:07    5901   16/36   Engineering Bay
+4:15    6090   16/36   Starport
+5:14    7479   16/36   Science Facility @done(Starport)
+5:14    7479   16/36   Engineering Bay
+
+[variation 5 "4 Rax Tech" from 10]
+trigger = | Constant pressure, into a timing or SK Terran
+1:28    2100   11/18   SCV
+1:40    2400   12/18   SCV
+1:53    2700   13/18   SCV
+2:06    3000   14/18   SCV
+2:06    3000   15/18   Command Center
+2:06    3000   15/18   Marine @done(Barracks)
+2:07    3026   16/18   Supply Depot
+2:16    3249   16/18   Barracks
+2:22    3397   16/18   Refinery
+2:30    3582   16/18   Engineering Bay
+2:39    3804   16/26   Academy
+3:08    4482   16/26   Missile Turret @done(Engineering Bay)
+3:08    4482   16/26   Barracks
+3:08    4482   16/26   Barracks
+3:26    4923   16/36   Factory
+4:17    6123   16/36   Starport
+5:01    7173   16/36   Control Tower @done(Starport)
+5:26    7773   16/36   Dropship @done(Control Tower)  | As soon as possible
+6:02    8627   18/36   Science Facility
+6:02    8627   18/36   Engineering Bay

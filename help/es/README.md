@@ -1,4 +1,4 @@
-# Ayuda de BuildBase
+# Ayuda de Build Order Studio
 
 > En redacción. Los textos todavía no están publicados.
 

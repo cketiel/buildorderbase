@@ -1,0 +1,94 @@
+BuildOrderStudio build-order 1
+origin = scratch
+title = Overpool
+race = Zerg
+matchup = ZvZ
+id = zvz-overpool
+type = balanced
+difficulty = intermediate
+era = both
+counters = zvz-12-hatch
+counters = zvz-5-pool
+counters-soft = zvz-9-pool
+map-strong = Othello
+map-strong = Python
+map-strong = Blue Storm
+map-weak = Andromeda
+reference = https://liquipedia.net/starcraft/Overpool_(vs._Zerg) | Liquipedia
+timing = estimated
+source = BuildOrderBase
+contributor = Build Order Studio | first version | 2026-12-05 | https://github.com/cketiel/buildorderstudio
+
+[steps]
+# time  frame  supply  item  | note
+0:00    0      4/9     Drone
+0:09    223    5/9     Drone
+0:17    408    6/9     Drone
+0:23    567    7/9     Drone
+0:29    706    8/9     Drone
+0:43    1026   9/9     Overlord
+1:00    1447   9/9     Spawning Pool  | Placement shields a future Sunken
+1:06    1585   8/9     Extractor
+1:13    1744   7/17    Drone
+1:19    1883   8/17    Drone
+1:26    2052   9/17    Drone
+1:51    2647   10/17   Zergling @done(Spawning Pool)  | Six if unscouted
+1:54    2736   11/17   Zergling @done(Spawning Pool)
+2:09    3078   12/17   Zergling @done(Spawning Pool)
+2:23    3420   13/17   Zergling  | 13-17: Zerglings
+2:38    3762   14/17   Zergling
+2:52    4104   15/17   Zergling
+2:52    4104   16/17   Metabolic Boost @gas(100)
+2:52    4104   16/17   Lair @gas(100)
+3:06    4446   16/17   Overlord  | At 18
+3:55    5604   16/25   Spire @done(Lair)
+3:55    5604   15/25   Creep Colony  | Optional, when his Zerglings outnumber yours
+5:10    7404   14/25   Mutalisk @done(Spire)
+5:10    7404   16/25   Mutalisk @done(Spire)
+5:44    8204   18/25   Mutalisk @done(Spire)
+5:44    8204   20/25   Hatchery @min(300)  | Natural
+
+[variation 1 "Drones and Sunken (vs 9 Pool)" from 15]
+trigger = | 9 Pool confirmed, or Blue Storm
+2:09    3078   13/17   Creep Colony  | When his Zerglings outnumber yours
+2:23    3420   12/17   Drone
+2:38    3762   13/17   Drone
+2:52    4104   14/17   Drone
+3:06    4446   15/17   Drone
+3:21    4788   16/17   Drone
+3:21    4788   17/17   Lair @gas(100)
+3:21    4788   17/17   Sunken Colony  | When he moves out
+4:24    6288   17/17   Spire @done(Lair)
+4:24    6288   16/17   Overlord
+5:39    8088   16/25   Mutalisk @done(Spire)
+5:39    8088   18/25   Mutalisk @done(Spire)
+5:39    8088   20/25   Mutalisk @done(Spire)
+5:39    8088   22/25   Hatchery @min(300)  | In the main
+
+[variation-opponent 1]
+0:00    0      4/9     Drone
+0:09    223    5/9     Drone
+0:17    408    6/9     Drone
+0:23    567    7/9     Drone
+0:29    706    8/9     Drone
+0:50    1200   9/9     Spawning Pool
+0:56    1338   8/9     Extractor
+1:09    1656   7/9     Overlord
+1:16    1815   7/9     Drone
+1:22    1963   8/9     Drone
+1:40    2400   9/17    Zergling @done(Spawning Pool)
+1:40    2400   10/17   Zergling @done(Spawning Pool)
+1:54    2736   11/17   Zergling @done(Spawning Pool)
+2:01    2889   12/17   Metabolic Boost @gas(100)
+2:09    3078   12/17   Zergling
+2:23    3420   13/17   Zergling
+2:38    3762   14/17   Zergling
+
+[variation 2 "Later gas (Kows build)" from 15]
+trigger = | Extractor at 11: Pool and gas finish together
+2:09    3078   13/17   Extractor  | At 11
+2:23    3420   12/17   Zergling
+2:38    3762   13/17   Zergling
+2:52    4104   14/17   Zergling
+2:52    4104   15/17   Lair @gas(100)
+3:55    5604   15/17   Spire @done(Lair)

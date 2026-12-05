@@ -1,0 +1,58 @@
+BuildOrderStudio build-order 1
+origin = scratch
+title = 1 Gate Reaver
+race = Protoss
+matchup = PvT
+id = pvt-1-gate-reaver
+type = aggressive
+difficulty = intermediate
+era = both
+counters-soft = tvp-fd
+counters-soft = tvp-gundam-rush
+counters-soft = tvp-2-fact-vultures
+reference = https://www.youtube.com/watch?v=mglr_FTsCdE | Gaia, Nony, 2008: first person, Reaver control
+reference = https://liquipedia.net/starcraft/1_Gate_Reaver | Liquipedia
+timing = estimated
+source = BuildOrderBase
+contributor = Build Order Studio | first version | 2026-12-05 | https://github.com/cketiel/buildorderstudio
+
+[steps]
+# time  frame  supply  item  | note
+0:00    0      4/9     Probe
+0:12    300    5/9     Probe
+0:25    600    6/9     Probe
+0:37    900    7/9     Probe
+0:38    920    8/9     Pylon
+0:50    1200   8/9     Probe
+1:03    1500   9/17    Probe
+1:05    1562   10/17   Gateway
+1:15    1800   10/17   Probe
+1:19    1886   11/17   Assimilator
+1:28    2100   11/17   Probe
+1:40    2400   12/17   Probe
+1:43    2462   13/17   Cybernetics Core
+1:53    2700   13/17   Probe
+2:06    3000   14/17   Probe
+2:06    3000   15/17   Pylon
+2:18    3300   15/17   Probe
+2:31    3600   16/25   Probe
+2:43    3900   17/25   Probe
+2:43    3900   18/25   Dragoon @done(Cybernetics Core)  | Four or five, without pause
+3:02    4338   20/25   Singularity Charge
+3:21    4801   20/25   Dragoon
+3:21    4801   22/25   Pylon
+3:53    5551   22/33   Dragoon
+3:53    5551   24/33   Probe
+4:05    5851   25/33   Probe
+4:58    7116   26/33   Robotics Facility @gas(200)
+5:49    8316   26/33   Shuttle @done(Robotics Facility)
+5:49    8316   28/33   Robotics Support Bay
+5:49    8316   28/33   Probe
+5:49    8316   29/33   Pylon
+6:27    9216   29/41   Reaver @done(Robotics Support Bay)  | Into his mineral line
+6:27    9216   33/41   Probe
+6:55    9894   34/41   Observatory
+7:24    10588  34/41   Observer @done(Observatory)
+7:24    10588  35/41   Probe
+7:37    10888  36/41   Probe
+7:37    10888  37/41   Nexus  | Natural

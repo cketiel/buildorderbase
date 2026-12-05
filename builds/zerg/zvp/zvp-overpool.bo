@@ -1,0 +1,67 @@
+BuildOrderStudio build-order 1
+origin = scratch
+title = Overpool
+race = Zerg
+matchup = ZvP
+id = zvp-overpool
+type = balanced
+difficulty = beginner
+era = both
+counters-soft = pvz-forge-fe
+map-strong = Medusa
+map-strong = Carthage
+reference = https://liquipedia.net/starcraft/Overpool_(vs._Protoss) | Liquipedia
+timing = estimated
+source = BuildOrderBase
+contributor = Build Order Studio | first version | 2026-12-05 | https://github.com/cketiel/buildorderstudio
+
+[steps]
+# time  frame  supply  item  | note
+0:00    0      4/9     Drone
+0:09    223    5/9     Drone
+0:17    408    6/9     Drone
+0:23    567    7/9     Drone
+0:29    706    8/9     Drone
+0:43    1026   9/9     Overlord  | At 9
+1:00    1447   9/9     Spawning Pool
+1:06    1585   8/9     Drone
+1:11    1710   9/17    Drone
+1:26    2052   10/17   Drone
+1:51    2647   11/17   Zergling @done(Spawning Pool)  | Kill the scouting Probe and any blocking Pylon
+1:54    2736   12/17   Zergling @done(Spawning Pool)
+2:09    3078   13/17   Zergling @done(Spawning Pool)
+2:09    3078   14/17   Hatchery  | Natural
+2:22    3384   13/17   Hatchery  | Third base
+
+[variation 1 "Hatchery before Zerglings" from 8]
+trigger = | Punish a late Forge or a Nexus first
+1:06    1585   8/9     Drone
+1:11    1710   9/17    Drone
+1:26    2052   10/17   Drone
+1:42    2447   11/17   Hatchery  | Natural
+1:51    2647   10/17   Zergling @done(Spawning Pool)  | Saved larvae
+1:54    2736   11/17   Zergling @done(Spawning Pool)
+2:09    3078   12/17   Zergling @done(Spawning Pool)
+2:24    3447   13/17   Hatchery  | Third base
+
+[variation 2 "With gas" from 8]
+trigger = | Gas for Metabolic Boost or Burrowing
+1:06    1585   8/9     Extractor  | At 9/17
+1:13    1744   7/17    Drone
+1:51    2647   8/17    Zergling @done(Spawning Pool)
+1:51    2647   9/17    Zergling @done(Spawning Pool)
+1:51    2647   10/17   Zergling @done(Spawning Pool)
+2:10    3111   11/17   Metabolic Boost @gas(100)
+
+[variation 3 "Aggressive" from 8]
+trigger = | Twelve speed Zerglings at the natural
+1:06    1585   8/9     Drone
+1:11    1709   9/17    Extractor
+1:17    1848   8/17    Drone  | Stop Drones; save larvae
+1:51    2647   9/17    Zergling @done(Spawning Pool)
+1:51    2647   10/17   Zergling @done(Spawning Pool)
+1:54    2736   11/17   Zergling @done(Spawning Pool)
+2:15    3235   12/17   Metabolic Boost @gas(100)  | Drones off gas at 100
+2:15    3235   12/17   Zergling  | At 13
+2:23    3420   13/17   Zergling
+2:38    3762   14/17   Zergling

@@ -1,0 +1,37 @@
+BuildOrderStudio build-order 1
+origin = scratch
+title = Gateway FE
+race = Protoss
+matchup = PvZ
+id = pvz-gateway-fe
+type = economic
+difficulty = intermediate
+era = both
+map-strong = God's Garden
+reference = https://youtu.be/0HlyP5-qkO8?t=5616 | BSL 9 Ro16, Escalade, Oya vs DragOn
+reference = https://liquipedia.net/starcraft/Gateway_FE_(vs._Zerg) | Liquipedia
+timing = estimated
+source = BuildOrderBase
+contributor = Build Order Studio | first version | 2026-12-05 | https://github.com/cketiel/buildorderstudio
+
+[steps]
+# time  frame  supply  item  | note
+0:00    0      4/9     Probe
+0:12    300    5/9     Probe
+0:25    600    6/9     Probe
+0:37    900    7/9     Probe
+0:38    920    8/9     Pylon  | Natural; the Probe mines
+0:50    1200   8/9     Probe
+1:03    1500   9/17    Probe
+1:05    1562   10/17   Gateway  | Then scout
+1:15    1800   10/17   Probe
+1:28    2100   11/17   Probe
+1:28    2100   12/17   Pylon
+1:40    2400   12/17   Probe
+1:43    2462   13/17   Zealot @done(Gateway)
+1:53    2700   15/25   Probe
+2:06    3000   16/25   Probe
+2:08    3062   17/25   Zealot
+2:18    3300   19/25   Probe
+2:31    3600   20/25   Probe
+2:31    3600   21/25   Nexus

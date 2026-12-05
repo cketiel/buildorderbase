@@ -1,0 +1,60 @@
+BuildOrderStudio build-order 1
+origin = scratch
+title = 3 Hatch Hydralisk
+race = Zerg
+matchup = ZvP
+id = zvp-3-hatch-hydralisk
+type = aggressive
+difficulty = intermediate
+era = both
+counters-soft = pvz-forge-fe
+map-strong = Tau Cross
+map-strong = Python
+map-strong = Andromeda
+map-strong = Carthage
+map-strong = Neo Medusa
+map-weak = Destination
+reference = https://www.youtube.com/watch?v=vhW7zXCc7RQ | Icarus, ZerO vs Stats
+reference = https://www.youtube.com/watch?v=mREU36vl_Us | Icarus, S2 vs Stats
+reference = https://www.youtube.com/watch?v=BA-fb1ATEwQ | Alternative, Calm vs free
+reference = https://liquipedia.net/starcraft/3_Hatch_Hydralisk_(vs._Protoss) | Liquipedia
+timing = estimated
+source = BuildOrderBase
+contributor = Build Order Studio | first version | 2026-12-05 | https://github.com/cketiel/buildorderstudio
+
+[steps]
+# time  frame  supply  item  | note
+0:00    0      4/9     Drone
+0:09    223    5/9     Drone
+0:17    408    6/9     Drone
+0:23    567    7/9     Drone
+0:29    706    8/9     Drone
+0:43    1026   9/9     Overlord
+1:00    1447   9/9     Spawning Pool
+1:06    1585   8/9     Drone
+1:11    1710   9/17    Drone
+1:26    2052   10/17   Drone
+1:42    2447   11/17   Hatchery  | Natural; the second Drone scouts
+1:47    2558   10/17   Drone
+1:54    2736   11/17   Drone
+2:09    3078   12/17   Zergling  | Four, on the ramp: no Probe gets in
+2:23    3420   13/17   Zergling
+2:38    3762   14/17   Drone
+2:38    3762   15/17   Hatchery  | Third base
+2:52    4104   14/17   Drone
+2:52    4104   15/17   Extractor
+2:58    4247   14/18   Drone
+3:06    4446   15/18   Overlord
+3:37    5167   15/26   Hydralisk Den @gas(50)
+4:35    6556   14/27   Muscular Augments @done(Hydralisk Den)
+4:45    6788   14/27   Hydralisk
+4:54    7019   15/27   Hydralisk
+5:04    7251   16/27   Hydralisk
+5:14    7482   17/27   Hydralisk
+5:19    7606   18/27   Overlord @pct(70 Muscular Augments)
+5:19    7606   18/27   Overlord
+5:23    7714   18/27   Hydralisk
+5:33    7945   19/27   Hydralisk
+5:43    8177   20/27   Hydralisk
+5:53    8408   21/43   Hydralisk
+6:51    9797   22/43   Grooved Spines @done(Muscular Augments)  | Move out

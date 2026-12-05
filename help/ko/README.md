@@ -1,4 +1,4 @@
-# BuildBase 도움말
+# Build Order Studio 도움말
 
 > 작성 중입니다. 아직 공개된 내용이 없습니다.
 

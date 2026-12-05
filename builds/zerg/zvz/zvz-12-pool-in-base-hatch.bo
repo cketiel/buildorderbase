@@ -1,0 +1,79 @@
+BuildOrderStudio build-order 1
+origin = scratch
+title = 12 Pool In-base Hatch
+race = Zerg
+matchup = ZvZ
+id = zvz-12-pool-in-base-hatch
+type = aggressive
+difficulty = intermediate
+era = modern
+counters = zvz-9-pool
+counters = zvz-overpool
+reference = https://liquipedia.net/starcraft/12_Pool_in-base_hatch_(vs._Zerg) | Liquipedia
+timing = estimated
+source = BuildOrderBase
+contributor = Build Order Studio | first version | 2026-12-05 | https://github.com/cketiel/buildorderstudio
+
+[steps]
+# time  frame  supply  item  | note
+0:00    0      4/9     Drone
+0:09    223    5/9     Drone
+0:17    408    6/9     Drone
+0:23    567    7/9     Drone
+0:29    706    8/9     Drone
+0:43    1026   9/9     Overlord
+1:08    1626   9/17    Drone
+1:11    1710   10/17   Drone
+1:26    2052   11/17   Drone
+1:26    2052   12/17   Spawning Pool
+1:40    2396   11/17   Hatchery  | In the main, at 11
+1:45    2507   10/17   Extractor  | At 10
+2:16    3252   9/17    Zergling @done(Spawning Pool)
+2:16    3252   10/17   Zergling @done(Spawning Pool)
+2:16    3252   11/17   Zergling @done(Spawning Pool)
+2:49    4033   12/17   Metabolic Boost @gas(100)  | Two or all Drones off gas vs 1 Hatch
+2:49    4033   12/17   Creep Colony
+3:01    4333   11/18   Sunken Colony
+3:01    4333   11/18   Zergling
+3:01    4333   12/18   Zergling
+3:01    4333   13/18   Zergling
+3:09    4508   14/18   Evolution Chamber  | When his Spire is at 400-500 hp
+3:26    4925   13/18   Creep Colony
+3:42    5295   12/18   Spore Colony @done(Evolution Chamber)
+4:29    6406   12/18   Lair @gas(100)
+5:32    7906   12/18   Spire @done(Lair)
+
+[variation 1 "vs 1 Hatch: Zergling break" from 25]
+trigger = | 9 Pool or Overpool: twice his larvae
+3:57    5665   12/18   Zergling
+4:13    6036   13/18   Zergling
+4:29    6406   14/18   Zergling
+4:44    6776   15/18   Zergling
+5:00    7147   16/18   Zergling
+5:15    7517   17/18   Zergling
+5:46    8258   18/18   Overlord
+6:12    8858   18/26   Zergling  | Break his ramp before his Spire pops
+6:17    8999   19/26   Zergling
+6:33    9369   20/26   Zergling
+6:49    9739   21/26   Zergling
+7:04    10110  22/26   Zergling
+7:20    10480  23/26   Zergling
+
+[variation-opponent 1]
+0:00    0      4/9     Drone
+0:09    223    5/9     Drone
+0:17    408    6/9     Drone
+0:23    567    7/9     Drone
+0:29    706    8/9     Drone
+0:50    1200   9/9     Spawning Pool
+0:56    1338   8/9     Extractor
+1:09    1656   7/9     Overlord
+1:16    1815   7/9     Drone
+1:22    1963   8/9     Drone
+1:40    2400   9/17    Zergling @done(Spawning Pool)
+1:40    2400   10/17   Zergling @done(Spawning Pool)
+1:54    2736   11/17   Zergling @done(Spawning Pool)
+2:01    2889   12/17   Metabolic Boost @gas(100)
+2:09    3078   12/17   Zergling
+2:23    3420   13/17   Zergling
+2:38    3762   14/17   Zergling

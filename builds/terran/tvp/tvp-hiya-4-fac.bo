@@ -1,0 +1,71 @@
+BuildOrderStudio build-order 1
+origin = scratch
+title = HiyA 4 Factory
+race = Terran
+matchup = TvP
+id = tvp-hiya-4-fac
+type = all-in
+difficulty = advanced
+era = modern
+creator = HiyA
+reference = https://www.youtube.com/watch?v=HEeyDgNJERo | Proleague 2009, Fighting Spirit, HiyA vs Shuttle
+reference = https://liquipedia.net/starcraft/Hiya_4-Fac | Liquipedia
+timing = estimated
+source = BuildOrderBase
+contributor = Build Order Studio | first version | 2026-12-05 | https://github.com/cketiel/buildorderstudio
+
+[steps]
+# time  frame  supply  item  | note
+0:00    0      4/10    SCV
+0:12    300    5/10    SCV
+0:25    600    6/10    SCV
+0:37    900    7/10    SCV
+0:50    1200   8/10    SCV
+0:50    1200   9/10    Supply Depot
+1:03    1500   9/10    SCV
+1:15    1800   10/18   SCV
+1:15    1800   11/18   Barracks
+1:28    2100   11/18   SCV
+1:28    2100   12/18   Refinery  | No gas cut
+2:06    3000   12/18   Marine @done(Barracks)
+2:06    3000   13/18   SCV
+2:18    3300   14/18   SCV
+2:31    3600   15/18   SCV
+2:32    3626   16/18   Factory
+2:32    3626   16/18   Supply Depot
+3:22    4826   16/26   Machine Shop @done(Factory)
+3:47    5426   16/26   Siege Tank @done(Machine Shop)
+3:47    5426   18/26   SCV
+4:00    5726   19/26   SCV
+4:13    6026   20/26   SCV
+4:25    6326   21/26   SCV
+4:38    6626   22/26   SCV
+4:50    6926   23/26   SCV
+5:03    7226   24/26   SCV
+5:16    7526   25/26   SCV
+5:16    7526   26/26   Supply Depot
+5:41    8126   26/34   SCV
+5:41    8126   27/34   Command Center
+5:41    8126   27/34   Siege Tank  | SCVs stop here
+5:41    8126   29/34   Tank Siege Mode
+5:41    8126   29/34   Engineering Bay
+6:12    8876   29/34   Siege Tank
+6:25    9182   31/34   Factory
+6:45    9645   31/34   Machine Shop
+7:23    10571  31/44   Siege Tank
+8:02    11497  33/44   Siege Tank
+8:41    12423  35/44   Siege Tank
+9:20    13349  37/44   Siege Tank
+9:59    14275  39/44   Factory
+10:38   15200  39/44   Factory
+10:38   15200  39/44   Academy
+11:17   16126  39/44   Siege Tank
+11:56   17052  41/44   Ion Thrusters
+11:56   17052  41/44   Vulture
+11:56   17052  43/44   Supply Depot
+12:21   17652  43/52   Vulture
+12:21   17652  45/52   Vulture
+12:21   17652  47/52   Vulture
+12:35   17978  49/52   Spider Mines
+12:54   18441  49/52   Comsat Station @done(Academy)
+13:13   18904  49/52   Comsat Station  | Out at about 8:00 with 8 tanks and 4 Vultures

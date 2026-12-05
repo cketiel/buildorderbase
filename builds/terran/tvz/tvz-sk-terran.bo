@@ -1,0 +1,114 @@
+BuildOrderStudio build-order 1
+origin = scratch
+title = SK Terran
+race = Terran
+matchup = TvZ
+id = tvz-sk-terran
+type = balanced
+difficulty = advanced
+era = both
+creator = Soulkey
+counters-soft = zvt-hydra-lurker
+reference = https://www.youtube.com/watch?v=dIVeCFoTdLU | YATGK MSL, NaDa vs GoRush
+reference = https://www.youtube.com/watch?v=8TtWegXOOGg | SWL 2009, Rush Hour 3, Flash vs Jaedong
+reference = https://www.youtube.com/watch?v=cvqi636XxYs | iloveoov vs JulyZerg, first person: no Machine Shop
+reference = https://tl.net/tlpd/korean/games/35077_Fantasy_vs_ZerO | Proleague 2009-10, Neo MoonGlaive, Fantasy vs ZerO: the late mech switch
+reference = https://liquipedia.net/starcraft/SK_Terran | Liquipedia
+timing = estimated
+source = BuildOrderBase
+contributor = Build Order Studio | first version | 2026-12-05 | https://github.com/cketiel/buildorderstudio
+
+[steps]
+# time  frame  supply  item  | note
+0:00    0      4/10    SCV
+0:12    300    5/10    SCV
+0:25    600    6/10    SCV
+0:37    900    7/10    SCV
+0:50    1200   8/10    SCV
+0:50    1200   9/10    Supply Depot  | Wall at the natural
+1:03    1500   9/10    SCV
+1:15    1800   10/18   SCV
+1:15    1800   11/18   Barracks  | Scout
+1:28    2100   11/18   SCV
+1:40    2400   12/18   SCV
+1:53    2700   13/18   SCV
+2:06    3000   14/18   SCV
+2:06    3000   15/18   Supply Depot
+2:18    3300   15/18   SCV
+2:18    3300   16/18   Command Center  | Natural
+2:18    3300   16/18   Marine @done(Barracks)
+2:31    3600   17/26   SCV
+2:43    3900   18/26   SCV
+2:56    4200   19/26   SCV
+2:56    4200   20/26   Barracks
+2:56    4200   20/26   Refinery
+2:56    4200   20/26   Academy
+3:09    4500   20/26   SCV
+3:21    4800   21/26   SCV
+3:34    5100   22/36   SCV
+3:34    5100   23/36   SCV
+3:46    5400   24/36   SCV
+3:46    5400   25/36   SCV
+3:46    5400   26/36   Engineering Bay
+4:00    5726   26/36   Stim Packs @done(Academy)
+4:39    6652   26/36   Terran Infantry Weapons 1 @done(Engineering Bay)
+4:39    6652   26/36   Missile Turret
+4:58    7115   26/36   Comsat Station
+4:58    7115   26/36   SCV
+4:58    7115   27/36   SCV
+5:11    7415   28/36   SCV
+5:11    7415   29/36   SCV
+5:24    7715   30/36   SCV
+5:24    7715   31/36   SCV
+5:36    8015   32/36   SCV
+5:36    8015   33/36   SCV
+5:36    8015   34/36   Barracks
+5:36    8015   34/36   Barracks
+5:36    8015   34/36   Marine
+5:36    8015   35/36   Marine
+5:36    8015   36/36   Supply Depot
+6:01    8615   36/44   Marine
+6:01    8615   37/44   Marine
+6:16    8975   38/44   Marine
+6:16    8975   39/44   Marine
+6:27    9215   40/44   Medic
+6:27    9215   41/44   Medic
+6:27    9215   42/44   Factory
+7:17    10415  42/44   Starport @done(Factory)
+7:34    10819  42/44   U-238 Shells
+7:34    10819  42/44   Engineering Bay
+8:13    11745  42/44   Terran Infantry Armor 1 @done(Engineering Bay)
+9:11    13134  42/44   Science Facility @done(Starport)
+9:31    13597  42/44   Control Tower
+9:31    13597  42/44   SCV
+9:31    13597  43/44   SCV
+9:31    13597  44/44   Supply Depot
+9:56    14197  44/52   SCV
+9:56    14197  45/52   SCV
+10:08   14497  46/52   SCV
+10:08   14497  47/52   SCV
+10:21   14797  48/52   SCV
+10:21   14797  49/52   SCV
+10:21   14797  50/52   Starport
+11:27   16375  50/52   Irradiate @done(Science Facility)
+12:55   18458  50/52   Science Vessel
+12:55   18458  52/52   Supply Depot
+14:22   20541  52/60   Science Vessel
+14:22   20541  54/60   Barracks
+14:22   20541  54/60   Barracks
+14:22   20541  54/60   Command Center  | Third
+
+[variation 1 "Late mech switch" from 77]
+trigger = | Hive tech: Defilers, Ultralisks, Adrenal Zerglings
+14:22   20541  54/60   Command Center
+15:01   21467  54/60   Factory
+15:40   22393  54/70   Factory
+15:59   22856  54/70   Machine Shop
+16:19   23319  54/70   Machine Shop
+16:38   23782  54/70   Armory
+17:37   25171  54/70   Tank Siege Mode
+18:16   26097  54/70   Spider Mines
+18:54   27023  54/70   Siege Tank
+19:33   27949  56/70   Siege Tank
+19:33   27949  58/70   Vulture
+19:33   27949  60/70   Vulture

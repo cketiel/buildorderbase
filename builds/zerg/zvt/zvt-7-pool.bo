@@ -1,0 +1,46 @@
+BuildOrderStudio build-order 1
+origin = scratch
+title = 7 Pool
+race = Zerg
+matchup = ZvT
+id = zvt-7-pool
+type = cheese
+difficulty = intermediate
+era = modern
+counters = tvz-13-cc
+counters-soft = tvz-1-rax-fe
+counters-soft = tvz-bbs
+reference = https://youtu.be/89knqA7tPpk?t=185 | KSL, Roadkill, Soulkey vs Light
+reference = https://liquipedia.net/starcraft/7_Pool_(vs._Terran) | Liquipedia
+timing = estimated
+source = BuildOrderBase
+contributor = Build Order Studio | first version | 2026-12-05 | https://github.com/cketiel/buildorderstudio
+
+[steps]
+# time  frame  supply  item  | note
+0:00    0      4/9     Drone
+0:09    223    5/9     Drone
+0:17    408    6/9     Drone
+0:43    1043   7/9     Spawning Pool  | At 7
+0:51    1228   6/9     Drone
+1:04    1546   7/9     Overlord  | At 7: a way back to macro
+1:11    1704   7/9     Drone  | Scouts, as late as a 12 Hatch scout
+1:34    2243   8/17    Zergling @done(Spawning Pool)  | Six, around the SCV scout
+1:34    2243   9/17    Zergling @done(Spawning Pool)
+1:34    2254   10/17   Zergling @done(Spawning Pool)
+1:49    2596   11/17   Zergling  | Two more: hide them
+2:09    3093   12/17   Hatchery
+2:16    3252   11/17   Drone
+2:22    3391   12/17   Drone
+2:32    3622   13/17   Drone
+2:32    3636   14/17   Extractor
+
+[variation 1 "Breach" from 12]
+trigger = | Inside the main, controlling the Barracks or ramp
+2:03    2938   12/17   Zergling  | All larvae to Zerglings: cap 17
+2:17    3280   13/17   Zergling
+2:32    3622   14/17   Zergling
+2:46    3964   15/17   Zergling
+3:00    4306   16/17   Zergling
+3:15    4648   17/17   Overlord
+3:40    5248   17/25   Zergling

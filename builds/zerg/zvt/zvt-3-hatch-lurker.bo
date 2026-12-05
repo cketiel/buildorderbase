@@ -1,0 +1,202 @@
+BuildOrderStudio build-order 1
+origin = scratch
+title = 3 Hatch Lurker
+race = Zerg
+matchup = ZvT
+id = zvt-3-hatch-lurker
+type = balanced
+difficulty = intermediate
+era = both
+counters-soft = tvz-5-rax
+map-strong = Blue Storm
+map-strong = Gaia
+map-strong = Sniper Ridge
+map-strong = Python
+map-strong = Fighting Spirit
+reference = https://youtu.be/RQ60YACc0eE?t=4051 | ASL8 Ro24, Neo Sylphid, Larva vs Rush
+reference = https://www.youtube.com/watch?v=C4Hv8qMkrfI | 2004, Detonation, July vs ArtOfTerran (first person)
+reference = https://www.youtube.com/watch?v=qAVk_yoIkdI&t=9m9s | EffOrt's tutorial: fake 3 Hatch Muta into Lurker
+reference = https://liquipedia.net/starcraft/3_Hatch_Lurker_(vs._Terran) | Liquipedia
+timing = estimated
+source = BuildOrderBase
+contributor = Build Order Studio | first version | 2026-12-05 | https://github.com/cketiel/buildorderstudio
+
+[steps]
+# time  frame  supply  item  | note
+0:00    0      4/9     Drone
+0:09    223    5/9     Drone
+0:17    408    6/9     Drone
+0:23    567    7/9     Drone
+0:29    706    8/9     Drone
+0:43    1026   9/9     Overlord
+1:08    1626   9/17    Drone
+1:11    1710   10/17   Drone
+1:26    2052   11/17   Drone
+1:26    2052   12/17   Hatchery  | Natural
+1:40    2396   11/17   Spawning Pool
+1:45    2507   10/17   Drone
+1:54    2736   11/17   Drone
+2:09    3078   12/17   Drone
+2:16    3253   13/17   Hatchery
+2:31    3596   12/17   Zergling @done(Spawning Pool)  | Two to six: eyes on his army
+2:38    3762   13/17   Drone
+2:41    3852   14/18   Drone
+2:52    4104   15/18   Drone
+2:56    4194   16/18   Overlord
+2:56    4194   16/18   Extractor
+4:00    5720   15/27   Lair @gas(100)
+4:00    5720   15/27   Drone
+4:00    5720   16/27   Drone
+4:00    5720   17/27   Drone
+4:00    5720   18/27   Drone
+4:00    5720   19/27   Drone
+4:00    5720   20/27   Drone
+4:00    5720   21/27   Drone
+4:00    5720   22/27   Overlord
+4:39    6646   22/35   Metabolic Boost @gas(100)
+4:58    7109   22/35   Hydralisk Den @pct(60 Lair)
+4:58    7109   21/35   Extractor @pct(90 Lair)  | Natural
+5:50    8335   20/35   Lurker Aspect @done(Lair)
+5:50    8335   20/35   Evolution Chamber @done(Lair)
+6:27    9235   19/35   Hydralisk @pct(50 Lurker Aspect)
+6:27    9235   20/35   Hydralisk @pct(50 Lurker Aspect)
+6:27    9235   21/35   Hydralisk @pct(50 Lurker Aspect)
+6:27    9235   22/35   Hydralisk @pct(50 Lurker Aspect)
+6:27    9235   23/35   Hydralisk @pct(50 Lurker Aspect)
+6:27    9235   24/35   Hydralisk @pct(50 Lurker Aspect)
+7:05    10135  25/35   Lurker @done(Lurker Aspect)
+7:05    10135  26/35   Lurker @done(Lurker Aspect)
+7:17    10419  27/35   Lurker @done(Lurker Aspect)
+7:37    10882  28/35   Lurker @done(Lurker Aspect)
+7:56    11345  29/35   Lurker @done(Lurker Aspect)
+8:15    11808  30/35   Lurker @done(Lurker Aspect)
+8:45    12502  31/35   Zerg Carapace 1 @done(Evolution Chamber)
+8:45    12502  31/35   Hatchery  | Third, while he is pushed back
+
+[variation 1 "Fake 3 Hatch Muta" from 12]
+trigger = | A Spire that buys Turrets
+1:45    2507   10/17   Drone
+1:54    2736   11/17   Drone
+2:09    3078   12/17   Drone
+2:16    3253   13/17   Hatchery
+2:31    3596   12/17   Zergling @done(Spawning Pool)
+2:38    3762   13/17   Drone
+2:41    3852   14/18   Drone
+2:41    3852   15/18   Extractor
+2:52    4104   14/18   Overlord
+3:45    5378   14/27   Lair @gas(100)
+4:24    6304   14/27   Metabolic Boost @gas(100)
+4:24    6304   14/27   Drone
+4:24    6304   15/27   Drone
+4:24    6304   16/27   Drone
+4:24    6304   17/27   Drone
+4:24    6304   18/27   Drone
+4:24    6304   19/27   Drone
+4:24    6304   20/27   Drone
+4:24    6304   21/27   Drone
+4:24    6304   22/27   Drone
+4:24    6304   23/27   Extractor
+4:39    6646   22/27   Overlord
+4:48    6878   22/27   Hydralisk Den @done(Lair)
+5:16    7530   21/35   Spire @done(Lair)
+5:16    7530   20/35   Drone
+5:16    7530   21/35   Drone
+5:16    7530   22/35   Drone
+5:16    7530   23/35   Drone
+5:16    7530   24/35   Drone
+5:16    7530   25/35   Drone
+5:16    7530   26/35   Drone
+5:16    7530   27/35   Drone
+5:22    7672   28/35   Drone
+5:30    7872   29/35   Drone
+5:30    7872   30/35   Drone
+5:36    8014   31/35   Drone
+5:44    8214   32/35   Drone
+5:44    8214   33/35   Drone
+5:50    8356   34/35   Drone
+5:59    8556   35/35   Overlord
+5:59    8556   35/35   Overlord
+6:05    8698   35/35   Overlord
+6:06    8718   35/35   Lurker Aspect @pct(66 Spire)
+6:31    9330   35/59   Hydralisk @done(Spire)
+6:31    9330   36/59   Hydralisk @done(Spire)
+6:31    9330   37/59   Hydralisk @done(Spire)
+6:31    9330   38/59   Hydralisk @done(Spire)
+6:31    9330   39/59   Hydralisk @done(Spire)
+6:34    9382   40/59   Hydralisk @done(Spire)
+6:42    9582   41/59   Hydralisk @done(Spire)
+6:42    9582   42/59   Hatchery  | Third
+6:42    9582   41/59   Evolution Chamber
+7:21    10518  40/59   Lurker @done(Lurker Aspect)
+7:21    10518  41/59   Lurker @done(Lurker Aspect)
+7:27    10655  42/59   Lurker @done(Lurker Aspect)
+7:46    11118  43/59   Lurker @done(Lurker Aspect)
+8:06    11581  44/60   Lurker @done(Lurker Aspect)
+8:25    12044  45/60   Lurker @done(Lurker Aspect)
+8:45    12507  46/60   Lurker @done(Lurker Aspect)
+9:14    13202  47/60   Zerg Carapace 1 @done(Evolution Chamber)
+9:33    13665  47/60   Queen's Nest
+
+[variation 2 "Fast upgrades" from 12]
+trigger = | A stronger midgame army
+1:45    2507   10/17   Drone
+1:54    2736   11/17   Drone
+2:09    3078   12/17   Drone
+2:16    3253   13/17   Hatchery
+2:31    3596   12/17   Zergling @done(Spawning Pool)
+2:31    3596   13/17   Extractor
+2:38    3762   12/17   Overlord
+3:35    5122   12/27   Lair @gas(100)
+3:54    5585   12/27   Evolution Chamber @gas(50)
+4:33    6511   11/27   Zerg Carapace 1 @done(Evolution Chamber)
+4:33    6511   11/27   Drone
+4:33    6511   12/27   Drone
+4:33    6511   13/27   Drone
+4:33    6511   14/27   Drone
+4:33    6511   15/27   Drone
+4:33    6511   16/27   Drone
+4:33    6511   17/27   Drone
+4:33    6511   18/27   Drone
+4:33    6511   19/27   Drone
+4:47    6853   20/27   Drone
+4:47    6853   21/27   Drone
+4:47    6853   22/27   Drone
+5:02    7195   23/27   Drone
+5:02    7195   24/27   Overlord
+5:02    7195   24/27   Extractor  | Natural
+5:02    7195   23/27   Hydralisk Den
+5:02    7195   22/27   Drone
+5:16    7537   23/27   Drone
+5:16    7537   24/27   Drone
+5:16    7537   25/27   Drone
+5:30    7879   26/35   Drone
+5:30    7879   27/35   Drone
+5:30    7879   28/35   Drone
+5:45    8221   29/35   Drone
+5:45    8221   30/35   Drone
+5:45    8221   31/35   Drone
+5:59    8563   32/35   Drone
+5:59    8563   33/35   Drone
+5:59    8563   34/35   Drone
+6:14    8905   35/35   Overlord
+6:14    8905   35/35   Overlord
+6:14    8905   35/35   Overlord
+6:14    8905   35/35   Lurker Aspect @done(Hydralisk Den)
+6:14    8905   35/35   Metabolic Boost @gas(100)
+7:10    10255  35/59   Hydralisk @pct(75 Lurker Aspect)
+7:10    10255  36/59   Hydralisk @pct(75 Lurker Aspect)
+7:10    10255  37/59   Hydralisk @pct(75 Lurker Aspect)
+7:10    10255  38/59   Hydralisk @pct(75 Lurker Aspect)
+7:10    10255  39/59   Hydralisk @pct(75 Lurker Aspect)
+7:10    10255  40/59   Hydralisk @pct(75 Lurker Aspect)
+7:29    10705  41/59   Lurker @done(Lurker Aspect)
+7:29    10705  42/59   Lurker @done(Lurker Aspect)
+7:35    10857  43/59   Lurker @done(Lurker Aspect)
+7:55    11320  44/59   Lurker @done(Lurker Aspect)
+8:14    11783  45/59   Lurker @done(Lurker Aspect)
+8:34    12246  46/59   Lurker @done(Lurker Aspect)
+8:34    12246  47/59   Hatchery  | Third, near 47
+8:34    12246  46/59   Hatchery  | Fourth, near 55
+8:53    12709  45/59   Queen's Nest
+9:22    13403  44/59   Spire
+9:22    13403  43/59   Evolution Chamber

@@ -1,0 +1,106 @@
+BuildOrderStudio build-order 1
+origin = scratch
+title = 10 Hatch
+race = Zerg
+matchup = ZvZ
+id = zvz-10-hatch
+type = all-in
+difficulty = intermediate
+era = both
+counters-soft = zvz-9-pool
+counters-soft = zvz-11-gas-10-pool
+map-strong = Blue Storm
+map-weak = Large maps
+reference = https://www.youtube.com/watch?v=oqmtYAvQZiM | Hana Daetoo MSL 2010, Fighting Spirit, Jaedong vs Calm: in-base 10 Hatch vs 9 Pool
+reference = https://www.youtube.com/watch?v=rGEYja0WXfs | VANT36.5 NSL 2015, Fighting Spirit, July vs ZerO: proxy 9 Hatch
+reference = https://liquipedia.net/starcraft/10_Hatch_(vs._Zerg) | Liquipedia
+timing = estimated
+source = BuildOrderBase
+contributor = Build Order Studio | first version | 2026-12-05 | https://github.com/cketiel/buildorderstudio
+
+[steps]
+# time  frame  supply  item  | note
+0:00    0      4/9     Drone
+0:09    223    5/9     Drone
+0:17    408    6/9     Drone
+0:23    567    7/9     Drone
+0:29    706    8/9     Drone
+0:34    829    9/9     Extractor  | Trick: a Drone, then cancel
+0:43    1026   8/9     Drone
+1:18    1858   9/9     Hatchery  | Natural, main or hidden; the tenth Drone
+1:55    2747   8/9     Spawning Pool
+2:07    3025   7/9     Drone
+2:16    3247   8/9     Extractor
+2:39    3803   7/10    Overlord
+3:20    4780   7/18    Drone
+3:44    5336   8/18    Zergling @done(Spawning Pool)  | Eight
+4:07    5891   9/18    Zergling @done(Spawning Pool)
+4:30    6447   10/18   Zergling @done(Spawning Pool)
+4:54    7002   11/18   Zergling @done(Spawning Pool)
+5:40    8113   12/18   Metabolic Boost @gas(80)  | Drones off one by one: 104 gas
+6:04    8669   12/18   Zergling
+6:27    9225   13/18   Zergling
+6:50    9780   14/18   Zergling
+7:14    10336  15/18   Zergling
+7:37    10891  16/18   Zergling
+8:00    11447  17/18   Zergling
+8:47    12558  18/18   Overlord
+9:12    13158  18/26   Zergling
+9:34    13669  19/26   Zergling
+
+[variation 1 "vs 12 Hatch, scouted" from 19]
+trigger = | Far behind if unscouted
+6:04    8669   12/18   Drone  | Instead of Zerglings
+6:19    9040   13/18   Drone
+6:31    9318   14/18   Drone
+6:45    9651   15/18   Creep Colony  | At the natural
+6:57    9951   14/18   Sunken Colony
+7:32    10762  14/18   Lair @gas(100)  | Instead of speed
+
+[variation-opponent 1]
+0:00    0      4/9     Drone
+0:09    223    5/9     Drone
+0:17    408    6/9     Drone
+0:23    567    7/9     Drone
+0:29    706    8/9     Drone
+0:43    1026   9/9     Overlord
+1:08    1626   9/17    Drone
+1:11    1710   10/17   Drone
+1:26    2052   11/17   Drone
+1:26    2052   12/17   Hatchery  | Natural
+1:40    2396   11/17   Spawning Pool
+1:45    2507   10/17   Extractor
+2:31    3596   9/17    Zergling @done(Spawning Pool)
+2:31    3596   10/17   Zergling @done(Spawning Pool)
+2:31    3596   11/17   Zergling @done(Spawning Pool)
+
+[variation 2 "vs Overgas: all-in" from 19]
+trigger = | No second Hatchery from him
+6:04    8669   12/18   Zergling
+6:27    9225   13/18   Zergling
+6:50    9780   14/18   Zergling
+7:14    10336  15/18   Zergling
+7:49    11169  16/18   Creep Colony  | Offensive, by one or two Drones
+8:35    12280  15/18   Sunken Colony
+9:22    13391  15/18   Zergling
+10:09   14502  16/18   Zergling
+10:55   15613  17/18   Zergling
+12:29   17835  18/18   Overlord
+13:15   18946  18/26   Zergling
+
+[variation-opponent 2]
+0:00    0      4/9     Drone
+0:09    223    5/9     Drone
+0:17    408    6/9     Drone
+0:23    567    7/9     Drone
+0:29    706    8/9     Drone
+0:43    1026   9/9     Overlord
+0:45    1076   9/9     Extractor
+0:57    1368   8/9     Drone
+1:11    1710   9/17    Drone
+1:26    2052   10/17   Drone
+1:26    2061   11/17   Spawning Pool
+2:16    3261   10/17   Zergling @done(Spawning Pool)
+2:16    3261   11/17   Zergling @done(Spawning Pool)
+2:16    3261   12/17   Zergling @done(Spawning Pool)
+2:16    3261   13/17   Lair @gas(100)

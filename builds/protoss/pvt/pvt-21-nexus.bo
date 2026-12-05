@@ -1,0 +1,50 @@
+BuildOrderStudio build-order 1
+origin = scratch
+title = 21 Nexus
+race = Protoss
+matchup = PvT
+id = pvt-21-nexus
+type = balanced
+difficulty = intermediate
+era = modern
+counters-soft = tvp-fd
+counters-soft = tvp-siege-expand
+reference = https://liquipedia.net/starcraft/21_Nexus | Liquipedia
+timing = estimated
+source = BuildOrderBase
+contributor = Build Order Studio | first version | 2026-12-05 | https://github.com/cketiel/buildorderstudio
+
+[steps]
+# time  frame  supply  item  | note
+0:00    0      4/9     Probe
+0:12    300    5/9     Probe
+0:25    600    6/9     Probe
+0:37    900    7/9     Probe
+0:38    920    8/9     Pylon
+0:50    1200   8/9     Probe
+1:03    1500   9/17    Probe
+1:05    1562   10/17   Gateway
+1:15    1800   10/17   Probe
+1:28    2100   11/17   Probe
+1:28    2100   12/17   Assimilator
+1:40    2400   12/17   Probe
+1:43    2462   13/17   Cybernetics Core
+1:53    2700   13/17   Probe
+2:06    3000   14/17   Probe
+2:06    3000   15/17   Pylon
+2:51    4089   15/25   Singularity Charge @done(Cybernetics Core)  | At 16
+2:51    4089   15/25   Probe
+3:04    4389   16/25   Probe
+3:16    4689   17/25   Probe
+3:29    4989   18/25   Probe
+3:29    4989   19/25   Dragoon  | Chase the scouting SCV
+3:29    4989   21/25   Nexus  | Natural
+3:29    4989   21/25   Gateway
+4:01    5739   21/25   Dragoon
+4:01    5739   23/25   Pylon
+4:07    5889   23/25   Dragoon
+4:19    6189   25/33   Probe
+4:32    6489   26/33   Probe
+4:45    6789   27/42   Probe
+4:45    6789   28/42   Dragoon
+5:27    7793   30/42   Robotics Facility

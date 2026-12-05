@@ -1,0 +1,49 @@
+BuildOrderStudio build-order 1
+origin = scratch
+title = 1 Rax Gas
+race = Terran
+matchup = TvZ
+id = tvz-1-rax-gas
+type = balanced
+difficulty = intermediate
+era = both
+counters-soft = zvt-12-pool
+reference = https://liquipedia.net/starcraft/1_Rax_Gas_(vs._Zerg) | Liquipedia
+timing = estimated
+source = BuildOrderBase
+contributor = Build Order Studio | first version | 2026-12-05 | https://github.com/cketiel/buildorderstudio
+
+[steps]
+# time  frame  supply  item  | note
+0:00    0      4/10    SCV
+0:12    300    5/10    SCV
+0:25    600    6/10    SCV
+0:37    900    7/10    SCV
+0:50    1200   8/10    SCV
+0:50    1200   9/10    Supply Depot  | Wall
+1:03    1500   9/10    SCV
+1:15    1800   10/18   SCV
+1:15    1800   11/18   Barracks  | Wall
+1:28    2100   11/18   SCV
+1:28    2100   12/18   Refinery
+2:06    3000   12/18   Marine @done(Barracks)
+2:06    3000   13/18   SCV
+2:18    3300   14/18   SCV
+2:18    3300   15/18   Supply Depot
+2:31    3600   15/18   SCV
+2:32    3626   16/18   Factory @gas(100)
+
+[variation 1 "Fast tank push" from 16]
+2:32    3626   15/18   Factory
+3:22    4826   15/26   Machine Shop @done(Factory)
+3:47    5426   15/26   Siege Tank @done(Machine Shop)
+4:28    6404   17/26   Tank Siege Mode
+5:07    7330   17/26   Siege Tank
+5:07    7330   19/26   Marine
+
+[variation 2 "1 Factory CC" from 16]
+2:32    3626   15/18   Factory
+3:22    4826   15/26   Vulture @done(Factory)
+3:22    4826   17/26   Command Center  | Behind one Vulture
+3:22    4826   17/26   Machine Shop
+3:22    4826   17/26   Supply Depot

@@ -1,0 +1,97 @@
+BuildOrderStudio build-order 1
+origin = scratch
+title = 2 Rax SCV All-in
+race = Terran
+matchup = TvZ
+id = tvz-2-rax-scv-allin
+type = cheese
+difficulty = intermediate
+era = both
+counters-soft = zvt-12-hatch
+map-strong = Outsider
+map-weak = Long rush distance
+reference = https://www.youtube.com/watch?v=JAdecKoQEuo | Stylish explains the build, first person
+reference = https://www.youtube.com/watch?v=5WOFjH8NPX0 | TSL2, Outsider, Fenix vs Kolll: against Overpool
+reference = https://www.youtube.com/watch?v=K_Y1-98M0vI | TSL2, Outsider, Morrow vs Kolll: held with good micro
+reference = https://liquipedia.net/starcraft/2_Rax_SCV_Allin_(vs._Zerg) | Liquipedia
+timing = estimated
+source = BuildOrderBase
+contributor = Build Order Studio | first version | 2026-12-05 | https://github.com/cketiel/buildorderstudio
+
+[steps]
+# time  frame  supply  item  | note
+0:00    0      4/10    SCV
+0:12    300    5/10    SCV
+0:25    600    6/10    SCV
+0:37    900    7/10    SCV
+0:50    1200   8/10    SCV
+0:50    1200   9/10    Supply Depot
+1:03    1500   9/10    SCV
+1:15    1800   10/18   Barracks  | Scout at 10
+1:19    1895   10/18   Barracks  | At 11; hide it
+1:24    2006   10/18   SCV
+1:36    2306   11/18   SCV
+1:49    2606   12/18   SCV
+2:02    2906   13/18   SCV
+2:02    2906   14/18   Supply Depot
+2:09    3095   14/18   Marine @done(Barracks)  | Marines before SCVs
+2:09    3095   15/18   Marine @done(Barracks)
+2:25    3455   16/18   Marine
+2:25    3455   17/18   Marine
+2:40    3815   18/26   Marine  | Out with 4-12 SCVs
+2:40    3815   19/26   Marine
+
+[variation 1 "vs 9 Pool" from 15]
+2:09    3095   14/18   Marine @done(Barracks)  | Out with eight
+2:09    3095   15/18   Marine @done(Barracks)
+2:25    3455   16/18   Marine @done(Barracks)
+2:25    3455   17/18   Marine @done(Barracks)
+2:40    3815   18/26   Marine @done(Barracks)
+2:40    3815   19/26   Marine @done(Barracks)
+2:55    4175   20/26   Marine @done(Barracks)
+2:55    4175   21/26   Marine @done(Barracks)
+
+[variation-opponent 1]
+0:00    0      4/9     Drone
+0:09    223    5/9     Drone
+0:17    408    6/9     Drone
+0:23    567    7/9     Drone
+0:29    706    8/9     Drone
+0:50    1200   9/9     Spawning Pool
+0:56    1338   8/9     Drone
+1:06    1585   9/9     Overlord
+1:40    2400   9/17    Zergling @done(Spawning Pool)
+1:40    2400   10/17   Zergling @done(Spawning Pool)
+1:40    2400   11/17   Zergling @done(Spawning Pool)
+1:53    2697   12/17   Hatchery
+
+[variation 2 "vs 9 Pool speed" from 15]
+2:09    3095   14/18   Marine @done(Barracks)  | Out with ten
+2:09    3095   15/18   Marine @done(Barracks)
+2:25    3455   16/18   Marine @done(Barracks)
+2:25    3455   17/18   Marine @done(Barracks)
+2:40    3815   18/26   Marine @done(Barracks)
+2:40    3815   19/26   Marine @done(Barracks)
+2:55    4175   20/26   Marine @done(Barracks)
+2:55    4175   21/26   Marine @done(Barracks)
+3:10    4535   22/26   Marine @done(Barracks)
+3:10    4535   23/26   Marine @done(Barracks)
+
+[variation-opponent 2]
+0:00    0      4/9     Drone
+0:09    223    5/9     Drone
+0:17    408    6/9     Drone
+0:23    567    7/9     Drone
+0:29    706    8/9     Drone
+0:50    1200   9/9     Spawning Pool
+0:56    1338   8/9     Extractor
+1:02    1497   7/9     Drone
+1:08    1636   8/9     Drone
+1:19    1883   9/9     Overlord
+1:44    2483   9/17    Zergling @done(Spawning Pool)
+1:44    2483   10/17   Zergling @done(Spawning Pool)
+1:54    2736   11/17   Zergling @done(Spawning Pool)
+2:00    2864   12/17   Metabolic Boost @gas(100)
+2:09    3078   12/17   Zergling
+2:23    3420   13/17   Zergling
+2:38    3762   14/17   Zergling

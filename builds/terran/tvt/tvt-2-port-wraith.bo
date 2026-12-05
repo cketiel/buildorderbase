@@ -1,0 +1,56 @@
+BuildOrderStudio build-order 1
+origin = scratch
+title = 2 Port Wraith
+race = Terran
+matchup = TvT
+id = tvt-2-port-wraith
+type = aggressive
+difficulty = intermediate
+era = modern
+map-strong = Neo Medusa
+map-weak = Python
+reference = https://liquipedia.net/starcraft/2_Port_Wraith_(vs._Terran) | Liquipedia
+timing = estimated
+source = BuildOrderBase
+contributor = Build Order Studio | first version | 2026-12-05 | https://github.com/cketiel/buildorderstudio
+
+[steps]
+# time  frame  supply  item  | note
+0:00    0      4/10    SCV
+0:12    300    5/10    SCV
+0:25    600    6/10    SCV
+0:37    900    7/10    SCV
+0:50    1200   8/10    SCV
+0:50    1200   9/10    Supply Depot  | Wall: weak to 2 Fact Vultures
+1:03    1500   9/10    SCV
+1:15    1800   10/18   SCV
+1:15    1800   11/18   Barracks
+1:28    2100   11/18   SCV
+1:28    2100   12/18   Refinery
+1:40    2400   12/18   SCV
+1:40    2400   13/18   Supply Depot
+2:06    3000   13/26   Marine @done(Barracks)
+2:06    3000   14/26   SCV
+2:18    3300   15/26   SCV
+2:32    3626   16/26   Factory
+3:22    4826   16/26   Vulture @done(Factory)  | With three or four Marines, hunt his Marines
+3:22    4826   18/26   SCV
+3:35    5126   19/26   SCV
+3:47    5426   20/26   SCV
+4:00    5726   21/26   SCV
+4:00    5726   22/26   Starport
+4:00    5726   22/26   Starport
+4:00    5726   22/26   Supply Depot
+4:09    5941   22/26   Machine Shop
+4:48    6867   22/34   Wraith @done(Starport)
+5:27    7793   24/34   Wraith
+5:46    8256   26/34   Control Tower
+6:25    9182   26/34   Spider Mines
+6:25    9182   26/34   SCV
+6:38    9482   27/34   SCV
+6:50    9782   28/34   SCV
+7:03    10082  29/34   SCV
+7:03    10082  30/34   Supply Depot
+7:23    10571  30/34   Cloaking Field @done(Control Tower)
+8:02    11497  30/42   Wraith
+8:02    11497  32/42   Vulture

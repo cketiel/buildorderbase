@@ -1,0 +1,112 @@
+BuildOrderStudio build-order 1
+origin = scratch
+title = 12 Hatch
+race = Zerg
+matchup = ZvZ
+id = zvz-12-hatch
+type = economic
+difficulty = advanced
+era = both
+counters-soft = zvz-12-pool
+counters-soft = zvz-9-hatch
+map-strong = Andromeda
+map-strong = God's Garden
+map-strong = Loki 2
+map-weak = Blue Storm
+reference = https://www.youtube.com/watch?v=O26BkauLV5E | VANT36.5 NSL 2016, Match Point, ZerO vs EffOrt: holding 9 Pool, Lair first
+reference = https://www.youtube.com/watch?v=rGEYja0WXfs | VANT36.5 NSL 2015, Fighting Spirit, ZerO vs July: cross-spawn Overlord
+reference = https://www.youtube.com/watch?v=yZtJNG-Bzpo | Match Point, Jaedong vs YellOw, 2010
+reference = https://liquipedia.net/starcraft/12_Hatch_(vs._Zerg) | Liquipedia
+timing = estimated
+source = BuildOrderBase
+contributor = Build Order Studio | first version | 2026-12-05 | https://github.com/cketiel/buildorderstudio
+
+[steps]
+# time  frame  supply  item  | note
+0:00    0      4/9     Drone
+0:09    223    5/9     Drone
+0:17    408    6/9     Drone
+0:23    567    7/9     Drone
+0:29    706    8/9     Drone
+0:43    1026   9/9     Overlord
+1:08    1626   9/17    Drone
+1:11    1710   10/17   Drone
+1:26    2052   11/17   Drone
+1:26    2052   12/17   Hatchery
+1:40    2396   11/17   Spawning Pool  | At 11
+1:45    2507   10/17   Extractor  | At 10
+1:50    2631   9/17    Drone
+1:55    2742   10/17   Drone
+2:09    3078   11/17   Drone
+2:31    3596   12/17   Zergling @done(Spawning Pool)
+2:38    3762   13/17   Zergling @done(Spawning Pool)
+2:41    3852   14/18   Zergling @done(Spawning Pool)
+2:49    4033   15/18   Lair @gas(100)
+2:52    4104   15/18   Zergling
+2:56    4194   16/18   Zergling
+3:06    4446   17/18   Zergling
+3:10    4536   18/18   Overlord
+3:28    4959   18/18   Metabolic Boost @gas(100)
+4:26    6348   18/26   Spire @done(Lair)
+
+[variation 1 "vs 9 Pool: cancel and Sunken" from 16]
+trigger = | His Zerglings arrive before the Hatchery
+2:09    3078   12/17   Creep Colony  | In the main; cancel the Hatchery as late as possible
+2:31    3596   11/17   Sunken Colony
+2:31    3596   11/17   Zergling @done(Spawning Pool)
+2:38    3762   12/17   Zergling @done(Spawning Pool)
+2:41    3852   13/18   Zergling @done(Spawning Pool)
+2:49    4033   14/18   Lair @gas(100)
+3:19    4757   14/18   Hatchery  | Replaced
+3:29    4996   13/18   Evolution Chamber
+3:55    5596   12/18   Spore Colony @done(Evolution Chamber)
+4:08    5921   12/18   Spire @done(Lair)
+
+[variation-opponent 1]
+0:00    0      4/9     Drone
+0:09    223    5/9     Drone
+0:17    408    6/9     Drone
+0:23    567    7/9     Drone
+0:29    706    8/9     Drone
+0:50    1200   9/9     Spawning Pool
+0:56    1338   8/9     Extractor
+1:09    1656   7/9     Overlord
+1:16    1815   7/9     Drone
+1:22    1963   8/9     Drone
+1:40    2400   9/17    Zergling @done(Spawning Pool)
+1:40    2400   10/17   Zergling @done(Spawning Pool)
+1:54    2736   11/17   Zergling @done(Spawning Pool)
+2:01    2889   12/17   Metabolic Boost @gas(100)
+2:09    3078   12/17   Zergling
+2:23    3420   13/17   Zergling
+2:38    3762   14/17   Zergling
+
+[variation 2 "vs 12 Hatch: mirror" from 16]
+trigger = | Same build: squeeze in Drones
+2:23    3420   12/17   Drone
+2:38    3762   13/17   Drone
+2:41    3852   14/18   Zergling @done(Spawning Pool)
+2:52    4104   15/18   Zergling @done(Spawning Pool)
+2:56    4194   16/18   Zergling @done(Spawning Pool)
+2:56    4194   17/18   Creep Colony
+3:08    4494   16/18   Sunken Colony
+3:08    4494   16/18   Lair @gas(100)
+3:08    4494   16/18   Extractor  | Second gas early
+4:11    5994   15/18   Spire @done(Lair)
+
+[variation-opponent 2]
+0:00    0      4/9     Drone
+0:09    223    5/9     Drone
+0:17    408    6/9     Drone
+0:23    567    7/9     Drone
+0:29    706    8/9     Drone
+0:43    1026   9/9     Overlord
+1:08    1626   9/17    Drone
+1:11    1710   10/17   Drone
+1:26    2052   11/17   Drone
+1:26    2052   12/17   Hatchery  | Natural
+1:40    2396   11/17   Spawning Pool
+1:45    2507   10/17   Extractor
+2:31    3596   9/17    Zergling @done(Spawning Pool)
+2:31    3596   10/17   Zergling @done(Spawning Pool)
+2:31    3596   11/17   Zergling @done(Spawning Pool)

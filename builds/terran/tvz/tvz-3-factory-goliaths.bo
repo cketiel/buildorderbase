@@ -1,0 +1,153 @@
+BuildOrderStudio build-order 1
+origin = scratch
+title = 3 Factory Goliaths
+race = Terran
+matchup = TvZ
+id = tvz-3-factory-goliaths
+type = aggressive
+difficulty = intermediate
+era = modern
+creator = Flash
+counters-soft = zvt-3-hatch-muta
+map-strong = Fighting Spirit
+reference = https://www.youtube.com/watch?v=QZRpEev4t_8 | Flash's guide: Fighting Spirit, Flash vs xxca, 2020
+reference = https://liquipedia.net/starcraft/3_Factory_Goliaths_(vs._Zerg) | Liquipedia
+timing = estimated
+source = BuildOrderBase
+contributor = Build Order Studio | first version | 2026-12-05 | https://github.com/cketiel/buildorderstudio
+
+[steps]
+# time  frame  supply  item  | note
+0:00    0      4/10    SCV
+0:12    300    5/10    SCV
+0:25    600    6/10    SCV
+0:37    900    7/10    SCV
+0:50    1200   8/10    SCV
+0:50    1200   9/10    Supply Depot
+1:03    1500   9/10    SCV
+1:15    1800   10/18   SCV
+1:15    1800   11/18   Barracks
+1:28    2100   11/18   SCV
+1:28    2100   12/18   Refinery
+2:06    3000   12/18   Marine @done(Barracks)
+2:06    3000   13/18   SCV
+2:18    3300   14/18   SCV
+2:31    3600   15/18   SCV
+2:31    3600   16/18   Supply Depot
+2:43    3900   16/18   SCV
+2:43    3900   17/18   Factory  | All SCVs off gas
+2:56    4200   17/26   SCV
+3:09    4500   18/26   SCV
+3:21    4800   19/26   SCV
+3:21    4800   20/26   Command Center  | Natural; full gas again
+3:34    5100   20/26   Vulture @done(Factory)
+3:53    5550   22/26   Vulture
+4:12    6000   24/26   Vulture  | Harass; watch the Spire timing
+4:12    6000   26/26   Supply Depot
+4:12    6000   26/26   Armory
+4:12    6000   26/26   Factory
+4:12    6000   26/26   Machine Shop
+5:02    7200   26/44   Terran Vehicle Plating 1 @done(Armory)
+5:02    7200   26/44   Goliath @done(Machine Shop)
+5:27    7793   28/44   Charon Boosters
+5:27    7793   28/44   SCV
+5:27    7793   29/44   SCV
+5:39    8093   30/44   SCV
+5:39    8093   31/44   SCV
+5:52    8393   32/44   SCV
+5:52    8393   33/44   SCV
+6:05    8693   34/44   SCV
+6:05    8693   35/44   Supply Depot
+6:06    8719   35/44   Factory
+6:06    8719   35/44   Engineering Bay
+6:06    8719   35/44   Supply Depot
+6:43    9619   35/60   Missile Turret @done(Engineering Bay)  | Two per base
+6:43    9619   35/60   Missile Turret
+6:43    9619   35/60   Refinery
+6:43    9619   35/60   Goliath  | Attack about 7:30
+6:45    9645   37/60   Goliath
+7:04    10108  39/60   Goliath
+7:16    10395  41/60   Goliath
+7:26    10627  43/60   Goliath
+7:36    10858  45/60   Goliath
+7:45    11090  47/60   Goliath
+7:55    11321  49/60   Goliath
+8:05    11553  51/60   Goliath
+8:14    11784  53/60   Goliath
+8:24    12016  55/60   Goliath
+8:34    12247  57/60   Goliath
+
+[variation 1 "vs 2 Hatch Muta" from 41]
+trigger = | Early Mutalisks
+6:05    8693   35/44   Engineering Bay  | Before the third Factory
+6:42    9593   35/52   Missile Turret @done(Engineering Bay)
+6:42    9593   35/52   Missile Turret
+6:42    9593   35/52   Missile Turret
+6:42    9593   35/52   Factory
+6:42    9593   35/52   Goliath
+6:45    9645   37/52   Goliath
+7:08    10193  39/52   Goliath
+7:23    10571  41/52   Goliath
+7:43    11034  43/52   Goliath
+8:02    11497  45/52   Goliath
+8:22    11960  47/52   Goliath
+8:41    12423  49/52   Goliath
+
+[variation-opponent 1]
+0:00    0      4/9     Drone
+0:09    223    5/9     Drone
+0:17    408    6/9     Drone
+0:23    567    7/9     Drone
+0:29    706    8/9     Drone
+0:43    1026   9/9     Overlord
+1:08    1626   9/17    Drone
+1:11    1710   10/17   Drone
+1:26    2052   11/17   Drone
+1:26    2052   12/17   Hatchery  | Natural
+1:40    2396   11/17   Spawning Pool
+1:45    2507   10/17   Drone
+1:49    2608   11/17   Extractor
+2:31    3596   10/17   Zergling @done(Spawning Pool)
+2:53    4134   11/18   Lair @gas(100)
+2:53    4134   11/18   Drone
+2:53    4134   12/18   Drone
+2:53    4134   13/18   Drone
+2:53    4134   14/18   Drone
+2:56    4194   15/18   Drone
+3:07    4476   16/18   Overlord
+3:56    5634   16/26   Spire @done(Lair)
+3:56    5634   15/26   Extractor
+3:56    5634   14/26   Overlord
+3:56    5634   14/26   Overlord
+5:12    7434   14/42   Mutalisk @done(Spire)
+5:12    7434   16/42   Mutalisk @done(Spire)
+5:12    7434   18/42   Mutalisk @done(Spire)
+5:24    7731   20/42   Mutalisk @done(Spire)
+5:44    8194   22/42   Mutalisk @done(Spire)
+6:03    8657   24/42   Mutalisk @done(Spire)
+
+[variation 2 "Second timing" from 41]
+trigger = | After the Goliath push
+6:06    8719   35/44   Factory
+6:45    9645   35/52   Terran Vehicle Weapons 1
+7:23    10571  35/52   Factory
+8:02    11497  35/52   Factory
+8:02    11497  35/52   Academy
+8:53    12697  35/52   Comsat Station  | Answers Hold Lurker
+9:20    13349  35/52   Tank Siege Mode
+9:59    14275  35/52   Siege Tank
+10:38   15200  37/52   Siege Tank
+10:57   15663  39/52   Goliath
+11:17   16126  41/52   Goliath
+11:36   16589  43/52   Goliath
+11:56   17052  45/52   Goliath
+12:15   17515  47/52   Goliath
+12:35   17978  49/52   Goliath
+12:35   17978  51/52   Supply Depot
+13:00   18578  51/60   Goliath
+13:13   18904  53/60   Goliath
+13:33   19367  55/60   Goliath
+13:52   19830  57/60   Goliath
+13:52   19830  59/60   Supply Depot
+14:18   20430  59/68   Goliath
+14:31   20756  61/68   Goliath

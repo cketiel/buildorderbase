@@ -1,4 +1,4 @@
-# BuildBase help
+# Build Order Studio help
 
 > Being written. The texts are not published yet.
 

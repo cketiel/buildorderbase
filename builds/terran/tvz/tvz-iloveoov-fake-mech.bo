@@ -1,0 +1,136 @@
+BuildOrderStudio build-order 1
+origin = scratch
+title = Fake Mech (Valkonic)
+race = Terran
+matchup = TvZ
+id = tvz-iloveoov-fake-mech
+type = balanced
+difficulty = advanced
+era = classic
+creator = iloveoov
+counters-soft = zvt-2-hatch-muta
+counters-soft = zvt-2-hatch-lurker
+map-strong = Sin Chupung-Ryeong
+map-strong = Byzantium III
+reference = https://tl.net/tlpd/games/11277_iloveoov_vs_ZerO | iloveoov vs ZerO: against economic 2 Hatch Hydra
+reference = https://tl.net/tlpd/games/11541_fantasy_vs_Luxury | Fantasy vs Luxury: against fast Hydra/Lurker
+reference = https://tl.net/tlpd/games/11719_fantasy_vs_Jaedong | Fantasy vs Jaedong: 2 Hatch Hydra break into Muta
+reference = https://www.youtube.com/watch?v=VIrvS7atz_8 | Canata vs Jaedong: the 8 Rax variant
+reference = https://liquipedia.net/starcraft/Iloveoov_Fake_Mech | Liquipedia
+timing = estimated
+source = BuildOrderBase
+contributor = Build Order Studio | first version | 2026-12-05 | https://github.com/cketiel/buildorderstudio
+
+[steps]
+# time  frame  supply  item  | note
+0:00    0      4/10    SCV
+0:12    300    5/10    SCV
+0:25    600    6/10    SCV
+0:37    900    7/10    SCV
+0:38    920    8/10    Supply Depot
+0:50    1200   8/10    SCV
+1:03    1500   9/10    SCV
+1:15    1800   10/18   SCV
+1:15    1800   11/18   Barracks
+1:28    2100   11/18   SCV
+1:28    2100   12/18   Refinery
+2:06    3000   12/18   Marine @done(Barracks)
+2:06    3000   13/18   SCV
+2:18    3300   14/18   SCV
+2:18    3300   15/18   Supply Depot
+2:31    3600   15/18   SCV
+2:32    3626   16/18   Factory
+3:22    4826   16/26   Vulture @done(Factory)  | One or two: threaten a run-by
+3:22    4826   18/26   Starport @done(Factory)
+3:30    5015   18/26   Machine Shop
+4:09    5941   18/26   Spider Mines @done(Machine Shop)
+4:48    6867   18/26   Wraith @done(Starport)  | Scout and snipe Overlords
+5:46    8256   20/26   Tank Siege Mode
+5:46    8256   20/26   Command Center  | At 400 minerals
+5:46    8256   20/26   Engineering Bay
+6:06    8719   20/26   Armory
+6:25    9182   20/26   Control Tower
+7:14    10339  20/36   Valkyrie @done(Control Tower)
+7:14    10339  23/36   Missile Turret
+7:14    10339  23/36   Academy
+7:14    10339  23/36   Barracks
+7:14    10339  23/36   Barracks
+7:14    10339  23/36   Barracks
+8:04    11539  23/36   Stim Packs @done(Academy)
+8:51    12654  23/36   U-238 Shells
+8:51    12654  23/36   Engineering Bay
+
+[variation 1 "vs fast Hydralisk Den" from 25]
+trigger = | A fast Den on two bases: a Hydra all-in
+6:25    9182   20/26   Siege Tank
+7:04    10108  22/36   Siege Tank
+7:04    10108  24/36   Bunker
+7:04    10108  24/36   Engineering Bay
+7:04    10108  24/36   Academy
+
+[variation-opponent 1]
+0:00    0      4/9     Drone
+0:09    223    5/9     Drone
+0:17    408    6/9     Drone
+0:23    567    7/9     Drone
+0:29    706    8/9     Drone
+0:43    1026   9/9     Overlord
+1:08    1626   9/17    Drone
+1:11    1710   10/17   Drone
+1:26    2052   11/17   Drone
+1:26    2052   12/17   Hatchery  | Natural
+1:40    2396   11/17   Spawning Pool
+1:45    2507   10/17   Drone
+1:49    2608   11/17   Extractor
+2:34    3671   10/17   Hydralisk Den @done(Spawning Pool)
+2:59    4271   9/18    Hydralisk
+2:59    4271   10/18   Hydralisk
+3:03    4366   11/18   Hydralisk
+3:13    4597   12/18   Hydralisk
+3:22    4829   13/18   Hydralisk
+3:32    5060   14/18   Hydralisk
+3:42    5292   15/18   Hydralisk
+3:51    5523   16/18   Hydralisk
+
+[variation 2 "vs 2 Hatch Lair, no Den" from 25]
+trigger = | Mutalisks coming
+5:46    8256   20/26   Engineering Bay
+6:24    9156   20/26   Missile Turret @done(Engineering Bay)
+6:24    9156   20/26   Missile Turret
+6:24    9156   20/26   Armory
+6:25    9182   20/26   Control Tower
+7:14    10356  20/36   Valkyrie @done(Control Tower)
+8:02    11497  23/36   Valkyrie
+
+[variation-opponent 2]
+0:00    0      4/9     Drone
+0:09    223    5/9     Drone
+0:17    408    6/9     Drone
+0:23    567    7/9     Drone
+0:29    706    8/9     Drone
+0:43    1026   9/9     Overlord
+1:08    1626   9/17    Drone
+1:11    1710   10/17   Drone
+1:26    2052   11/17   Drone
+1:26    2052   12/17   Hatchery  | Natural
+1:40    2396   11/17   Spawning Pool
+1:45    2507   10/17   Drone
+1:49    2608   11/17   Extractor
+2:31    3596   10/17   Zergling @done(Spawning Pool)
+2:53    4134   11/18   Lair @gas(100)
+2:53    4134   11/18   Drone
+2:53    4134   12/18   Drone
+2:53    4134   13/18   Drone
+2:53    4134   14/18   Drone
+2:56    4194   15/18   Drone
+3:07    4476   16/18   Overlord
+3:56    5634   16/26   Spire @done(Lair)
+3:56    5634   15/26   Extractor
+3:56    5634   14/26   Overlord
+3:56    5634   14/26   Overlord
+5:12    7434   14/42   Mutalisk @done(Spire)
+5:12    7434   16/42   Mutalisk @done(Spire)
+5:12    7434   18/42   Mutalisk @done(Spire)
+5:24    7731   20/42   Mutalisk @done(Spire)
+5:44    8194   22/42   Mutalisk @done(Spire)
+6:03    8657   24/42   Mutalisk @done(Spire)

@@ -1,0 +1,63 @@
+BuildOrderStudio build-order 1
+origin = scratch
+title = 2 Hatch Lurker
+race = Zerg
+matchup = ZvP
+id = zvp-2-hatch-lurker
+type = aggressive
+difficulty = intermediate
+era = classic
+reference = https://liquipedia.net/starcraft/2_Hatch_Lurker_(vs._Protoss) | Liquipedia
+timing = estimated
+source = BuildOrderBase
+contributor = Build Order Studio | first version | 2026-12-05 | https://github.com/cketiel/buildorderstudio
+
+[steps]
+# time  frame  supply  item  | note
+0:00    0      4/9     Drone
+0:09    223    5/9     Drone
+0:17    408    6/9     Drone
+0:23    567    7/9     Drone
+0:29    706    8/9     Drone
+0:34    829    9/9     Extractor  | Trick at 80 minerals: cancel after the Drone
+0:43    1026   8/9     Drone
+0:57    1368   9/9     Overlord
+1:22    1968   9/17    Drone
+1:26    2052   10/17   Drone
+1:40    2394   11/17   Drone
+1:47    2569   12/17   Hatchery @min(300)  | Natural
+2:11    3125   11/17   Spawning Pool @min(200)  | At 11/16
+2:17    3283   10/17   Drone
+3:01    4325   11/17   Zergling @done(Spawning Pool)  | Four larvae saved
+3:01    4325   12/17   Zergling @done(Spawning Pool)
+3:01    4325   13/17   Zergling @done(Spawning Pool)
+3:03    4369   14/18   Zergling @done(Spawning Pool)
+3:03    4369   15/18   Extractor  | At 14/16
+3:16    4667   14/18   Drone
+3:17    4711   15/18   Overlord
+3:30    5009   15/18   Drone
+3:30    5009   16/18   Metabolic Boost @gas(100)
+3:32    5053   16/18   Zergling
+3:44    5351   17/26   Zergling
+3:46    5395   18/26   Drone
+3:52    5532   19/26   Extractor  | Natural
+4:04    5810   18/26   Creep Colony  | Against sneaking Probes
+4:16    6110   17/26   Sunken Colony
+5:17    7549   17/26   Lair @gas(100)
+6:03    8660   17/26   Hydralisk Den @pct(50 Lair)
+6:50    9770   16/26   Drone
+7:13    10326  17/26   Drone
+7:29    10696  18/26   Drone
+7:40    10974  19/26   Drone
+7:59    11419  20/26   Overlord
+8:08    11641  20/26   Zergling
+8:46    12530  21/34   Lurker Aspect @done(Hydralisk Den)
+9:00    12863  21/34   Hydralisk
+9:14    13196  22/34   Hydralisk
+9:28    13530  23/34   Hydralisk
+9:42    13863  24/34   Hydralisk
+10:00   14308  25/34   Overlord
+10:10   14530  25/34   Lurker @done(Lurker Aspect)
+10:19   14752  26/34   Lurker @done(Lurker Aspect)
+10:28   14974  27/42   Lurker @done(Lurker Aspect)
+10:38   15196  28/42   Lurker @done(Lurker Aspect)

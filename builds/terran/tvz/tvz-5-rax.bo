@@ -1,0 +1,130 @@
+BuildOrderStudio build-order 1
+origin = scratch
+title = +1 5 Rax
+race = Terran
+matchup = TvZ
+id = tvz-5-rax
+type = aggressive
+difficulty = intermediate
+era = modern
+counters = zvt-3-hatch-before-pool
+counters-soft = zvt-3-hatch-muta
+reference = https://www.youtube.com/watch?v=cB045NUlfhE | Flash explains +1 5 Rax
+reference = https://tl.net/tlpd/korean/games/71328_Flash_vs_ZerO/vod | Flash vs ZerO
+reference = https://tl.net/tlpd/korean/games/72781_Flash_vs_HyuN | Flash vs HyuN, Bloody Ridge
+reference = https://tl.net/tlpd/korean/games/75877_Action_vs_Light | Light vs Action, La Mancha: +1 4 Rax
+reference = https://liquipedia.net/starcraft/5_Rax_(vs._Zerg) | Liquipedia
+timing = estimated
+source = BuildOrderBase
+contributor = Build Order Studio | first version | 2026-12-05 | https://github.com/cketiel/buildorderstudio
+
+[steps]
+# time  frame  supply  item  | note
+0:00    0      4/10    SCV
+0:12    300    5/10    SCV
+0:25    600    6/10    SCV
+0:37    900    7/10    SCV
+0:50    1200   8/10    SCV
+0:50    1200   9/10    Supply Depot  | Wall at the natural
+1:03    1500   9/10    SCV
+1:15    1800   10/18   SCV
+1:15    1800   11/18   Barracks  | Scout
+1:28    2100   11/18   SCV
+1:40    2400   12/18   SCV
+1:53    2700   13/18   SCV
+2:06    3000   14/18   SCV
+2:06    3000   15/18   Supply Depot
+2:18    3300   15/18   SCV
+2:18    3300   16/18   Command Center  | Natural
+2:18    3300   16/18   Marine @done(Barracks)
+2:31    3600   17/26   SCV
+2:43    3900   18/26   SCV
+2:56    4200   19/26   SCV
+3:09    4500   20/26   SCV
+3:21    4800   21/26   SCV
+3:21    4800   22/26   Supply Depot
+3:34    5100   22/36   SCV
+3:34    5100   23/36   Refinery
+3:34    5100   23/36   SCV
+3:46    5400   24/44   SCV
+3:46    5400   25/44   Engineering Bay
+3:46    5400   25/44   SCV
+3:59    5700   26/44   SCV
+3:59    5700   27/44   SCV
+4:12    6000   28/44   SCV
+4:12    6000   29/44   SCV
+4:12    6000   30/44   Academy
+4:38    6626   30/44   Terran Infantry Weapons 1 @done(Engineering Bay)
+4:38    6626   30/44   Barracks
+4:38    6626   30/44   Barracks
+5:17    7552   30/44   Stim Packs @done(Academy)
+5:17    7552   30/44   Barracks
+5:17    7552   30/44   Barracks
+5:36    8015   30/44   Comsat Station
+5:36    8015   30/44   Supply Depot
+5:36    8015   30/44   Supply Depot
+6:34    9404   30/60   U-238 Shells @done(Stim Packs)
+6:44    9636   30/60   Medic
+6:54    9867   31/60   Medic
+7:04    10099  32/60   Medic
+7:13    10330  33/60   Medic
+7:13    10330  34/60   Marine  | Move out with 16-20 Marines and 4-5 Medics
+7:13    10330  35/60   Marine
+7:13    10330  36/60   Marine
+7:23    10549  37/60   Marine
+7:28    10690  38/60   Marine
+7:28    10690  39/60   Marine
+7:28    10690  40/60   Marine
+7:32    10780  41/60   Marine
+7:38    10909  42/60   Marine
+7:44    11050  43/60   Marine
+7:44    11050  44/60   Marine
+7:44    11050  45/60   Marine
+7:52    11256  46/60   Factory
+7:52    11256  46/60   Missile Turret
+
+[variation 1 "SK Terran" from 45]
+6:44    9636   30/60   Medic
+6:54    9867   31/60   Medic
+7:04    10099  32/60   Medic
+7:13    10330  33/60   Medic
+7:13    10330  34/60   Marine
+7:13    10330  35/60   Marine
+7:13    10330  36/60   Marine
+7:23    10549  37/60   Marine
+7:28    10690  38/60   Marine
+7:28    10690  39/60   Marine
+7:28    10690  40/60   Marine
+7:32    10780  41/60   Marine
+7:52    11256  42/60   Factory
+8:43    12456  42/60   Starport
+9:10    13108  42/60   Starport
+10:08   14497  42/60   Science Facility
+10:28   14960  42/60   Control Tower
+10:28   14960  42/60   Engineering Bay
+11:07   15886  42/60   Terran Infantry Armor 1
+
+[variation 2 "3 Factory mech (Flash)" from 45]
+trigger = | Pressure during his Lair
+6:44    9636   30/60   Medic
+6:54    9867   31/60   Medic
+7:04    10099  32/60   Medic
+7:13    10330  33/60   Medic
+7:13    10330  34/60   Marine
+7:13    10330  35/60   Marine
+7:13    10330  36/60   Marine
+7:23    10549  37/60   Marine
+7:28    10690  38/60   Marine
+7:28    10690  39/60   Marine
+7:28    10690  40/60   Marine
+7:32    10780  41/60   Marine
+7:52    11256  42/60   Factory
+8:31    12182  42/60   Factory
+9:10    13108  42/60   Factory
+9:29    13571  42/60   Armory
+9:49    14034  42/60   Armory
+9:49    14034  42/60   Vulture
+10:08   14497  44/60   Machine Shop
+10:47   15423  44/60   Spider Mines
+11:26   16349  44/60   Terran Vehicle Weapons 1
+11:26   16349  44/60   Command Center  | Third, behind the Vultures

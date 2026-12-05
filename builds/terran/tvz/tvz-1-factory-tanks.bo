@@ -1,0 +1,46 @@
+BuildOrderStudio build-order 1
+origin = scratch
+title = Fast Tank Push
+race = Terran
+matchup = TvZ
+id = tvz-1-factory-tanks
+type = aggressive
+difficulty = intermediate
+era = classic
+counters-soft = zvt-3-hatch-muta
+reference = https://liquipedia.net/starcraft/1_Factory_Tanks_(vs._Zerg) | Liquipedia
+timing = estimated
+source = BuildOrderBase
+contributor = Build Order Studio | first version | 2026-12-05 | https://github.com/cketiel/buildorderstudio
+
+[steps]
+# time  frame  supply  item  | note
+0:00    0      4/10    SCV
+0:12    300    5/10    SCV
+0:25    600    6/10    SCV
+0:37    900    7/10    SCV
+0:50    1200   8/10    SCV
+0:50    1200   9/10    Supply Depot
+1:03    1500   9/10    SCV
+1:15    1800   10/18   SCV
+1:15    1800   11/18   Barracks
+1:28    2100   11/18   SCV
+1:40    2400   12/18   SCV
+1:40    2400   13/18   Barracks
+1:53    2700   13/18   SCV
+2:06    3000   14/18   SCV
+2:07    3026   15/18   Command Center
+2:31    3600   15/18   Marine @done(Barracks)
+2:31    3600   16/18   Refinery
+2:31    3600   16/18   Academy
+3:35    5126   16/28   Stim Packs @done(Academy)
+4:25    6326   16/28   Factory @done(Stim Packs)
+5:16    7526   16/28   Machine Shop @done(Factory)
+5:41    8126   16/28   Siege Tank @done(Machine Shop)
+5:51    8367   18/28   Factory @done(Machine Shop)
+6:10    8830   18/28   Machine Shop
+6:10    8830   18/28   Barracks
+6:49    9756   18/28   Siege Tank
+7:48    11145  20/28   Tank Siege Mode
+8:26    12071  20/28   Siege Tank
+9:05    12997  22/28   Siege Tank  | Push his natural with three, reinforcing

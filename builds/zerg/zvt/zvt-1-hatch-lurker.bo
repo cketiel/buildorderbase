@@ -1,0 +1,73 @@
+BuildOrderStudio build-order 1
+origin = scratch
+title = 1 Hatch Lurker
+race = Zerg
+matchup = ZvT
+id = zvt-1-hatch-lurker
+type = aggressive
+difficulty = intermediate
+era = classic
+counters = tvz-13-cc
+counters-soft = tvz-1-rax-fe
+reference = https://liquipedia.net/starcraft/1_Hatch_Lurker | Liquipedia
+timing = estimated
+source = BuildOrderBase
+contributor = Build Order Studio | first version | 2026-12-05 | https://github.com/cketiel/buildorderstudio
+
+[steps]
+# time  frame  supply  item  | note
+0:00    0      4/9     Drone
+0:09    223    5/9     Drone
+0:17    408    6/9     Drone
+0:23    567    7/9     Drone
+0:29    706    8/9     Drone
+0:50    1200   9/9     Spawning Pool
+0:56    1338   8/9     Drone
+1:01    1462   9/9     Extractor
+1:13    1740   8/9     Overlord  | At 8
+1:18    1879   8/9     Drone
+1:40    2400   9/17    Zergling @done(Spawning Pool)  | Six to eight: the first scout must die
+1:40    2400   10/17   Zergling @done(Spawning Pool)
+1:54    2736   11/17   Zergling @done(Spawning Pool)
+2:09    3078   12/17   Zergling
+2:09    3083   13/17   Lair @gas(100)
+2:23    3420   13/17   Drone
+2:38    3762   14/17   Drone
+2:40    3833   15/17   Hydralisk Den @pct(50 Lair)
+3:42    5303   14/17   Lurker Aspect @done(Hydralisk Den)
+3:42    5303   14/17   Overlord
+3:52    5535   14/17   Hydralisk  | Hidden mid-map
+4:02    5766   15/17   Hydralisk
+4:11    5998   16/25   Hydralisk
+4:21    6229   17/25   Hydralisk
+5:00    7155   18/25   Lurker @done(Lurker Aspect)
+5:39    8081   19/25   Lurker @done(Lurker Aspect)
+6:18    9007   20/25   Lurker @done(Lurker Aspect)
+6:57    9933   21/25   Lurker @done(Lurker Aspect)
+6:57    9933   22/25   Hatchery  | Into 2 Hatch Lurker
+
+[variation 1 "vs wall and Turret" from 11]
+trigger = | Bunker and Missile Turret at the ramp
+1:40    2400   9/17    Zergling @done(Spawning Pool)
+1:40    2400   10/17   Zergling @done(Spawning Pool)
+1:54    2736   11/17   Zergling @done(Spawning Pool)
+2:25    3453   12/17   Hatchery  | The rush is off: expand
+2:53    4120   11/17   Lair @gas(100)
+
+[variation-opponent 1]
+0:00    0      4/10    SCV
+0:12    300    5/10    SCV
+0:25    600    6/10    SCV
+0:37    900    7/10    SCV
+0:50    1200   8/10    SCV
+0:50    1200   9/10    Supply Depot  | Wall at the ramp
+1:03    1500   9/10    SCV
+1:15    1800   10/18   SCV
+1:15    1800   11/18   Barracks  | Wall
+1:19    1886   11/18   Supply Depot  | Wall, Zergling-tight
+2:06    3000   11/26   Marine @done(Barracks)
+2:06    3000   12/26   SCV
+2:18    3300   13/26   SCV
+2:31    3600   14/26   SCV
+2:31    3600   15/26   Refinery
+3:35    5126   15/26   Factory

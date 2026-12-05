@@ -1,0 +1,95 @@
+BuildOrderStudio build-order 1
+origin = scratch
+title = 3 Hatch Before Pool
+race = Zerg
+matchup = ZvT
+id = zvt-3-hatch-before-pool
+type = economic
+difficulty = advanced
+era = modern
+counters-soft = tvz-13-cc
+reference = https://www.youtube.com/watch?v=S1X32S-pWwY | NATE MSL final 2010, Odd-Eye, Jaedong vs Flash
+reference = https://www.youtube.com/watch?v=dKc7DiWDqr8 | 2010, Central Plains, Jaedong vs Light: protected rear expansion
+reference = https://www.youtube.com/watch?v=ZnbqnM-iZEE&t=1853 | 2017, Eye of the Storm, Jaedong vs Flash: into 3 Hatch Lurker drop
+reference = https://liquipedia.net/starcraft/3_Hatch_Before_Pool_(vs._Terran) | Liquipedia
+timing = estimated
+source = BuildOrderBase
+contributor = Build Order Studio | first version | 2026-12-05 | https://github.com/cketiel/buildorderstudio
+
+[steps]
+# time  frame  supply  item  | note
+0:00    0      4/9     Drone
+0:09    223    5/9     Drone
+0:17    408    6/9     Drone
+0:23    567    7/9     Drone
+0:29    706    8/9     Drone
+0:43    1026   9/9     Overlord  | The first Overlord to a spawn's natural
+1:08    1626   9/17    Drone
+1:11    1710   10/17   Drone
+1:26    2052   11/17   Drone
+1:26    2052   12/17   Hatchery  | Natural; the ninth Drone scouts
+1:40    2394   11/17   Drone
+1:54    2736   12/17   Drone
+2:09    3078   13/17   Drone
+2:09    3078   14/17   Hatchery  | Third base
+2:14    3191   13/17   Spawning Pool
+
+[variation 1 "vs wall or 1 Rax FE" from 11]
+trigger = | Wall-in, or Barracks first
+1:40    2394   11/17   Drone
+1:54    2736   12/17   Drone
+2:09    3078   13/17   Drone
+2:09    3078   14/17   Hatchery  | In the main: safer
+2:14    3191   13/17   Spawning Pool
+3:24    4878   12/19   Creep Colony @done(Hatchery)
+3:37    5178   11/19   Sunken Colony  | Natural, at once
+
+[variation-opponent 1]
+0:00    0      4/10    SCV
+0:12    300    5/10    SCV
+0:25    600    6/10    SCV
+0:37    900    7/10    SCV
+0:50    1200   8/10    SCV
+0:50    1200   9/10    Supply Depot
+1:03    1500   9/10    SCV
+1:15    1800   10/18   SCV
+1:15    1800   11/18   Barracks
+1:28    2100   11/18   SCV
+1:40    2400   12/18   SCV
+1:53    2700   13/18   SCV
+2:06    3000   14/18   SCV
+2:06    3000   15/18   Command Center  | Natural
+2:06    3000   15/18   Marine @done(Barracks)
+2:07    3026   16/18   Supply Depot
+2:13    3175   16/18   Bunker
+2:19    3323   16/18   Refinery
+2:27    3508   16/18   Engineering Bay
+3:05    4408   16/26   Missile Turret @done(Engineering Bay)
+
+[variation 2 "vs Barracks first" from 11]
+trigger = | Barracks before CC: a hard counter
+1:40    2394   11/17   Drone
+1:44    2489   12/17   Spawning Pool  | No third Hatchery
+2:34    3689   11/17   Zergling @done(Spawning Pool)
+2:34    3689   12/17   Zergling @done(Spawning Pool)
+2:34    3689   13/17   Zergling @done(Spawning Pool)
+
+[variation-opponent 2]
+0:00    0      4/10    SCV
+0:12    300    5/10    SCV
+0:25    600    6/10    SCV
+0:37    900    7/10    SCV
+0:50    1200   8/10    SCV
+0:50    1200   9/10    Supply Depot
+1:03    1500   9/10    SCV
+1:15    1800   10/18   SCV
+1:15    1800   11/18   Barracks
+1:28    2100   11/18   SCV
+1:40    2400   12/18   SCV
+1:40    2400   13/18   Barracks
+2:31    3600   13/18   Marine @done(Barracks)
+2:31    3600   14/18   Marine
+2:46    3960   15/18   Marine
+2:46    3960   16/18   Supply Depot
+2:46    3960   16/18   Marine
+3:01    4320   17/18   Marine

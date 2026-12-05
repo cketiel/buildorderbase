@@ -1,0 +1,247 @@
+BuildOrderStudio build-order 1
+origin = scratch
+title = +1 Zealot/Archon
+race = Protoss
+matchup = PvZ
+id = pvz-plus1-zealot-archon
+type = aggressive
+difficulty = intermediate
+era = classic
+alias = 4 Gate 2 Archon
+parent = pvz-forge-fe
+counters = zvp-3-base-spire-into-5-hatch-hydra
+reference = https://tl.net/tlpd/games/10686_JangBi_vs_ZerO/vod | 2008, Neo Harmony, JangBi vs ZerO
+reference = https://tl.net/forum/viewmessage.php?topic_id=84601 | Translation of a Korean article
+reference = https://liquipedia.net/starcraft/Plus1_Zealot/Archon_Timing_Attack_(vs._Zerg) | Liquipedia
+timing = estimated
+source = BuildOrderBase
+contributor = Build Order Studio | first version | 2026-12-05 | https://github.com/cketiel/buildorderstudio
+
+[steps]
+# time  frame  supply  item  | note
+0:00    0      4/9     Probe
+0:12    300    5/9     Probe
+0:25    600    6/9     Probe
+0:37    900    7/9     Probe
+0:38    920    8/9     Pylon
+0:50    1200   8/9     Probe
+1:03    1500   9/17    Probe
+1:05    1562   10/17   Forge
+1:15    1800   10/17   Probe
+1:28    2100   11/17   Probe
+1:40    2400   12/17   Probe
+1:40    2400   13/17   Photon Cannon
+1:43    2455   13/17   Photon Cannon
+1:53    2700   13/17   Probe
+2:06    3000   14/17   Probe
+2:06    3000   15/17   Pylon
+2:18    3300   15/17   Probe
+2:31    3600   16/25   Probe
+2:43    3900   17/25   Probe
+2:43    3900   18/25   Nexus
+2:43    3900   18/25   Gateway
+2:56    4200   18/25   Probe
+2:56    4200   19/25   Assimilator
+3:21    4800   19/25   Cybernetics Core
+4:19    6189   19/34   Stargate @done(Cybernetics Core)  | A Corsair to scout
+4:58    7115   19/34   Protoss Ground Weapons 1 @gas(100)
+4:58    7115   19/34   Zealot
+4:58    7115   21/34   Gateway
+5:37    8041   21/34   Corsair @done(Stargate)
+6:16    8967   23/34   Citadel of Adun
+7:14    10356  23/34   Leg Enhancements @done(Citadel of Adun)
+8:32    12208  23/34   Templar Archives @done(Citadel of Adun)
+8:32    12208  23/34   Gateway
+8:32    12208  23/34   Gateway
+9:31    13597  23/34   High Templar @done(Templar Archives)  | Merge into an Archon
+10:29   14986  25/34   High Templar @done(Templar Archives)
+11:27   16375  27/34   High Templar  | A second Archon
+12:26   17763  29/34   High Templar
+12:26   17763  31/34   Zealot
+12:26   17763  33/34   Pylon
+12:44   18213  33/42   Zealot
+12:44   18213  35/42   Zealot
+12:51   18363  37/42   Zealot
+
+[variation 1 "Faster tech" from 17]
+trigger = | Tech 35 s sooner, 250 minerals less
+2:22    3397   15/17   Nexus
+2:31    3619   15/25   Gateway
+2:35    3693   15/25   Probe
+2:40    3832   16/25   Pylon
+2:47    3993   16/25   Probe
+2:49    4038   17/25   Assimilator
+3:09    4519   17/33   Cybernetics Core
+4:13    6027   17/42   Stargate @done(Cybernetics Core)
+4:52    6953   17/42   Protoss Ground Weapons 1 @gas(100)
+
+[variation 2 "After 1 Gate tech" from 1]
+trigger = | Corsair sooner, one base
+0:00    0      4/9     Probe
+0:12    300    5/9     Probe
+0:25    600    6/9     Probe
+0:37    900    7/9     Probe
+0:38    920    8/9     Pylon
+0:50    1200   8/9     Probe
+1:03    1500   9/17    Probe
+1:05    1562   10/17   Gateway
+1:15    1800   10/17   Probe
+1:28    2100   11/17   Probe
+1:28    2100   12/17   Assimilator
+1:43    2462   12/17   Cybernetics Core
+1:51    2645   12/17   Forge
+2:32    3626   12/17   Protoss Ground Weapons 1 @gas(100)
+3:11    4552   12/17   Citadel of Adun
+4:09    5941   12/17   Leg Enhancements @done(Citadel of Adun)
+5:27    7793   12/17   Templar Archives
+5:27    7793   12/17   Gateway
+5:27    7793   12/17   Nexus
+
+[variation 3 "No Corsair" from 25]
+trigger = | Confident: a faster attack, weaker against cheese
+4:00    5726   19/34   Protoss Ground Weapons 1 @gas(100)
+4:00    5726   19/34   Zealot
+4:00    5726   21/34   Gateway
+4:39    6652   21/34   Citadel of Adun
+5:37    8041   21/34   Leg Enhancements @done(Citadel of Adun)
+6:55    9893   21/34   Templar Archives @done(Citadel of Adun)
+6:55    9893   21/34   Gateway
+6:55    9893   21/34   Gateway
+7:53    11282  21/34   High Templar @done(Templar Archives)
+8:52    12671  23/34   High Templar @done(Templar Archives)
+
+[variation 4 "No Spire" from 35]
+trigger = | Hydralisk/Lurker coming
+9:50    14060  23/34   Robotics Facility
+10:29   14986  23/34   Robotics Support Bay
+10:40   15260  23/34   Shuttle
+11:18   16160  25/34   Reaver  | Lurkers would tear the Zealots apart
+11:47   16838  29/34   Corsair
+
+[variation-opponent 4]
+0:00    0      4/9     Drone
+0:09    223    5/9     Drone
+0:17    408    6/9     Drone
+0:23    567    7/9     Drone
+0:29    706    8/9     Drone
+0:43    1026   9/9     Overlord
+1:08    1626   9/17    Drone
+1:11    1710   10/17   Drone
+1:26    2052   11/17   Drone
+1:26    2052   12/17   Hatchery  | Natural
+1:40    2396   11/17   Spawning Pool
+1:45    2507   10/17   Drone
+1:54    2736   11/17   Drone
+2:09    3078   12/17   Drone
+2:16    3253   13/17   Hatchery  | Third
+2:23    3420   12/17   Drone
+2:38    3762   13/17   Drone
+2:41    3852   14/18   Drone
+2:52    4104   15/18   Drone
+2:52    4104   16/18   Extractor
+3:56    5630   15/19   Lair @gas(100)
+4:15    6093   15/19   Hydralisk Den  | No Spire
+5:33    7945   14/19   Lurker Aspect @done(Lair)
+5:43    8177   14/19   Hydralisk
+5:53    8408   15/19   Hydralisk
+6:02    8640   16/19   Hydralisk
+6:12    8871   17/19   Hydralisk
+6:22    9103   18/19   Hydralisk
+6:22    9103   19/19   Overlord
+6:47    9703   19/27   Hydralisk
+6:47    9703   20/27   Hydralisk
+6:51    9797   21/27   Hydralisk
+7:01    10029  22/27   Hydralisk
+7:10    10260  23/27   Hydralisk
+7:20    10492  24/27   Hydralisk
+7:30    10723  25/27   Hydralisk
+
+[variation 5 "vs 3 Hatch Muta" from 35]
+trigger = | Natural gas, only three Hatcheries
+9:31    13597  23/34   High Templar @done(Templar Archives)  | One Archon
+10:29   14986  25/34   High Templar @done(Templar Archives)
+10:29   14986  27/34   Photon Cannon  | Main
+10:29   14986  27/34   Photon Cannon  | Main
+10:29   14986  27/34   Photon Cannon  | Main
+11:08   15912  27/34   Corsair
+11:47   16838  29/34   Corsair
+
+[variation-opponent 5]
+0:00    0      4/9     Drone
+0:09    223    5/9     Drone
+0:17    408    6/9     Drone
+0:23    567    7/9     Drone
+0:29    706    8/9     Drone
+0:43    1026   9/9     Overlord
+1:08    1626   9/17    Drone
+1:11    1710   10/17   Drone
+1:26    2052   11/17   Drone
+1:26    2052   12/17   Hatchery  | Natural
+1:40    2396   11/17   Spawning Pool
+1:45    2507   10/17   Drone
+1:54    2736   11/17   Drone
+2:09    3078   12/17   Drone
+2:16    3253   13/17   Hatchery  | Third
+2:23    3420   12/17   Drone
+2:38    3762   13/17   Drone
+2:41    3852   14/18   Drone
+2:52    4104   15/18   Drone
+2:52    4104   16/18   Extractor
+3:56    5630   15/19   Lair @gas(100)
+3:56    5630   15/19   Extractor  | Natural
+4:59    7130   14/19   Spire @done(Lair)
+6:15    8930   13/19   Mutalisk @done(Spire)
+6:15    8930   15/19   Mutalisk @done(Spire)
+6:15    8930   17/19   Mutalisk @done(Spire)
+6:15    8930   19/19   Overlord
+6:40    9530   19/27   Mutalisk @done(Spire)
+6:40    9530   21/27   Mutalisk @done(Spire)
+6:40    9530   23/27   Mutalisk @done(Spire)
+6:54    9866   25/27   Mutalisk @done(Spire)
+6:54    9866   27/27   Overlord
+7:19    10466  27/35   Mutalisk @done(Spire)
+7:33    10792  29/35   Mutalisk @done(Spire)
+
+[variation 6 "vs fast Lurkers" from 35]
+trigger = | Lurkers soon: a contain
+8:32    12208  23/34   Gateway
+8:32    12208  23/34   Gateway
+9:50    14060  23/34   Robotics Facility
+10:29   14986  23/34   Observatory
+10:58   15680  23/34   Observer
+11:56   17069  24/34   Singularity Charge
+12:35   17995  24/34   Dark Templar @done(Templar Archives)  | Harass through the contain
+
+[variation-opponent 6]
+0:00    0      4/9     Drone
+0:09    223    5/9     Drone
+0:17    408    6/9     Drone
+0:23    567    7/9     Drone
+0:29    706    8/9     Drone
+0:43    1026   9/9     Overlord
+1:08    1626   9/17    Drone
+1:11    1710   10/17   Drone
+1:26    2052   11/17   Drone
+1:26    2052   12/17   Hatchery  | Natural
+1:40    2396   11/17   Spawning Pool
+1:45    2507   10/17   Drone
+1:54    2736   11/17   Drone
+2:09    3078   12/17   Drone
+2:16    3253   13/17   Hatchery  | Third
+2:23    3420   12/17   Drone
+2:38    3762   13/17   Drone
+2:41    3852   14/18   Drone
+2:52    4104   15/18   Drone
+2:52    4104   16/18   Extractor
+3:56    5630   15/19   Lair @gas(100)
+4:27    6380   15/19   Hydralisk Den @pct(50 Lair)
+5:33    7945   14/19   Lurker Aspect @done(Lair)
+5:43    8177   14/19   Hydralisk
+5:53    8408   15/19   Hydralisk
+6:02    8640   16/19   Hydralisk
+6:12    8871   17/19   Hydralisk
+6:51    9797   18/19   Lurker @done(Lurker Aspect)
+6:51    9797   19/19   Overlord
+7:30    10723  19/27   Lurker @done(Lurker Aspect)
+8:09    11649  20/27   Lurker @done(Lurker Aspect)
+8:48    12575  21/27   Lurker @done(Lurker Aspect)

@@ -1,0 +1,76 @@
+BuildOrderStudio build-order 1
+origin = scratch
+title = 2 Port Wraith
+race = Terran
+matchup = TvZ
+id = tvz-2-port-wraith
+type = aggressive
+difficulty = advanced
+era = both
+creator = ElkY
+map-strong = Neo Medusa
+map-weak = Python
+reference = https://www.youtube.com/watch?v=oiESHyZuAs8 | HiyA's 2 Port Wraith guide
+reference = https://tl.net/tlpd/games/12335_Calm_vs_Leta/vod | Leta vs Calm
+reference = https://tl.net/tlpd/games/9442_Kwanro_vs_Lomo/vod | Lomo vs Kwanro
+reference = https://tl.net/tlpd/games/11043_Jaedong_vs_Light/vod | Light vs Jaedong
+reference = https://liquipedia.net/starcraft/2_Port_Wraith_(vs._Zerg) | Liquipedia
+timing = estimated
+source = BuildOrderBase
+contributor = Build Order Studio | first version | 2026-12-05 | https://github.com/cketiel/buildorderstudio
+
+[steps]
+# time  frame  supply  item  | note
+0:00    0      4/10    SCV
+0:12    300    5/10    SCV
+0:25    600    6/10    SCV
+0:37    900    7/10    SCV
+0:50    1200   8/10    SCV
+0:50    1200   9/10    Supply Depot  | Zergling-safe wall
+1:03    1500   9/10    SCV
+1:15    1800   10/18   SCV
+1:15    1800   11/18   Barracks
+1:28    2100   11/18   SCV
+1:28    2100   12/18   Refinery
+1:31    2182   12/18   Supply Depot  | Started at 13 by the Barracks SCV, finished after it
+2:06    3000   12/26   Marine @done(Barracks)
+2:06    3000   13/26   SCV
+2:18    3300   14/26   SCV
+2:31    3600   15/26   SCV
+2:32    3626   16/26   Factory
+3:22    4826   16/26   Vulture @done(Factory)  | Two or three, to harass
+3:41    5276   18/26   Vulture
+3:41    5276   20/26   SCV
+3:54    5576   21/26   SCV
+3:54    5576   22/26   Starport
+3:54    5576   22/26   Starport
+3:54    5576   22/26   Supply Depot
+4:38    6626   22/34   Wraith @done(Starport)
+5:07    7330   24/34   Wraith
+5:07    7330   26/34   SCV
+5:20    7630   27/34   SCV
+5:33    7930   28/34   SCV
+5:45    8230   29/34   SCV
+5:45    8230   30/34   Supply Depot
+5:46    8256   30/34   Wraith
+6:25    9182   32/42   Wraith
+6:25    9182   34/42   Engineering Bay  | When a Spire is seen
+7:03    10082  34/42   Missile Turret @done(Engineering Bay)
+7:03    10082  34/42   Command Center  | Natural
+
+[variation 1 "Into M&M" from 34]
+trigger = | The common path: he answers with Hydralisks
+6:25    9182   34/42   Command Center
+6:25    9182   34/42   Academy
+6:25    9182   34/42   Barracks
+6:25    9182   34/42   Barracks
+7:16    10382  34/42   Stim Packs @done(Academy)
+7:16    10382  34/42   Engineering Bay
+7:53    11282  34/52   Terran Infantry Weapons 1 @done(Engineering Bay)
+
+[variation 2 "Cloak against Mutalisks" from 34]
+trigger = | The harassment falters
+6:45    9645   34/42   Control Tower
+7:43    11034  34/42   Cloaking Field @done(Control Tower)
+7:43    11034  34/42   Command Center
+7:43    11034  34/42   Engineering Bay

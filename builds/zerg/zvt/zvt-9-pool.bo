@@ -1,0 +1,87 @@
+BuildOrderStudio build-order 1
+origin = scratch
+title = 9 Pool
+race = Zerg
+matchup = ZvT
+id = zvt-9-pool
+type = aggressive
+difficulty = beginner
+era = both
+counters = tvz-13-cc
+counters = tvz-bunker-rush
+counters-soft = tvz-1-rax-fe
+reference = https://youtu.be/difMT6LXPmY?t=550 | BSL 9, La Mancha, G0rynich vs TerrOr: no gas against CC first
+reference = https://youtu.be/difMT6LXPmY?t=879 | BSL 9, Escalade, G0rynich vs TerrOr: into a Hydralisk bust
+reference = https://tl.net/tlpd/korean/games/27102_FanTaSy_vs_Jaedong/vod | Bacchus OSL 2009 final, Jaedong vs Fantasy: speed
+reference = https://liquipedia.net/starcraft/9_Pool_(vs._Terran) | Liquipedia
+timing = estimated
+source = BuildOrderBase
+contributor = Build Order Studio | first version | 2026-12-05 | https://github.com/cketiel/buildorderstudio
+
+[steps]
+# time  frame  supply  item  | note
+0:00    0      4/9     Drone
+0:09    223    5/9     Drone
+0:17    408    6/9     Drone
+0:23    567    7/9     Drone
+0:29    706    8/9     Drone
+0:50    1200   9/9     Spawning Pool
+0:56    1338   8/9     Drone
+1:01    1462   9/9     Extractor  | Cancel it after the Drone
+1:07    1601   8/9     Drone
+1:17    1848   9/9     Overlord  | At 10
+1:42    2448   9/17    Zergling @done(Spawning Pool)
+1:42    2448   10/17   Zergling @done(Spawning Pool)
+1:54    2736   11/17   Zergling @done(Spawning Pool)
+2:09    3078   12/17   Drone
+2:27    3519   13/17   Hatchery  | Natural
+
+[variation 1 "Speed" from 8]
+trigger = | Break his main
+1:01    1462   9/9     Extractor
+1:13    1740   8/9     Overlord  | At 8
+1:18    1879   8/9     Drone
+1:40    2400   9/17    Zergling @done(Spawning Pool)
+1:40    2400   10/17   Zergling @done(Spawning Pool)
+1:54    2736   11/17   Zergling @done(Spawning Pool)
+2:05    2988   12/17   Metabolic Boost @gas(100)  | Drones off gas
+2:09    3078   12/17   Zergling  | Without pause
+2:23    3420   13/17   Zergling
+2:38    3762   14/17   Zergling
+2:52    4104   15/17   Zergling
+3:06    4446   16/17   Zergling
+3:21    4788   17/17   Overlord
+3:46    5388   17/25   Zergling
+
+[variation 2 "vs CC first" from 8]
+trigger = | Command Center before Barracks
+1:01    1462   9/9     Extractor  | Cancelled
+1:07    1601   8/9     Drone
+1:17    1848   9/9     Overlord
+1:42    2448   9/17    Zergling @done(Spawning Pool)
+1:42    2448   10/17   Zergling @done(Spawning Pool)
+1:54    2736   11/17   Zergling @done(Spawning Pool)
+2:09    3078   12/17   Zergling  | Delay the Hatchery: break his natural
+2:23    3420   13/17   Zergling
+2:38    3762   14/17   Zergling
+2:52    4104   15/17   Zergling
+3:06    4446   16/17   Zergling
+3:21    4788   17/17   Overlord
+3:46    5388   17/25   Zergling
+3:46    5388   18/25   Hatchery
+
+[variation-opponent 2]
+0:00    0      4/10    SCV
+0:12    300    5/10    SCV
+0:25    600    6/10    SCV
+0:37    900    7/10    SCV
+0:50    1200   8/10    SCV
+0:50    1200   9/10    Supply Depot
+1:03    1500   9/10    SCV
+1:15    1800   10/18   SCV
+1:28    2100   11/18   SCV
+1:40    2400   12/18   SCV
+1:53    2700   13/18   SCV
+1:53    2700   14/18   Command Center  | Natural, before any Barracks
+2:06    3000   14/18   SCV
+2:06    3000   15/18   Barracks

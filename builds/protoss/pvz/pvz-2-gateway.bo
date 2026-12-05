@@ -1,0 +1,97 @@
+BuildOrderStudio build-order 1
+origin = scratch
+title = 2 Gateway
+race = Protoss
+matchup = PvZ
+id = pvz-2-gateway
+type = aggressive
+difficulty = intermediate
+era = both
+alias = Proxy Gateways
+map-strong = Longinus
+map-strong = Lost Temple
+map-strong = Destination
+map-strong = Heartbreak Ridge
+map-weak = Andromeda
+map-weak = Blue Storm
+map-weak = Luna
+reference = https://tl.net/tlpd/games/263_ChoJJa_vs_Reach/vod | 2005, Rush Hour, Chojja vs Reach: 9/10 Gateways
+reference = https://tl.net/tlpd/korean/games/1711_Reach_vs_sAviOr/vod | 2006, Arcadia, Reach vs sAviOr: proxy Gateways
+reference = https://tl.net/tlpd/korean/games/115587_mini_vs_ZerO/vod | 2012, New Sniper Ridge, Mini vs ZerO
+reference = https://www.youtube.com/watch?v=JSrO4XkIiok | 2005, Nightlight, Nal_rA vs Mondragon: proxy
+reference = https://liquipedia.net/starcraft/2_Gateway_(vs._Zerg) | Liquipedia
+timing = estimated
+source = BuildOrderBase
+contributor = Build Order Studio | first version | 2026-12-05 | https://github.com/cketiel/buildorderstudio
+
+[steps]
+# time  frame  supply  item  | note
+0:00    0      4/9     Probe
+0:12    300    5/9     Probe
+0:25    600    6/9     Probe
+0:37    900    7/9     Probe
+0:38    920    8/9     Pylon
+0:50    1200   8/9     Probe
+1:00    1445   9/17    Gateway  | At 9
+1:16    1815   9/17    Gateway  | At 9
+1:21    1939   9/17    Probe
+1:34    2239   10/17   Probe
+1:54    2715   11/17   Zealot @done(Gateway)
+1:54    2715   13/17   Pylon
+1:54    2715   13/17   Zealot
+2:19    3315   15/25   Zealot
+
+[variation 1 "Proxy 9/9" from 1]
+trigger = | The Zerg must not see the Gateways
+0:00    0      4/9     Probe
+0:12    300    5/9     Probe
+0:25    600    6/9     Probe
+0:37    900    7/9     Probe  | A Probe leaves at 7
+0:38    920    8/9     Pylon  | Proxy
+0:57    1370   8/17    Gateway  | Proxy, at 9
+1:13    1753   8/17    Gateway  | Proxy, at 9
+1:19    1892   8/17    Probe
+1:32    2192   9/17    Probe
+1:44    2492   10/17   Probe
+1:51    2653   11/17   Zealot @done(Gateway)
+1:51    2653   13/17   Pylon
+1:56    2782   13/17   Zealot
+2:16    3253   15/25   Zealot
+
+[variation 2 "9/10" from 1]
+0:00    0      4/9     Probe
+0:12    300    5/9     Probe
+0:25    600    6/9     Probe
+0:37    900    7/9     Probe
+0:38    920    8/9     Pylon
+0:50    1200   8/9     Probe
+1:00    1445   9/17    Gateway  | At 9
+1:05    1568   9/17    Probe
+1:19    1902   10/17   Gateway  | At 10
+1:24    2013   10/17   Probe
+1:57    2802   11/17   Zealot @done(Gateway)
+1:57    2802   13/17   Zealot
+1:57    2802   15/17   Pylon
+2:22    3402   15/25   Zealot
+
+[variation 3 "10/12, safer" from 1]
+trigger = | No Probe cut; proxy or at home
+0:00    0      4/9     Probe
+0:12    300    5/9     Probe
+0:25    600    6/9     Probe
+0:37    900    7/9     Probe
+0:38    920    8/9     Pylon
+0:50    1200   8/9     Probe
+1:03    1500   9/17    Probe
+1:05    1562   10/17   Gateway
+1:15    1800   10/17   Probe
+1:28    2100   11/17   Probe
+1:28    2100   12/17   Gateway
+1:40    2400   12/17   Probe
+2:06    3000   13/17   Zealot @done(Gateway)
+2:06    3000   15/17   Pylon
+2:06    3000   15/17   Probe
+2:18    3300   16/17   Probe
+2:24    3450   17/25   Zealot
+2:31    3600   19/25   Zealot
+2:31    3600   21/25   Pylon

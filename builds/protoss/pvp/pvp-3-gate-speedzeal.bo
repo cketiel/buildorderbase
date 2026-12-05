@@ -1,0 +1,61 @@
+BuildOrderStudio build-order 1
+origin = scratch
+title = 3 Gate Speedzeal
+race = Protoss
+matchup = PvP
+id = pvp-3-gate-speedzeal
+type = all-in
+difficulty = intermediate
+era = classic
+map-strong = Blue Storm
+map-strong = Python
+map-strong = Medusa
+map-weak = Heartbreak Ridge
+map-weak = Outsider
+map-weak = God's Garden
+reference = https://liquipedia.net/starcraft/3_Gate_Speedzeal_(vs._Protoss) | Liquipedia
+timing = estimated
+source = BuildOrderBase
+contributor = Build Order Studio | first version | 2026-12-05 | https://github.com/cketiel/buildorderstudio
+
+[steps]
+# time  frame  supply  item  | note
+0:00    0      4/9     Probe
+0:12    300    5/9     Probe
+0:25    600    6/9     Probe
+0:37    900    7/9     Probe
+0:38    920    8/9     Pylon
+0:50    1200   8/9     Probe
+1:03    1500   9/17    Probe
+1:05    1562   10/17   Gateway
+1:15    1800   10/17   Probe
+1:28    2100   11/17   Probe
+1:28    2100   12/17   Gateway
+1:40    2400   12/17   Probe
+2:06    3000   13/17   Zealot @done(Gateway)
+2:06    3000   15/17   Pylon
+2:06    3000   15/17   Probe
+2:18    3300   16/17   Probe
+2:24    3450   17/25   Zealot
+2:31    3600   19/25   Zealot
+2:31    3600   21/25   Pylon
+2:31    3600   21/25   Probe
+2:43    3900   22/25   Probe
+2:50    4050   23/33   Zealot
+2:56    4200   25/33   Zealot
+2:56    4200   27/33   Assimilator
+2:56    4200   27/33   Cybernetics Core
+2:56    4200   27/33   Pylon
+4:00    5726   27/41   Citadel of Adun @done(Cybernetics Core)
+4:00    5726   27/41   Gateway
+4:00    5726   27/41   Zealot
+4:00    5726   29/41   Zealot
+4:00    5726   31/41   Pylon
+4:58    7115   31/49   Leg Enhancements @done(Citadel of Adun)
+4:58    7115   31/49   Zealot
+4:58    7115   33/49   Zealot
+4:58    7115   35/49   Zealot
+4:58    7115   37/49   Pylon
+5:24    7715   37/57   Zealot  | Attack at 11 or 14 Zealots
+5:24    7715   39/57   Zealot
+5:24    7715   41/57   Zealot

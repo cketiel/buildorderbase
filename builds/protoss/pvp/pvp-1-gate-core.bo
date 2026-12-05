@@ -1,0 +1,94 @@
+BuildOrderStudio build-order 1
+origin = scratch
+title = 1 Gate Core
+race = Protoss
+matchup = PvP
+id = pvp-1-gate-core
+type = balanced
+difficulty = beginner
+era = both
+reference = https://liquipedia.net/starcraft/1_Gate_Core_(vs._Protoss) | Liquipedia
+timing = estimated
+source = BuildOrderBase
+contributor = Build Order Studio | first version | 2026-12-05 | https://github.com/cketiel/buildorderstudio
+
+[steps]
+# time  frame  supply  item  | note
+0:00    0      4/9     Probe
+0:12    300    5/9     Probe
+0:25    600    6/9     Probe
+0:37    900    7/9     Probe
+0:38    920    8/9     Pylon
+0:50    1200   8/9     Probe
+1:03    1500   9/17    Probe
+1:05    1562   10/17   Gateway
+1:15    1800   10/17   Probe
+1:28    2100   11/17   Probe
+1:28    2100   12/17   Assimilator
+1:40    2400   12/17   Probe
+1:43    2462   13/17   Cybernetics Core
+1:53    2700   13/17   Probe
+2:06    3000   14/17   Probe
+2:06    3000   15/17   Pylon
+2:18    3300   15/17   Probe
+2:31    3600   16/25   Probe
+2:31    3600   17/25   Dragoon @done(Cybernetics Core)
+3:11    4552   19/25   Singularity Charge
+3:30    5015   19/25   Dragoon
+
+[variation 1 "Zealot first" from 9]
+trigger = | A Zealot to harass or to block
+1:15    1800   10/17   Probe
+1:28    2100   11/17   Probe
+1:28    2100   12/17   Assimilator
+1:40    2400   12/17   Probe
+1:43    2462   13/17   Zealot @done(Gateway)
+1:53    2700   15/17   Probe
+1:53    2700   16/17   Pylon
+2:06    3000   16/17   Probe
+2:06    3015   17/17   Cybernetics Core
+2:44    3915   17/25   Dragoon @done(Cybernetics Core)
+
+[variation 2 "Two Zealots first (zzcore)" from 9]
+trigger = | Proxy Gateways suspected
+1:15    1800   10/17   Probe
+1:28    2100   11/17   Probe
+1:28    2100   12/17   Pylon
+1:40    2400   12/17   Probe
+1:43    2462   13/17   Zealot @done(Gateway)
+1:53    2700   15/25   Probe
+1:53    2700   16/25   Assimilator
+2:06    3000   16/25   Probe
+2:08    3062   17/25   Zealot
+2:18    3300   19/25   Probe
+2:18    3300   20/25   Cybernetics Core
+2:56    4200   20/25   Dragoon @done(Cybernetics Core)
+
+[variation-opponent 2]
+0:00    0      4/9     Probe
+0:12    300    5/9     Probe
+0:25    600    6/9     Probe
+0:37    900    7/9     Probe
+0:38    920    8/9     Pylon
+0:50    1200   8/9     Probe
+1:00    1445   9/17    Gateway
+1:16    1815   9/17    Gateway
+1:54    2715   9/17    Zealot @done(Gateway)
+1:54    2715   11/17   Zealot
+2:19    3315   13/17   Zealot
+2:19    3315   15/17   Zealot
+
+[variation 3 "Zealot, Core, Zealot" from 9]
+trigger = | A Zealot each side of the Core
+1:15    1800   10/17   Probe
+1:28    2100   11/17   Probe
+1:28    2100   12/17   Assimilator
+1:40    2400   12/17   Probe
+1:43    2462   13/17   Zealot @done(Gateway)
+1:53    2700   15/17   Probe
+1:53    2700   16/17   Pylon
+2:06    3000   16/17   Probe
+2:06    3015   17/17   Cybernetics Core
+2:18    3300   17/25   Probe
+2:18    3300   18/25   Zealot
+2:44    3915   20/25   Dragoon @done(Cybernetics Core)

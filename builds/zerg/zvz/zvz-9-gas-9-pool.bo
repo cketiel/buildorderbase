@@ -1,0 +1,104 @@
+BuildOrderStudio build-order 1
+origin = scratch
+title = 9 Gas 9 Pool
+race = Zerg
+matchup = ZvZ
+id = zvz-9-gas-9-pool
+type = aggressive
+difficulty = intermediate
+era = both
+counters-soft = zvz-9-pool
+counters = zvz-9-pool-speed-spire
+reference = https://www.youtube.com/watch?v=tUsqXqT-bUc | YellOw vs Jaedong, Outsider: against 9 Pool
+reference = https://tl.net/tlpd/games/19720_Kwanro_vs_YellOw%5BArnC%5D/vod | YellOw vs Kwanro, Destination: against 12 Pool
+reference = https://tl.net/tlpd/games/19722_EffOrt_vs_YellOw%5BArnC%5D/vod | YellOw vs EffOrt, Heartbreak Ridge: against 12 Hatch
+reference = https://liquipedia.net/starcraft/9_Gas,_9_Pool_(vs._Zerg) | Liquipedia
+timing = estimated
+source = BuildOrderBase
+contributor = Build Order Studio | first version | 2026-12-05 | https://github.com/cketiel/buildorderstudio
+
+[steps]
+# time  frame  supply  item  | note
+0:00    0      4/9     Drone
+0:09    223    5/9     Drone
+0:17    408    6/9     Drone
+0:23    567    7/9     Drone
+0:29    706    8/9     Drone
+0:43    1026   9/9     Overlord
+0:45    1076   9/9     Extractor  | At 50 minerals
+1:08    1632   8/17    Spawning Pool
+1:18    1876   7/17    Drone
+1:28    2098   8/17    Drone
+1:35    2283   9/17    Drone
+1:42    2442   10/17   Drone
+2:00    2859   11/17   Lair @gas(100)  | And Zergling speed; one Drone off gas
+2:28    3528   11/17   Metabolic Boost
+2:28    3528   11/17   Zergling @done(Spawning Pool)
+2:28    3528   12/17   Zergling @done(Spawning Pool)
+2:29    3553   13/17   Zergling @done(Spawning Pool)
+3:26    4917   14/17   Spire @done(Lair)  | One Drone back on gas
+3:26    4917   13/17   Overlord  | At 17
+4:42    6717   13/25   Mutalisk @done(Spire)
+4:44    6769   15/25   Mutalisk @done(Spire)
+5:23    7695   17/25   Mutalisk @done(Spire)
+
+[variation 1 "vs 9 Pool" from 15]
+trigger = | Two more Drones than him
+2:28    3528   11/17   Zergling @done(Spawning Pool)
+2:28    3528   12/17   Zergling @done(Spawning Pool)
+2:29    3553   13/17   Zergling @done(Spawning Pool)
+2:42    3870   14/17   Zergling
+2:56    4212   15/17   Zergling
+3:11    4554   16/17   Zergling
+3:26    4917   17/17   Spire @done(Lair)
+3:26    4917   16/17   Creep Colony  | Safety at the ramp
+3:39    5217   15/17   Sunken Colony
+4:42    6717   15/17   Mutalisk @done(Spire)
+4:42    6717   17/17   Overlord
+5:07    7317   17/25   Mutalisk @done(Spire)
+5:23    7695   19/25   Mutalisk @done(Spire)
+5:23    7695   21/25   Hatchery  | Expand after the Mutalisks
+
+[variation-opponent 1]
+0:00    0      4/9     Drone
+0:09    223    5/9     Drone
+0:17    408    6/9     Drone
+0:23    567    7/9     Drone
+0:29    706    8/9     Drone
+0:50    1200   9/9     Spawning Pool
+0:56    1338   8/9     Extractor
+1:09    1656   7/9     Overlord
+1:16    1815   7/9     Drone
+1:22    1963   8/9     Drone
+1:40    2400   9/17    Zergling @done(Spawning Pool)
+1:40    2400   10/17   Zergling @done(Spawning Pool)
+1:54    2736   11/17   Zergling @done(Spawning Pool)
+2:01    2889   12/17   Metabolic Boost @gas(100)
+2:09    3078   12/17   Zergling
+2:23    3420   13/17   Zergling
+2:38    3762   14/17   Zergling
+
+[variation 2 "vs 9 Gas 10 Pool" from 15]
+trigger = | Speed is useless here
+2:46    3970   11/17   Hatchery  | Cancel speed: a weaker 9 Gas 10 Pool
+2:53    4129   10/17   Zergling @done(Spawning Pool)
+3:00    4287   11/17   Zergling @done(Spawning Pool)
+3:06    4446   12/17   Zergling @done(Spawning Pool)
+3:33    5081   13/17   Spire @done(Lair)
+
+[variation-opponent 2]
+0:00    0      4/9     Drone
+0:09    223    5/9     Drone
+0:17    408    6/9     Drone
+0:23    567    7/9     Drone
+0:29    706    8/9     Drone
+0:43    1026   9/9     Overlord
+0:45    1076   9/9     Extractor
+0:57    1368   8/9     Drone
+1:11    1710   9/17    Drone
+1:26    2052   10/17   Drone
+1:26    2061   11/17   Spawning Pool
+2:16    3261   10/17   Zergling @done(Spawning Pool)
+2:16    3261   11/17   Zergling @done(Spawning Pool)
+2:16    3261   12/17   Zergling @done(Spawning Pool)
+2:16    3261   13/17   Lair @gas(100)

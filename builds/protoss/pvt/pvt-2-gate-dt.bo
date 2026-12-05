@@ -1,0 +1,44 @@
+BuildOrderStudio build-order 1
+origin = scratch
+title = 2 Gate DT
+race = Protoss
+matchup = PvT
+id = pvt-2-gate-dt
+type = aggressive
+difficulty = intermediate
+era = both
+counters = tvp-siege-expand
+reference = https://liquipedia.net/starcraft/2_Gate_DT | Liquipedia
+timing = estimated
+source = BuildOrderBase
+contributor = Build Order Studio | first version | 2026-12-05 | https://github.com/cketiel/buildorderstudio
+
+[steps]
+# time  frame  supply  item  | note
+0:00    0      4/9     Probe
+0:12    300    5/9     Probe
+0:25    600    6/9     Probe
+0:37    900    7/9     Probe
+0:38    920    8/9     Pylon
+0:50    1200   8/9     Probe
+1:03    1500   9/17    Probe
+1:05    1562   10/17   Gateway
+1:15    1800   10/17   Probe
+1:28    2100   11/17   Probe
+1:28    2100   12/17   Assimilator
+1:40    2400   12/17   Probe
+1:53    2700   13/17   Probe
+1:53    2700   14/17   Cybernetics Core
+2:06    3000   14/17   Probe
+2:06    3000   15/17   Pylon
+2:31    3600   15/25   Dragoon @done(Cybernetics Core)  | Deny the SCV scout
+2:51    4089   17/25   Citadel of Adun
+2:51    4089   17/25   Gateway
+3:11    4552   17/25   Dragoon
+4:28    6404   19/25   Templar Archives @done(Citadel of Adun)
+4:28    6404   19/25   Pylon
+5:07    7330   19/33   Dark Templar @done(Templar Archives)  | Deny the natural, then SCVs
+5:46    8256   21/33   Dark Templar @done(Templar Archives)
+6:45    9645   23/33   Singularity Charge
+7:04    10108  23/33   Dragoon
+7:04    10108  25/33   Nexus  | Natural, once the Dark Templar did their work

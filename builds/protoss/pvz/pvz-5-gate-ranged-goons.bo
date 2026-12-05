@@ -1,0 +1,64 @@
+BuildOrderStudio build-order 1
+origin = scratch
+title = 5 Gate Ranged Goons
+race = Protoss
+matchup = PvZ
+id = pvz-5-gate-ranged-goons
+type = aggressive
+difficulty = advanced
+era = classic
+parent = pvz-forge-fe
+map-strong = Heartbreak Ridge
+map-strong = Python
+map-strong = Bloody Ridge
+map-weak = Blue Storm
+map-weak = Destination
+reference = https://tl.net/tlpd/games/12468_Jaedong_vs_Movie/main | Avalon MSL 2009, Heartbreak Ridge, Movie vs Jaedong
+reference = https://www.youtube.com/watch?v=7kurCspwDFA | Proleague 2009, Heartbreak Ridge, Movie vs HyuN
+reference = https://liquipedia.net/starcraft/5_Gate_Ranged_Goons_(vs._Zerg) | Liquipedia
+timing = estimated
+source = BuildOrderBase
+contributor = Build Order Studio | first version | 2026-12-05 | https://github.com/cketiel/buildorderstudio
+
+[steps]
+# time  frame  supply  item  | note
+0:00    0      4/9     Probe
+0:12    300    5/9     Probe
+0:25    600    6/9     Probe
+0:37    900    7/9     Probe
+0:38    920    8/9     Pylon  | Natural
+0:50    1200   8/9     Probe
+1:03    1500   9/17    Probe
+1:05    1562   10/17   Forge  | Natural
+1:30    2162   10/17   Photon Cannon @done(Forge)
+1:30    2162   10/17   Probe
+1:43    2462   11/17   Probe
+1:56    2762   12/17   Probe
+2:08    3062   13/17   Probe
+2:21    3362   14/17   Probe
+2:21    3362   15/17   Pylon
+2:33    3662   15/17   Probe
+2:46    3962   16/25   Probe
+2:59    4262   17/25   Probe
+2:59    4262   18/25   Nexus
+3:11    4562   18/25   Probe
+3:11    4562   19/25   Gateway
+3:11    4562   19/25   Assimilator
+3:49    5462   19/25   Cybernetics Core @done(Gateway)
+3:49    5462   19/25   Zealot
+4:35    6551   21/34   Singularity Charge @done(Cybernetics Core)
+4:54    7014   21/34   Dragoon
+4:54    7014   23/34   Assimilator
+4:54    7014   23/34   Gateway  | Five in all
+4:54    7014   23/34   Gateway
+4:54    7014   23/34   Gateway
+4:54    7014   23/34   Gateway
+5:26    7764   23/34   Dragoon  | Test the waters with the Zealot
+5:32    7914   25/34   Dragoon
+5:36    8009   27/34   Dragoon  | Straight to the army
+5:46    8240   29/34   Dragoon
+5:55    8472   31/34   Dragoon
+5:55    8472   33/34   Pylon
+6:14    8922   33/42   Dragoon
+6:15    8935   35/42   Dragoon
+6:24    9166   37/42   Dragoon

@@ -1,0 +1,61 @@
+BuildOrderStudio build-order 1
+origin = scratch
+title = JoyO Rush
+race = Terran
+matchup = TvP
+id = tvp-joyo-rush
+type = aggressive
+difficulty = intermediate
+era = classic
+creator = JoyO
+counters = pvt-14-nexus
+reference = https://www.youtube.com/watch?v=92o2jZQdDVg | Colosseum II, Artosis vs Louder: 6:00 attack with 3 tanks and 4 Vultures
+reference = https://www.youtube.com/watch?v=nn7qrBZrTqw | KICK BACK, Barracks vs Bisu, 2024: modern version, Vulture first
+reference = https://liquipedia.net/starcraft/JoyO_Rush | Liquipedia
+timing = estimated
+source = BuildOrderBase
+contributor = Build Order Studio | first version | 2026-12-05 | https://github.com/cketiel/buildorderstudio
+
+[steps]
+# time  frame  supply  item  | note
+0:00    0      4/10    SCV
+0:12    300    5/10    SCV
+0:25    600    6/10    SCV
+0:37    900    7/10    SCV
+0:50    1200   8/10    SCV
+0:50    1200   9/10    Supply Depot  | Wall
+1:03    1500   9/10    SCV
+1:15    1800   10/18   SCV
+1:15    1800   11/18   Barracks  | Wall
+1:28    2100   11/18   SCV
+1:28    2100   12/18   Refinery
+1:40    2400   12/18   SCV
+1:40    2400   13/18   Supply Depot  | Partly built; that SCV scouts
+1:53    2700   13/18   SCV
+2:06    3000   14/26   SCV
+2:18    3300   15/26   SCV
+2:32    3626   16/26   Factory
+3:11    4552   16/26   Factory @pct(60 Factory)  | Two tanks at the right moment
+3:11    4552   16/26   Marine @done(Barracks)
+4:01    5752   17/26   Machine Shop @done(Factory)
+4:01    5752   17/26   SCV
+4:14    6052   18/26   SCV
+4:26    6352   19/26   SCV
+4:39    6652   20/26   SCV
+4:51    6952   21/26   SCV
+4:51    6952   22/26   Supply Depot
+4:51    6952   22/26   Siege Tank @done(Machine Shop)
+4:51    6952   24/26   Machine Shop
+4:51    6952   24/26   Marine
+5:04    7252   25/26   SCV
+5:17    7552   26/34   SCV
+5:29    7852   27/34   SCV
+5:29    7852   28/34   Supply Depot
+5:29    7852   28/34   Siege Tank
+5:46    8256   30/34   Siege Tank
+6:25    9182   32/42   Ion Thrusters
+7:04    10108  32/42   Spider Mines
+7:04    10108  32/42   Marine
+7:19    10468  33/42   Marine
+7:19    10468  34/42   Vulture
+7:19    10468  36/42   Vulture  | Out with 3 tanks, 6-7 Marines and 3 SCVs

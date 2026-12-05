@@ -1,0 +1,62 @@
+BuildOrderStudio build-order 1
+origin = scratch
+title = Hatch Gas Pool
+race = Zerg
+matchup = ZvT
+id = zvt-hatch-gas-pool
+type = aggressive
+difficulty = advanced
+era = modern
+counters-soft = tvz-2-port-wraith
+counters-soft = tvz-1-factory-starport
+reference = https://www.youtube.com/watch?v=3sb47YGI7l8&t=2280 | ASL6 final, Autobahn, EffOrt vs Flash: into a Zergling all-in
+reference = https://youtu.be/sCa_sgD8yoA?t=3041 | KSL2 Ro16, Benzene, Killer vs Mind: into mass Mutalisk
+reference = https://youtu.be/zahMRkHIE4Y?t=1549 | KSL2 Ro16, Neo Aztec, MIsO vs Light: into Guardians
+reference = https://liquipedia.net/starcraft/Hatch_Gas_Pool_(vs._Terran) | Liquipedia
+timing = estimated
+source = BuildOrderBase
+contributor = Build Order Studio | first version | 2026-12-05 | https://github.com/cketiel/buildorderstudio
+
+[steps]
+# time  frame  supply  item  | note
+0:00    0      4/9     Drone
+0:09    223    5/9     Drone
+0:17    408    6/9     Drone
+0:23    567    7/9     Drone
+0:29    706    8/9     Drone
+0:43    1026   9/9     Overlord
+1:08    1626   9/17    Drone
+1:11    1710   10/17   Drone
+1:26    2052   11/17   Drone
+1:26    2052   12/17   Hatchery
+1:27    2093   11/17   Extractor
+1:46    2537   10/17   Spawning Pool
+1:51    2661   9/17    Drone  | Then save larvae
+1:57    2806   10/17   Drone
+2:09    3078   11/17   Drone
+2:23    3420   12/17   Drone
+2:36    3737   13/17   Lair @done(Spawning Pool)  | With Metabolic Boost, together; one Drone moves
+3:10    4545   13/18   Metabolic Boost @done(Spawning Pool)
+3:10    4545   13/18   Zergling  | Two to six
+3:10    4545   14/18   Zergling
+3:10    4545   15/18   Drone
+3:10    4545   16/18   Overlord
+4:09    5934   16/26   Spire @done(Lair)
+4:09    5934   15/26   Drone
+4:09    5934   16/26   Drone
+4:09    5934   17/26   Drone
+4:09    5934   18/26   Drone
+4:09    5934   19/26   Drone
+4:09    5934   20/26   Drone
+4:23    6276   21/26   Drone
+4:23    6276   22/26   Drone
+4:37    6618   23/26   Drone
+4:37    6618   24/26   Extractor
+4:37    6618   23/26   Overlord
+4:52    6960   23/26   Overlord  | 25/42; save larvae
+5:24    7734   23/42   Mutalisk @done(Spire)
+5:24    7734   25/42   Mutalisk @done(Spire)
+5:34    7965   27/42   Mutalisk @done(Spire)
+5:53    8428   29/42   Mutalisk @done(Spire)
+6:13    8891   31/42   Mutalisk @done(Spire)
+6:32    9354   33/42   Mutalisk @done(Spire)

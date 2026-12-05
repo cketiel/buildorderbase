@@ -1,0 +1,151 @@
+BuildOrderStudio build-order 1
+origin = scratch
+title = 13 CC
+race = Terran
+matchup = TvZ
+id = tvz-13-cc
+type = economic
+difficulty = advanced
+era = both
+counters-soft = zvt-12-hatch
+map-strong = Four-player maps
+map-weak = Two-player maps
+reference = https://liquipedia.net/starcraft/13_CC_(vs._Zerg) | Liquipedia
+timing = estimated
+source = BuildOrderBase
+contributor = Build Order Studio | first version | 2026-12-05 | https://github.com/cketiel/buildorderstudio
+
+[steps]
+# time  frame  supply  item  | note
+0:00    0      4/10    SCV
+0:12    300    5/10    SCV
+0:25    600    6/10    SCV
+0:37    900    7/10    SCV
+0:50    1200   8/10    SCV
+0:50    1200   9/10    Supply Depot  | Where it can wall the natural
+1:03    1500   9/10    SCV
+1:15    1800   10/18   SCV
+1:28    2100   11/18   SCV
+1:40    2400   12/18   SCV
+1:40    2400   13/18   Command Center  | Natural
+1:53    2700   13/18   SCV
+2:06    3000   14/18   SCV
+2:06    3000   15/18   Barracks
+2:06    3000   15/18   Supply Depot  | Skip it if Depot and Barracks already wall
+2:18    3300   15/18   SCV
+2:31    3600   16/26   SCV
+2:31    3600   17/26   Barracks
+2:43    3900   17/26   SCV
+2:43    3900   18/26   Refinery
+2:56    4200   18/36   SCV
+2:56    4200   19/36   SCV
+3:09    4500   20/36   SCV
+3:09    4500   21/36   SCV
+3:09    4500   22/36   Academy
+3:09    4500   22/36   Marine
+3:59    5700   23/36   Stim Packs @done(Academy)
+3:59    5700   23/36   Medic
+4:07    5889   24/36   Medic
+4:18    6150   25/36   Firebat
+4:26    6352   26/36   Firebat
+4:26    6352   27/36   SCV
+4:26    6352   28/36   SCV
+4:39    6652   29/36   SCV
+4:39    6652   30/36   Supply Depot
+4:39    6652   30/36   SCV
+4:51    6952   31/36   SCV
+4:51    6952   32/36   SCV
+5:04    7252   33/44   SCV
+5:04    7252   34/44   SCV
+5:17    7552   35/44   SCV
+5:17    7552   36/44   Supply Depot
+5:17    7552   36/44   SCV
+5:29    7852   37/44   SCV
+5:29    7852   38/44   SCV
+5:42    8152   39/52   SCV
+5:42    8152   40/52   Barracks
+5:42    8152   40/52   Engineering Bay
+5:42    8152   40/52   U-238 Shells
+5:42    8152   40/52   SCV
+5:54    8452   41/52   SCV
+5:54    8452   42/52   SCV
+6:07    8752   43/52   SCV
+6:07    8752   44/52   SCV
+6:20    9052   45/52   SCV
+6:20    9052   46/52   Supply Depot
+6:20    9052   46/52   SCV
+6:32    9352   47/52   SCV
+6:32    9352   48/52   SCV
+6:45    9652   49/60   SCV
+6:45    9652   50/60   Factory
+6:45    9652   50/60   Comsat Station
+7:35    10852  50/60   Starport
+8:19    11902  50/60   Science Facility
+8:19    11902  50/60   Engineering Bay
+8:19    11902  50/60   Barracks
+
+[variation 1 "vs 2 Hatch Muta" from 21]
+trigger = | Two Hatcheries and early gas
+2:43    3900   18/26   Engineering Bay  | Earlier, for Turrets
+2:56    4200   18/36   Academy
+3:21    4800   18/36   Missile Turret @done(Engineering Bay)
+3:21    4800   18/36   Missile Turret
+3:21    4800   18/36   Barracks
+3:46    5400   18/36   Comsat Station
+4:07    5889   18/36   Factory
+4:57    7089   18/36   Starport
+5:44    8204   18/36   Science Facility  | Vessels, skipping tanks
+
+[variation-opponent 1]
+0:00    0      4/9     Drone
+0:09    223    5/9     Drone
+0:17    408    6/9     Drone
+0:23    567    7/9     Drone
+0:29    706    8/9     Drone
+0:43    1026   9/9     Overlord
+1:08    1626   9/17    Drone
+1:11    1710   10/17   Drone
+1:26    2052   11/17   Drone
+1:26    2052   12/17   Hatchery  | Natural
+1:40    2396   11/17   Spawning Pool
+1:45    2507   10/17   Drone
+1:49    2608   11/17   Extractor
+2:31    3596   10/17   Zergling @done(Spawning Pool)
+2:53    4134   11/18   Lair @gas(100)
+2:53    4134   11/18   Drone
+2:53    4134   12/18   Drone
+2:53    4134   13/18   Drone
+2:53    4134   14/18   Drone
+2:56    4194   15/18   Drone
+3:07    4476   16/18   Overlord
+3:56    5634   16/26   Spire @done(Lair)
+3:56    5634   15/26   Extractor
+3:56    5634   14/26   Overlord
+3:56    5634   14/26   Overlord
+5:12    7434   14/42   Mutalisk @done(Spire)
+5:12    7434   16/42   Mutalisk @done(Spire)
+5:12    7434   18/42   Mutalisk @done(Spire)
+5:24    7731   20/42   Mutalisk @done(Spire)
+5:44    8194   22/42   Mutalisk @done(Spire)
+6:03    8657   24/42   Mutalisk @done(Spire)
+
+[variation 2 "vs 9 Pool" from 21]
+trigger = | Early Zerglings
+2:56    4200   18/36   Bunker  | At the natural; SCVs repair and block
+2:56    4200   18/36   Marine
+3:11    4560   19/36   Marine
+3:11    4560   20/36   Academy
+
+[variation-opponent 2]
+0:00    0      4/9     Drone
+0:09    223    5/9     Drone
+0:17    408    6/9     Drone
+0:23    567    7/9     Drone
+0:29    706    8/9     Drone
+0:50    1200   9/9     Spawning Pool
+0:56    1338   8/9     Drone
+1:06    1585   9/9     Overlord
+1:40    2400   9/17    Zergling @done(Spawning Pool)
+1:40    2400   10/17   Zergling @done(Spawning Pool)
+1:40    2400   11/17   Zergling @done(Spawning Pool)
+1:53    2697   12/17   Hatchery

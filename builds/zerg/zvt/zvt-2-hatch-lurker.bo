@@ -1,0 +1,171 @@
+BuildOrderStudio build-order 1
+origin = scratch
+title = 2 Hatch Lurker
+race = Zerg
+matchup = ZvT
+id = zvt-2-hatch-lurker
+type = all-in
+difficulty = intermediate
+era = classic
+counters-soft = tvz-1-rax-fe
+map-strong = Medusa
+map-strong = Moon Glaive
+reference = https://tl.net/tlpd/games/11776_July_vs_Really/vod | Heartbreak Ridge, July vs Really
+reference = https://tl.net/tlpd/games/11324_Luxury_vs_RuBy/vod | Sin Chupung-Ryeong, Luxury vs Ruby
+reference = https://tl.net/tlpd/games/9579_Hwasin_vs_Jaedong/vod | Colosseum, Jaedong vs Hwasin
+reference = https://liquipedia.net/starcraft/2_Hatch_Lurker_(vs._Terran) | Liquipedia
+timing = estimated
+source = BuildOrderBase
+contributor = Build Order Studio | first version | 2026-12-05 | https://github.com/cketiel/buildorderstudio
+
+[steps]
+# time  frame  supply  item  | note
+0:00    0      4/9     Drone
+0:09    223    5/9     Drone
+0:17    408    6/9     Drone
+0:23    567    7/9     Drone
+0:29    706    8/9     Drone
+0:43    1026   9/9     Overlord
+1:08    1626   9/17    Drone
+1:11    1710   10/17   Drone
+1:26    2052   11/17   Drone
+1:26    2052   12/17   Hatchery
+1:40    2396   11/17   Spawning Pool
+1:45    2507   10/17   Extractor  | At 13 to play economically
+1:50    2631   9/17    Drone
+1:55    2742   10/17   Drone
+2:09    3078   11/17   Drone
+2:23    3420   12/17   Drone
+2:38    3762   13/17   Zergling @done(Spawning Pool)  | Six (+2)
+2:41    3852   14/18   Zergling @done(Spawning Pool)
+2:52    4104   15/18   Zergling @done(Spawning Pool)
+2:56    4194   16/18   Overlord
+2:56    4194   16/18   Lair @gas(100)
+3:28    4959   16/26   Metabolic Boost @gas(100)
+3:28    4959   16/26   Drone
+3:28    4959   17/26   Drone
+3:28    4959   18/26   Drone
+3:28    4959   19/26   Drone
+3:35    5130   20/26   Drone
+3:39    5220   21/26   Drone
+3:49    5472   22/26   Overlord
+3:49    5472   22/26   Hydralisk Den @pct(50 Lair)
+3:52    5544   21/26   Extractor @pct(90 Lair)
+4:41    6709   20/34   Lurker Aspect @done(Lair)
+5:10    7404   20/34   Spire  | Optional: to deceive
+5:19    7609   19/34   Hydralisk @pct(50 Lurker Aspect)
+5:20    7635   20/34   Hydralisk @pct(50 Lurker Aspect)
+5:25    7751   21/34   Hydralisk @pct(50 Lurker Aspect)
+5:25    7751   22/34   Drone
+5:25    7751   23/34   Drone
+5:25    7751   24/34   Drone
+5:33    7951   25/34   Drone
+5:39    8093   26/34   Drone
+5:48    8293   27/34   Drone
+5:54    8435   28/34   Drone
+6:02    8635   29/34   Drone
+6:08    8777   30/34   Overlord
+6:17    8977   30/34   Overlord
+6:17    8977   30/34   Lurker @done(Lurker Aspect)
+6:17    8977   31/34   Lurker @done(Lurker Aspect)
+6:23    9140   32/34   Lurker @done(Lurker Aspect)
+6:23    9140   33/34   Hatchery  | Third, as the Lurkers hatch
+
+[variation 1 "12 Pool" from 1]
+trigger = | Lurkers ~30 s sooner; nothing to spare
+0:00    0      4/9     Drone
+0:09    223    5/9     Drone
+0:17    408    6/9     Drone
+0:23    567    7/9     Drone
+0:29    706    8/9     Drone
+0:43    1026   9/9     Overlord
+1:08    1626   9/17    Drone
+1:11    1710   10/17   Drone
+1:26    2052   11/17   Drone
+1:26    2052   12/17   Spawning Pool
+1:26    2052   11/17   Extractor
+1:46    2542   10/17   Hatchery
+1:52    2671   9/17    Drone
+1:58    2830   10/17   Drone
+2:16    3252   11/17   Zergling @done(Spawning Pool)
+2:23    3420   12/17   Zergling @done(Spawning Pool)
+2:30    3578   13/17   Lair @gas(100)
+2:38    3762   13/17   Drone
+2:52    4104   14/17   Drone
+3:02    4342   15/18   Drone
+3:09    4504   16/18   Metabolic Boost @gas(100)
+3:28    4967   16/18   Hydralisk Den @pct(50 Lair)
+3:28    4967   15/18   Zergling
+3:28    4967   16/18   Zergling
+4:46    6819   17/18   Lurker Aspect @done(Hydralisk Den)
+5:24    7719   17/18   Hydralisk @pct(50 Lurker Aspect)
+5:24    7719   18/18   Overlord
+5:49    8319   18/26   Hydralisk @pct(50 Lurker Aspect)
+5:49    8319   19/26   Hydralisk @pct(50 Lurker Aspect)
+5:49    8319   20/26   Extractor  | Natural
+
+[variation 2 "9 Pool" from 1]
+trigger = | All-in unless the SCVs suffer
+0:00    0      4/9     Drone
+0:09    223    5/9     Drone
+0:17    408    6/9     Drone
+0:23    567    7/9     Drone
+0:29    706    8/9     Drone
+0:50    1200   9/9     Spawning Pool
+0:56    1338   8/9     Drone
+1:01    1462   9/9     Extractor  | Cancelled
+1:07    1601   8/9     Drone
+1:17    1848   9/9     Overlord  | At 10; the extra Drone scouts
+1:42    2448   9/17    Zergling @done(Spawning Pool)  | At 13, kill SCVs and Marines
+1:42    2448   10/17   Zergling @done(Spawning Pool)
+1:54    2736   11/17   Zergling @done(Spawning Pool)
+1:54    2736   12/17   Extractor
+2:09    3078   11/17   Drone
+3:01    4332   12/17   Hatchery
+3:25    4888   11/17   Drone  | Replace the miners
+3:40    5258   12/17   Drone
+3:52    5536   13/17   Drone
+4:20    6203   14/18   Lair  | At 15, on the natural
+4:52    6953   14/18   Hydralisk Den @pct(50 Lair)
+5:23    7703   13/18   Lurker Aspect @done(Hydralisk Den)
+6:01    8603   13/18   Hydralisk @pct(50 Lurker Aspect)
+6:01    8603   14/18   Hydralisk @pct(50 Lurker Aspect)
+
+[variation 3 "Lurker drop" from 32]
+trigger = | Short Overlord flight to his main
+4:41    6709   20/34   Lurker Aspect @done(Lair)
+5:20    7635   20/34   Ventral Sacs @done(Lair)
+5:25    7751   20/34   Hydralisk
+5:30    7867   21/34   Hydralisk
+5:57    8509   22/34   Lurker @done(Lurker Aspect)  | Two Lurkers in one Overlord
+6:09    8793   23/34   Lurker @done(Lurker Aspect)
+
+[variation 4 "vs 2 Port Wraith" from 32]
+trigger = | Two Starports
+4:32    6478   20/34   Spire @done(Lair)  | Change the build
+4:32    6478   19/34   Creep Colony
+4:44    6778   18/34   Spore Colony
+5:47    8278   18/34   Scourge @done(Spire)
+5:47    8278   19/34   Scourge
+
+[variation-opponent 4]
+0:00    0      4/10    SCV
+0:12    300    5/10    SCV
+0:25    600    6/10    SCV
+0:37    900    7/10    SCV
+0:50    1200   8/10    SCV
+0:50    1200   9/10    Supply Depot
+1:03    1500   9/10    SCV
+1:15    1800   10/18   SCV
+1:15    1800   11/18   Barracks
+1:28    2100   11/18   SCV
+1:28    2100   12/18   Refinery
+1:40    2400   12/18   SCV
+1:53    2700   13/18   SCV
+2:06    3000   14/18   SCV
+2:32    3626   15/18   Factory
+3:22    4826   15/18   Starport @done(Factory)
+3:50    5478   15/18   Starport
+4:34    6528   15/18   Wraith @done(Starport)
+4:34    6528   17/18   Supply Depot
+5:07    7330   17/26   Wraith

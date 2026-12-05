@@ -1,0 +1,63 @@
+BuildOrderStudio build-order 1
+origin = scratch
+title = 3 Fact Vultures
+race = Terran
+matchup = TvT
+id = tvt-3-fact-vultures
+type = aggressive
+difficulty = intermediate
+era = classic
+creator = Themarine
+counters-soft = tvt-1-fact-fe
+counters-soft = tvt-1-port-wraith
+counters-soft = tvt-2-fact-goliath
+reference = https://liquipedia.net/starcraft/3_Fact_Vulture_(vs._Terran) | Liquipedia
+timing = estimated
+source = BuildOrderBase
+contributor = Build Order Studio | first version | 2026-12-05 | https://github.com/cketiel/buildorderstudio
+
+[steps]
+# time  frame  supply  item  | note
+0:00    0      4/10    SCV
+0:12    300    5/10    SCV
+0:25    600    6/10    SCV
+0:37    900    7/10    SCV
+0:50    1200   8/10    SCV
+0:50    1200   9/10    Supply Depot
+1:03    1500   9/10    SCV
+1:15    1800   10/18   SCV
+1:15    1800   11/18   Barracks
+1:19    1886   11/18   Refinery  | Scout
+1:28    2100   11/18   SCV
+1:40    2400   12/18   SCV
+1:53    2700   13/18   SCV
+2:06    3000   14/18   SCV
+2:06    3000   15/18   Supply Depot
+2:18    3300   15/18   SCV
+2:18    3300   16/18   Marine @done(Barracks)  | Rally at the choke
+2:31    3600   17/26   SCV
+2:31    3600   18/26   Factory
+2:33    3660   18/26   Marine
+2:43    3900   19/26   SCV
+3:02    4338   20/26   Factory
+3:02    4338   20/26   Marine
+3:52    5538   21/26   Vulture @done(Factory)
+3:52    5538   23/26   Machine Shop
+3:52    5538   23/26   Supply Depot
+3:52    5538   23/26   SCV
+4:05    5838   24/26   SCV
+4:17    6138   25/34   Vulture
+4:17    6138   27/34   Ion Thrusters
+4:19    6190   27/34   Machine Shop
+4:19    6190   27/34   SCV
+4:32    6490   28/34   SCV
+4:45    6790   29/34   SCV
+4:45    6790   30/34   Supply Depot
+4:57    7090   30/34   SCV
+5:10    7390   31/42   SCV
+5:10    7390   32/42   Factory
+5:37    8042   32/42   Spider Mines
+5:37    8042   32/42   Vulture
+5:37    8042   34/42   Vulture
+5:56    8492   36/42   Vulture
+5:56    8492   38/42   Vulture

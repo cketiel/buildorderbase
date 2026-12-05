@@ -1,0 +1,124 @@
+BuildOrderStudio build-order 1
+origin = scratch
+title = Ayumi Build
+race = Terran
+matchup = TvZ
+id = tvz-ayumi
+type = all-in
+difficulty = intermediate
+era = classic
+counters = zvt-3-hatch-muta
+counters = zvt-3-hatch-lurker
+map-strong = Neo Requiem
+map-strong = Peaks of Baekdu
+map-weak = Destination
+reference = https://liquipedia.net/starcraft/Ayumi_Build | Liquipedia
+timing = estimated
+source = BuildOrderBase
+contributor = Build Order Studio | first version | 2026-12-05 | https://github.com/cketiel/buildorderstudio
+
+[steps]
+# time  frame  supply  item  | note
+0:00    0      4/10    SCV
+0:12    300    5/10    SCV
+0:25    600    6/10    SCV
+0:37    900    7/10    SCV
+0:50    1200   8/10    SCV
+0:50    1200   9/10    Supply Depot
+1:03    1500   9/10    SCV
+1:15    1800   10/18   Barracks
+1:15    1800   10/18   SCV
+1:28    2100   11/18   SCV
+1:40    2400   12/18   SCV
+1:53    2700   13/18   SCV
+1:53    2700   14/18   Supply Depot
+2:06    3000   14/18   Marine @done(Barracks)  | Constant: clear his scouts
+2:06    3000   15/18   SCV
+2:18    3300   16/26   SCV
+2:31    3600   17/26   SCV
+2:43    3900   18/26   SCV
+2:56    4200   19/26   SCV
+2:56    4200   20/26   Command Center  | Natural
+3:09    4500   20/26   SCV
+3:21    4800   21/26   SCV
+3:34    5100   22/26   SCV
+3:34    5100   23/26   Supply Depot
+3:34    5100   23/26   Barracks  | All at once
+3:34    5100   23/26   Barracks
+3:34    5100   23/26   Barracks
+3:46    5400   23/26   SCV
+3:59    5700   24/34   SCV
+4:12    6000   25/44   SCV
+4:12    6000   26/44   SCV
+4:24    6300   27/44   SCV
+4:24    6300   28/44   SCV
+4:37    6600   29/44   SCV
+4:37    6600   30/44   SCV
+4:49    6900   31/44   SCV
+4:49    6900   32/44   SCV
+5:02    7200   33/44   SCV
+5:02    7200   34/44   SCV
+5:02    7200   35/44   Refinery
+5:02    7200   35/44   Supply Depot  | SCVs pause for Marines
+5:02    7200   35/44   Academy
+5:02    7200   35/44   Supply Depot
+6:06    8726   35/60   Stim Packs @done(Academy)
+6:16    8958   35/60   Medic
+6:25    9189   36/60   Medic
+6:35    9421   37/60   Medic
+6:45    9652   38/60   Medic
+6:45    9652   39/60   Marine  | Two groups and four Medics: break his natural
+6:45    9652   40/60   Marine
+6:54    9871   41/60   Marine
+7:00    10012  42/60   Marine
+7:00    10012  43/60   Marine
+7:04    10102  44/60   Marine
+7:09    10231  45/60   Marine
+7:15    10372  46/60   Marine
+7:15    10372  47/60   Marine
+7:19    10462  48/60   Marine
+7:24    10591  49/60   Marine
+7:30    10732  50/60   Marine
+7:30    10732  51/60   Engineering Bay
+7:30    10732  51/60   Comsat Station
+
+[variation 1 "vs 2 Hatch: back to 1 Rax FE" from 25]
+trigger = | Early gas before a third Hatchery
+3:34    5100   23/26   Barracks
+3:34    5100   23/26   Refinery
+3:34    5100   23/26   Academy
+3:34    5100   23/26   Engineering Bay
+4:12    6000   23/44   Missile Turret @done(Engineering Bay)
+
+[variation-opponent 1]
+0:00    0      4/9     Drone
+0:09    223    5/9     Drone
+0:17    408    6/9     Drone
+0:23    567    7/9     Drone
+0:29    706    8/9     Drone
+0:43    1026   9/9     Overlord
+1:08    1626   9/17    Drone
+1:11    1710   10/17   Drone
+1:26    2052   11/17   Drone
+1:26    2052   12/17   Hatchery  | Natural
+1:40    2396   11/17   Spawning Pool
+1:45    2507   10/17   Drone
+1:49    2608   11/17   Extractor
+2:31    3596   10/17   Zergling @done(Spawning Pool)
+2:53    4134   11/18   Lair @gas(100)
+2:53    4134   11/18   Drone
+2:53    4134   12/18   Drone
+2:53    4134   13/18   Drone
+2:53    4134   14/18   Drone
+2:56    4194   15/18   Drone
+3:07    4476   16/18   Overlord
+3:56    5634   16/26   Spire @done(Lair)
+3:56    5634   15/26   Extractor
+3:56    5634   14/26   Overlord
+3:56    5634   14/26   Overlord
+5:12    7434   14/42   Mutalisk @done(Spire)
+5:12    7434   16/42   Mutalisk @done(Spire)
+5:12    7434   18/42   Mutalisk @done(Spire)
+5:24    7731   20/42   Mutalisk @done(Spire)
+5:44    8194   22/42   Mutalisk @done(Spire)
+6:03    8657   24/42   Mutalisk @done(Spire)

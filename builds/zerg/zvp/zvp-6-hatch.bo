@@ -1,0 +1,208 @@
+BuildOrderStudio build-order 1
+origin = scratch
+title = 6 Hatch
+race = Zerg
+matchup = ZvP
+id = zvp-6-hatch
+type = economic
+difficulty = advanced
+era = modern
+map-strong = Circuit Breaker
+map-weak = Fighting Spirit
+map-weak = Jade
+map-weak = Bloody Ridge
+reference = https://www.youtube.com/watch?v=plIy78JveoA | Circuit Breaker, Jaedong vs Grape, Hydralisk transition
+reference = https://www.youtube.com/watch?v=hZnu3OB8NAg | Circuit Breaker, Roro vs Bisu
+reference = https://www.youtube.com/watch?v=wSfWBNHdbwI | La Mancha, Jaedong vs Grape, Mutalisk and Scourge transition
+reference = https://liquipedia.net/starcraft/6_Hatch_(vs._Protoss) | Liquipedia
+timing = estimated
+source = BuildOrderBase
+contributor = Build Order Studio | first version | 2026-12-05 | https://github.com/cketiel/buildorderstudio
+
+[steps]
+# time  frame  supply  item  | note
+0:00    0      4/9     Drone
+0:09    223    5/9     Drone
+0:17    408    6/9     Drone
+0:23    567    7/9     Drone
+0:29    706    8/9     Drone
+0:43    1026   9/9     Overlord
+1:00    1447   9/9     Spawning Pool
+1:06    1585   8/9     Drone
+1:11    1710   9/17    Drone
+1:39    2376   10/17   Hatchery  | At 11/18
+1:44    2499   9/17    Drone
+1:51    2647   10/17   Zergling
+1:54    2736   11/17   Zergling
+2:09    3078   12/17   Zergling
+2:23    3420   13/17   Drone
+2:38    3762   14/17   Drone
+2:38    3762   15/17   Extractor
+2:39    3795   14/17   Hatchery  | Third base
+2:52    4104   13/17   Overlord
+2:55    4176   13/18   Drone
+3:06    4446   14/18   Drone
+3:09    4518   15/18   Drone
+3:21    4788   16/26   Drone
+3:24    4860   17/26   Drone
+3:42    5288   18/26   Lair
+3:42    5288   18/26   Drone
+3:42    5288   19/26   Drone
+3:49    5472   20/26   Drone
+4:20    6214   21/27   Metabolic Boost
+4:20    6214   21/27   Drone
+4:20    6214   22/27   Drone
+4:20    6214   23/27   Overlord
+4:20    6214   23/27   Drone
+4:20    6214   24/27   Zergling
+4:20    6214   25/27   Zergling
+5:19    7603   26/35   Spire @done(Lair)
+5:19    7603   25/35   Drone
+5:19    7603   26/35   Drone
+5:19    7603   27/35   Drone
+5:19    7603   28/35   Drone
+5:19    7603   29/35   Drone
+5:19    7603   30/35   Drone
+5:19    7603   31/35   Overlord
+5:19    7603   31/35   Drone
+5:19    7603   32/35   Hatchery  | Fourth, at the third base
+5:19    7603   31/35   Drone
+5:33    7945   32/35   Drone
+5:33    7945   33/35   Drone
+5:33    7945   34/35   Drone
+5:33    7945   35/35   Hatchery  | Fifth
+6:34    9403   34/44   Scourge @done(Spire)  | One pair for the first Corsair, one to scout
+6:34    9403   35/44   Scourge @done(Spire)
+6:34    9403   36/44   Drone
+6:34    9403   37/44   Drone
+6:34    9403   38/44   Hatchery  | Sixth
+6:34    9403   37/44   Creep Colony @pct(90 Spire)
+6:34    9403   36/44   Creep Colony
+6:47    9703   35/44   Sunken Colony  | Each natural
+6:47    9703   35/44   Sunken Colony
+6:47    9703   35/44   Drone
+6:47    9703   36/44   Drone
+6:47    9703   37/44   Drone
+6:47    9703   38/44   Drone
+6:47    9703   39/44   Drone
+6:47    9703   40/44   Hydralisk Den
+6:47    9703   39/44   Drone
+6:49    9745   40/45   Drone
+6:49    9745   41/45   Drone
+6:49    9745   42/45   Evolution Chamber
+6:49    9745   41/45   Extractor
+7:15    10363  40/45   Zerg Missile Attacks 1
+7:44    11058  40/45   Pneumatized Carapace
+7:44    11058  40/45   Drone
+7:44    11058  41/45   Drone
+7:44    11058  42/45   Drone
+7:44    11058  43/45   Drone
+7:44    11058  44/45   Drone
+7:50    11203  45/46   Drone
+7:50    11203  46/46   Overlord
+8:15    11803  46/54   Drone
+8:15    11803  47/54   Drone
+8:15    11803  48/54   Drone
+8:15    11803  49/54   Drone
+8:15    11803  50/54   Hydralisk
+8:15    11803  51/54   Hydralisk
+8:15    11803  52/54   Hydralisk
+8:15    11803  53/54   Hydralisk
+8:15    11803  54/54   Overlord
+8:40    12403  54/62   Hydralisk
+8:40    12403  55/62   Hydralisk
+
+[variation 1 "vs Corsairs" from 51]
+trigger = | More Corsairs
+6:34    9403   34/44   Scourge @done(Spire)
+6:34    9403   35/44   Scourge @done(Spire)
+6:46    9687   36/44   Scourge @done(Spire)
+7:16    10381  37/45   Scourge @done(Spire)
+8:14    11770  38/45   Zerg Flyer Carapace 1
+8:14    11770  38/45   Creep Colony
+8:26    12070  37/45   Spore Colony  | One in each base
+
+[variation-opponent 1]
+0:00    0      4/9     Probe
+0:12    300    5/9     Probe
+0:25    600    6/9     Probe
+0:37    900    7/9     Probe
+0:38    920    8/9     Pylon
+0:50    1200   8/9     Probe
+1:03    1500   9/17    Probe
+1:15    1800   10/17   Probe
+1:15    1800   11/17   Forge
+1:28    2100   11/17   Probe
+1:40    2400   12/17   Probe
+1:50    2626   13/17   Nexus
+2:01    2883   13/17   Photon Cannon
+2:11    3139   13/17   Photon Cannon
+2:22    3395   13/17   Gateway
+2:26    3481   13/17   Probe
+2:38    3781   14/17   Probe
+2:38    3781   15/17   Assimilator
+2:51    4081   15/17   Probe
+3:04    4381   16/17   Probe
+3:04    4381   17/17   Pylon
+3:04    4381   17/17   Cybernetics Core
+3:05    4426   17/26   Probe
+3:16    4681   18/26   Probe
+4:02    5770   19/34   Stargate
+4:46    6820   19/34   Corsair  | First Corsair
+
+[variation 2 "vs +1 and speed" from 51]
+trigger = | +1 Zealots with speed
+6:27    9223   34/43   Creep Colony @pct(90 Spire)
+6:27    9223   33/43   Creep Colony
+6:27    9223   32/43   Creep Colony
+6:39    9523   31/44   Sunken Colony
+6:39    9523   31/44   Sunken Colony
+6:39    9523   31/44   Sunken Colony
+6:39    9523   31/44   Drone  | More Drones during the attack
+6:39    9523   32/44   Drone
+6:39    9523   33/44   Drone
+6:39    9523   34/44   Drone
+6:39    9523   35/44   Drone
+6:39    9523   36/44   Drone
+6:39    9523   37/44   Drone
+6:39    9523   38/44   Drone
+6:39    9523   39/44   Drone
+6:39    9523   40/44   Hydralisk  | Counter and deny expansions
+6:49    9745   41/45   Hydralisk
+6:49    9745   42/45   Hydralisk
+6:54    9865   43/45   Hydralisk
+6:54    9865   44/45   Hydralisk
+6:54    9865   45/45   Overlord
+7:19    10465  45/53   Hydralisk
+
+[variation-opponent 2]
+0:00    0      4/9     Probe
+0:12    300    5/9     Probe
+0:25    600    6/9     Probe
+0:37    900    7/9     Probe
+0:38    920    8/9     Pylon
+0:50    1200   8/9     Probe
+1:03    1500   9/17    Probe
+1:15    1800   10/17   Probe
+1:15    1800   11/17   Forge
+1:28    2100   11/17   Probe
+1:40    2400   12/17   Probe
+1:50    2626   13/17   Nexus
+2:01    2883   13/17   Photon Cannon
+2:11    3139   13/17   Photon Cannon
+2:22    3395   13/17   Gateway
+2:26    3481   13/17   Probe
+2:38    3781   14/17   Probe
+2:38    3781   15/17   Assimilator
+2:51    4081   15/17   Probe
+3:04    4381   16/17   Probe
+3:04    4381   17/17   Pylon
+3:04    4381   17/17   Cybernetics Core
+3:10    4528   17/26   Forge
+3:42    5307   17/34   Citadel of Adun
+4:21    6233   17/34   Protoss Ground Weapons 1
+5:20    7622   17/34   Leg Enhancements
+5:20    7622   17/34   Zealot
+5:45    8222   19/34   Zealot
+6:10    8822   21/34   Zealot
+6:35    9422   23/34   Zealot

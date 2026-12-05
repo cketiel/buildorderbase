@@ -1,0 +1,62 @@
+BuildOrderStudio build-order 1
+origin = scratch
+title = Corsair/Dragoon
+race = Protoss
+matchup = PvZ
+id = pvz-corsair-dragoon
+type = aggressive
+difficulty = intermediate
+era = classic
+parent = pvz-forge-fe
+reference = https://www.youtube.com/watch?v=ofRVMJsbKQc | NATE MSL 2009 Ro16, Ultimatum, Kal vs Saint
+reference = https://tl.net/forum/viewmessage.php?topic_id=108201 | SuperJongMan's guide
+reference = https://liquipedia.net/starcraft/Corsair/Dragoon_(vs._Zerg) | Liquipedia
+timing = estimated
+source = BuildOrderBase
+contributor = Build Order Studio | first version | 2026-12-05 | https://github.com/cketiel/buildorderstudio
+
+[steps]
+# time  frame  supply  item  | note
+0:00    0      4/9     Probe
+0:12    300    5/9     Probe
+0:25    600    6/9     Probe
+0:37    900    7/9     Probe
+0:38    920    8/9     Pylon  | Natural
+0:50    1200   8/9     Probe
+1:03    1500   9/17    Probe
+1:05    1562   10/17   Forge
+1:15    1800   10/17   Probe
+1:28    2100   11/17   Probe
+1:40    2400   12/17   Probe
+1:40    2400   13/17   Photon Cannon
+1:43    2455   13/17   Photon Cannon
+1:53    2700   13/17   Probe
+2:06    3000   14/17   Probe
+2:06    3000   15/17   Pylon
+2:18    3300   15/17   Probe
+2:31    3600   16/25   Probe
+2:43    3900   17/25   Probe
+2:43    3900   18/25   Nexus
+2:43    3900   18/25   Gateway
+2:56    4200   18/25   Probe
+3:09    4500   19/25   Probe
+3:09    4500   20/25   Assimilator
+3:21    4800   20/25   Probe
+3:34    5100   21/25   Probe
+3:34    5100   22/25   Cybernetics Core
+4:32    6489   22/34   Stargate @done(Cybernetics Core)
+4:51    6952   22/34   Dragoon @done(Cybernetics Core)
+4:51    6952   24/34   Probe
+4:51    6952   25/34   Assimilator
+4:51    6952   25/34   Gateway
+4:51    6952   25/34   Gateway
+5:33    7947   25/34   Singularity Charge
+5:53    8410   25/34   Protoss Ground Weapons 1
+6:12    8873   25/34   Corsair @done(Stargate)
+6:22    9104   27/34   Dragoon  | Dragoons before Corsairs, Corsairs before Probes
+6:32    9336   29/34   Dragoon
+6:41    9567   31/34   Dragoon
+6:41    9567   33/34   Pylon
+7:00    10017  33/42   Dragoon
+7:03    10086  35/42   Dragoon
+7:13    10317  37/42   Dragoon  | Six to nine: move out

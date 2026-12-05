@@ -1,0 +1,56 @@
+BuildOrderStudio build-order 1
+origin = scratch
+title = Shallow Two
+race = Terran
+matchup = TvP
+id = tvp-shallow-two
+type = all-in
+difficulty = intermediate
+era = classic
+reference = https://www.youtube.com/watch?v=iyfbhgcJ-Zo | Mong, first person
+reference = https://liquipedia.net/starcraft/Shallow_Two_(vs._Protoss) | Liquipedia
+timing = estimated
+source = BuildOrderBase
+contributor = Build Order Studio | first version | 2026-12-05 | https://github.com/cketiel/buildorderstudio
+
+[steps]
+# time  frame  supply  item  | note
+0:00    0      4/10    SCV
+0:12    300    5/10    SCV
+0:25    600    6/10    SCV
+0:37    900    7/10    SCV
+0:50    1200   8/10    SCV
+0:50    1200   9/10    Supply Depot
+1:03    1500   9/10    SCV
+1:15    1800   10/18   SCV
+1:15    1800   11/18   Barracks
+1:28    2100   11/18   SCV
+1:40    2400   12/18   SCV
+1:40    2400   13/18   Barracks
+1:53    2700   13/18   SCV
+2:06    3000   14/18   SCV
+2:06    3000   15/18   Supply Depot
+2:31    3600   15/26   Marine @done(Barracks)
+2:31    3600   16/26   Marine
+2:31    3600   17/26   Bunker
+2:46    3960   17/26   Marine
+2:46    3960   18/26   Marine
+2:46    3960   19/26   SCV
+2:58    4260   20/26   SCV
+3:11    4560   21/26   SCV
+3:24    4860   22/26   SCV
+3:24    4860   23/26   Refinery
+3:36    5160   23/26   SCV
+3:49    5460   24/26   SCV
+4:01    5760   25/26   SCV
+4:01    5760   26/26   Academy
+4:52    6960   26/26   Comsat Station @done(Academy)
+4:52    6960   26/26   Stim Packs
+4:52    6960   26/26   Supply Depot
+5:17    7560   26/34   Medic  | Push as Stim nears its end
+5:17    7560   27/34   Medic
+5:36    8010   28/34   Marine
+5:36    8010   29/34   Marine
+5:51    8370   30/34   Marine
+5:51    8370   31/34   Marine
+5:51    8370   32/34   Command Center  | Natural, when money allows

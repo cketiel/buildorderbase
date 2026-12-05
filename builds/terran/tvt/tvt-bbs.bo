@@ -1,0 +1,32 @@
+BuildOrderStudio build-order 1
+origin = scratch
+title = BBS
+race = Terran
+matchup = TvT
+id = tvt-bbs
+type = all-in
+difficulty = intermediate
+era = both
+counters = tvt-13-cc
+reference = https://tl.net/tlpd/games/11315_Flash_vs_Leta | Neo Harmony, Flash vs Leta, Lost Saga MSL Ro16
+reference = https://liquipedia.net/starcraft/Barracks_Barracks_Supply_(vs._Terran) | Liquipedia
+timing = estimated
+source = BuildOrderBase
+contributor = Build Order Studio | first version | 2026-12-05 | https://github.com/cketiel/buildorderstudio
+
+[steps]
+# time  frame  supply  item  | note
+0:00    0      4/10    SCV
+0:12    300    5/10    SCV
+0:25    600    6/10    SCV
+0:37    900    7/10    SCV
+0:44    1059   8/10    Barracks  | Proxy
+1:01    1475   8/10    Barracks  | Proxy
+1:13    1753   8/10    Supply Depot
+1:52    2675   8/18    Marine @done(Barracks)
+1:52    2675   9/18    Marine
+1:52    2675   10/18   Bunker  | Inside his base, with SCVs
+2:07    3035   10/18   Marine
+2:07    3035   11/18   Marine
+2:22    3395   12/18   Marine
+2:22    3395   13/18   Marine  | Six to slip through a wall

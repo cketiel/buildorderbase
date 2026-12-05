@@ -1,0 +1,57 @@
+BuildOrderStudio build-order 1
+origin = scratch
+title = 2 Hatch Hydra
+race = Zerg
+matchup = ZvP
+id = zvp-2-hatch-hydra
+type = all-in
+difficulty = intermediate
+era = classic
+map-strong = Destination
+map-strong = Peaks of Baekdu
+map-weak = Medusa
+reference = https://www.youtube.com/watch?v=yNYh3qnD0Uw | Stork vs Kwanro
+reference = https://liquipedia.net/starcraft/2_Hatch_Hydra_(vs._Protoss) | Liquipedia
+timing = estimated
+source = BuildOrderBase
+contributor = Build Order Studio | first version | 2026-12-05 | https://github.com/cketiel/buildorderstudio
+
+[steps]
+# time  frame  supply  item  | note
+0:00    0      4/9     Drone
+0:09    223    5/9     Drone
+0:17    408    6/9     Drone
+0:23    567    7/9     Drone
+0:29    706    8/9     Drone
+0:43    1026   9/9     Overlord  | At 9
+1:08    1626   9/17    Drone
+1:11    1710   10/17   Drone
+1:26    2052   11/17   Drone
+1:26    2052   12/17   Hatchery  | Natural
+1:40    2396   11/17   Spawning Pool
+1:45    2507   10/17   Extractor  | Right after the natural
+2:31    3596   9/17    Zergling @done(Spawning Pool)  | Kill the Probe before it notices
+2:31    3596   10/17   Zergling @done(Spawning Pool)
+2:31    3596   11/17   Drone
+2:41    3852   12/18   Drone
+2:45    3938   13/18   Drone
+2:45    3938   14/18   Hydralisk Den @gas(50)
+2:56    4194   13/18   Drone
+2:59    4280   14/18   Drone
+3:10    4536   15/18   Drone
+3:14    4622   16/18   Overlord
+3:28    4959   16/18   Grooved Spines @gas(150)
+3:38    5191   16/18   Hydralisk
+3:47    5422   17/26   Hydralisk
+3:57    5654   18/26   Hydralisk
+4:07    5885   19/26   Hydralisk
+4:16    6117   20/26   Hydralisk
+4:26    6348   21/26   Hydralisk
+4:36    6580   22/26   Hydralisk
+4:46    6811   23/26   Hydralisk
+4:46    6811   24/26   Overlord
+4:55    7043   24/26   Hydralisk  | Twelve: move out
+5:05    7274   25/26   Hydralisk
+5:15    7506   26/34   Hydralisk
+5:24    7737   27/34   Hydralisk
+6:23    9126   28/34   Muscular Augments @gas(150)  | Production does not stop

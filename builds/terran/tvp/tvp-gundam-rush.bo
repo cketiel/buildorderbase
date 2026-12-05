@@ -1,0 +1,47 @@
+BuildOrderStudio build-order 1
+origin = scratch
+title = Gundam Rush
+race = Terran
+matchup = TvP
+id = tvp-gundam-rush
+type = aggressive
+difficulty = intermediate
+era = classic
+creator = V-Gundam
+counters-soft = pvt-14-nexus
+reference = https://liquipedia.net/starcraft/Gundam_Rush | Liquipedia
+timing = estimated
+source = BuildOrderBase
+contributor = Build Order Studio | first version | 2026-12-05 | https://github.com/cketiel/buildorderstudio
+
+[steps]
+# time  frame  supply  item  | note
+0:00    0      4/10    SCV
+0:12    300    5/10    SCV
+0:25    600    6/10    SCV
+0:37    900    7/10    SCV
+0:50    1200   8/10    SCV
+0:50    1200   9/10    Supply Depot
+1:03    1500   9/10    SCV
+1:15    1800   10/18   SCV
+1:15    1800   11/18   Barracks
+1:28    2100   11/18   SCV
+1:28    2100   12/18   Refinery
+1:40    2400   12/18   SCV
+1:53    2700   13/18   SCV  | Scout
+2:06    3000   14/18   SCV
+2:18    3300   15/18   SCV
+2:31    3600   16/18   SCV
+2:31    3600   17/18   Supply Depot
+2:31    3600   17/18   Marine @done(Barracks)
+2:32    3626   18/18   Factory @gas(100)
+3:11    4552   18/26   Factory
+4:01    5752   18/26   Machine Shop @done(Factory)
+4:01    5752   18/26   Supply Depot
+4:26    6352   18/34   Siege Tank @done(Machine Shop)  | SCVs paused near the end of the Machine Shop
+4:48    6867   20/34   Spider Mines
+4:48    6867   20/34   Vulture  | Out with every Marine and 2-3 SCVs: set up a contain
+5:46    8256   22/34   Tank Siege Mode @done(Spider Mines)
+5:46    8256   22/34   Vulture
+6:25    9182   24/34   Siege Tank
+6:25    9182   26/34   Vulture

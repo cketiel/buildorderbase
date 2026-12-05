@@ -1,0 +1,79 @@
+BuildOrderStudio build-order 1
+origin = scratch
+title = 3 Hatch Zergling
+race = Zerg
+matchup = ZvP
+id = zvp-3-hatch-zergling
+type = aggressive
+difficulty = intermediate
+era = classic
+map-strong = Carthage
+map-strong = Byzantium
+map-strong = Destination
+map-weak = Tau Cross
+map-weak = Blue Storm
+map-weak = Longinus
+reference = https://www.youtube.com/watch?v=K6XMZ9r-Qdw | Lost Saga MSL final, Neo Harmony, Luxury vs JangBi
+reference = https://liquipedia.net/starcraft/3_Hatch_Zergling_(vs._Protoss) | Liquipedia
+timing = estimated
+source = BuildOrderBase
+contributor = Build Order Studio | first version | 2026-12-05 | https://github.com/cketiel/buildorderstudio
+
+[steps]
+# time  frame  supply  item  | note
+0:00    0      4/9     Drone
+0:09    223    5/9     Drone
+0:17    408    6/9     Drone
+0:23    567    7/9     Drone
+0:29    706    8/9     Drone
+0:43    1026   9/9     Overlord
+1:00    1447   9/9     Spawning Pool
+1:06    1585   8/9     Drone
+1:11    1710   9/17    Drone
+1:16    1820   10/17   Extractor
+1:26    2052   9/17    Drone  | Then stop Drones; save larvae
+1:51    2647   10/17   Zergling @done(Spawning Pool)
+1:54    2736   11/17   Zergling @done(Spawning Pool)
+2:09    3078   12/17   Zergling @done(Spawning Pool)
+2:20    3346   13/17   Metabolic Boost @gas(100)
+2:27    3501   13/17   Hatchery  | Third
+2:34    3686   12/17   Zergling
+2:42    3871   13/17   Zergling
+2:52    4104   14/17   Zergling
+3:06    4446   15/17   Zergling
+3:21    4788   16/17   Zergling
+3:42    5301   17/18   Zergling
+
+[variation 1 "9 Pool Speed" from 8]
+trigger = | Pool and gas at 9
+1:06    1585   8/9     Extractor
+1:19    1903   7/17    Overlord  | At 8
+1:51    2647   7/25    Zergling @done(Spawning Pool)  | Three
+1:51    2647   8/25    Zergling
+2:10    3111   9/25    Metabolic Boost @gas(100)  | Drones off gas from 88
+2:10    3111   9/25    Zergling  | Without pause
+2:21    3358   10/25   Zergling
+2:32    3635   11/25   Zergling
+2:44    3913   12/25   Zergling
+2:56    4191   13/25   Zergling
+3:07    4469   14/25   Zergling
+
+[variation 2 "10 Hatch" from 8]
+trigger = | Extractor trick at 9
+1:06    1585   8/9     Extractor  | Trick: cancel after the Drone
+1:13    1744   7/17    Drone
+1:58    2813   8/17    Hatchery  | Natural, at 10
+2:09    3090   7/17    Drone
+2:19    3313   8/17    Zergling @done(Spawning Pool)  | Mass, as soon as possible
+2:28    3535   9/17    Zergling @done(Spawning Pool)
+2:37    3757   10/17   Zergling @done(Spawning Pool)
+2:47    3979   11/17   Zergling @done(Spawning Pool)
+2:56    4201   12/17   Zergling @done(Spawning Pool)
+3:07    4458   13/17   Zergling @done(Spawning Pool)
+3:24    4868   14/18   Overlord  | At 18
+3:33    5090   14/18   Zergling
+3:43    5313   15/18   Zergling
+3:52    5535   16/26   Zergling
+4:01    5757   17/26   Zergling
+4:11    5979   18/26   Zergling
+4:20    6201   19/26   Zergling

@@ -1,0 +1,35 @@
+BuildOrderStudio build-order 1
+origin = scratch
+title = Proxy 5 Rax
+race = Terran
+matchup = TvT
+id = tvt-proxy-5-rax
+type = cheese
+difficulty = beginner
+era = both
+counters = tvt-13-cc
+map-strong = Destination
+map-strong = Blue Storm
+map-strong = Two-player maps
+map-weak = Large maps
+map-weak = Four-player maps
+reference = https://www.youtube.com/watch?v=RP-6d7kO3FA | Proleague, Sea vs Fantasy
+reference = https://liquipedia.net/starcraft/Proxy_5_Rax | Liquipedia
+timing = estimated
+source = BuildOrderBase
+contributor = Build Order Studio | first version | 2026-12-05 | https://github.com/cketiel/buildorderstudio
+
+[steps]
+# time  frame  supply  item  | note
+0:00    0      4/10    SCV
+0:28    667    5/10    Barracks  | Proxy, as close to him as possible; one of the first SCVs builds it
+0:37    889    5/10    SCV
+0:49    1189   6/10    SCV
+0:59    1408   7/10    Supply Depot
+1:18    1867   7/10    Marine @done(Barracks)  | Rally to his main: delay his Barracks
+1:33    2227   8/18    Marine
+1:48    2587   9/18    Marine
+1:48    2587   10/18   Supply Depot
+2:03    2947   10/18   Marine
+2:18    3307   11/26   Marine
+2:34    3667   12/26   Marine

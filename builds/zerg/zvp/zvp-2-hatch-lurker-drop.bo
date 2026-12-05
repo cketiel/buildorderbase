@@ -1,0 +1,101 @@
+BuildOrderStudio build-order 1
+origin = scratch
+title = 2 Hatch Lurker Drop
+race = Zerg
+matchup = ZvP
+id = zvp-2-hatch-lurker-drop
+type = aggressive
+difficulty = advanced
+era = classic
+map-strong = Destination
+map-strong = Neo Medusa
+map-strong = Heartbreak Ridge
+map-strong = Outsider
+map-weak = Fighting Spirit
+reference = https://www.youtube.com/watch?v=yzDGNBKplVw | 2009, Heartbreak Ridge, YellOw vs Bisu
+reference = https://www.youtube.com/watch?v=G51X79ckXpA | Shinhan Proleague 08-09, Medusa, YellOw vs JangBi
+reference = https://liquipedia.net/starcraft/2_Hatch_Lurker_Drop_(vs._Protoss) | Liquipedia
+timing = estimated
+source = BuildOrderBase
+contributor = Build Order Studio | first version | 2026-12-05 | https://github.com/cketiel/buildorderstudio
+
+[steps]
+# time  frame  supply  item  | note
+0:00    0      4/9     Drone
+0:09    223    5/9     Drone
+0:17    408    6/9     Drone
+0:23    567    7/9     Drone
+0:29    706    8/9     Drone
+0:43    1026   9/9     Overlord  | At 9
+1:00    1447   9/9     Spawning Pool
+1:06    1585   8/9     Drone
+1:11    1709   9/17    Extractor  | At 9
+1:17    1848   8/17    Drone
+1:26    2052   9/17    Drone
+1:51    2647   10/17   Zergling @done(Spawning Pool)  | At 10
+1:54    2736   11/17   Zergling @done(Spawning Pool)
+2:09    3078   12/17   Zergling @done(Spawning Pool)
+2:15    3235   13/17   Metabolic Boost @gas(100)  | One Drone stays on gas
+2:23    3420   13/17   Zergling  | Eight in total
+2:37    3743   14/17   Hatchery  | Natural
+2:44    3928   13/17   Drone
+2:52    4104   14/17   Drone
+3:09    4505   15/17   Lair  | At 15; three Drones back on gas
+3:20    4783   15/17   Overlord
+3:26    4922   15/17   Drone
+3:35    5130   16/17   Drone
+3:49    5472   17/25   Drone
+4:12    6013   18/26   Ventral Sacs @done(Lair)
+4:31    6476   18/26   Hydralisk Den
+5:49    8328   17/26   Lurker Aspect @done(Hydralisk Den)
+5:49    8328   17/26   Drone
+5:49    8328   18/26   Drone
+5:49    8328   19/26   Drone
+5:49    8328   20/26   Drone
+5:49    8328   21/26   Drone
+5:49    8328   22/26   Drone
+6:04    8670   23/26   Drone
+6:04    8670   24/26   Hydralisk
+6:18    9012   25/26   Hydralisk
+6:18    9012   26/26   Overlord
+6:43    9612   26/34   Drone
+6:43    9612   27/34   Drone
+6:47    9696   28/34   Drone
+6:47    9696   29/34   Hatchery  | Third base
+6:47    9696   28/34   Extractor
+6:47    9696   27/34   Drone
+7:01    10038  28/34   Drone
+7:01    10038  29/34   Drone
+7:05    10128  30/34   Lurker @done(Lurker Aspect)
+7:19    10470  31/34   Lurker @done(Lurker Aspect)
+7:19    10470  32/34   Hatchery  | At 32, natural
+7:48    11164  31/34   Pneumatized Carapace
+8:18    11859  31/35   Muscular Augments
+8:47    12553  31/36   Grooved Spines
+
+[variation 1 "12 Hatch opening" from 7]
+trigger = | More economy, easier to spot
+1:08    1626   9/17    Drone
+1:11    1710   10/17   Drone
+1:26    2052   11/17   Drone
+1:26    2052   12/17   Hatchery  | Natural, at 12
+1:40    2396   11/17   Spawning Pool
+1:45    2507   10/17   Extractor  | Main
+1:50    2631   9/17    Drone
+1:55    2742   10/17   Drone
+2:09    3078   11/17   Drone
+2:23    3420   12/17   Drone
+2:49    4033   13/18   Lair @gas(100)
+2:49    4033   13/18   Zergling @done(Spawning Pool)  | Enough to kill Probes
+2:49    4033   14/18   Zergling @done(Spawning Pool)
+2:52    4104   15/18   Zergling @done(Spawning Pool)
+2:56    4194   16/18   Zergling @done(Spawning Pool)
+3:28    4959   17/18   Metabolic Boost @gas(100)
+3:47    5422   17/18   Hydralisk Den @pct(50 Lair)  | Hidden
+5:05    7274   16/18   Ventral Sacs @done(Lair)
+6:03    8663   16/18   Pneumatized Carapace
+7:21    10515  16/18   Lurker Aspect @gas(200)
+8:19    11904  16/18   Muscular Augments
+9:18    13293  16/18   Grooved Spines
+9:18    13293  16/18   Hatchery @min(300)  | Third
+9:18    13293  15/18   Extractor

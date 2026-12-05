@@ -1,0 +1,50 @@
+BuildOrderStudio build-order 1
+origin = scratch
+title = The Stove
+race = Protoss
+matchup = PvT
+id = pvt-the-stove
+type = cheese
+difficulty = advanced
+era = classic
+map-strong = Four-player maps
+reference = https://www.youtube.com/watch?v=isG7jHuil2I | Othello, CrownRoyal vs Leunal, 2009: the Royal Stove
+reference = https://liquipedia.net/starcraft/The_Stove | Liquipedia
+timing = estimated
+source = BuildOrderBase
+contributor = Build Order Studio | first version | 2026-12-05 | https://github.com/cketiel/buildorderstudio
+
+[steps]
+# time  frame  supply  item  | note
+0:00    0      4/9     Probe
+0:12    300    5/9     Probe
+0:25    600    6/9     Probe
+0:37    900    7/9     Probe
+0:38    920    8/9     Pylon
+0:50    1200   8/9     Probe
+1:03    1500   9/17    Probe
+1:05    1562   10/17   Gateway
+1:15    1800   10/17   Probe
+1:19    1886   11/17   Assimilator
+1:28    2100   11/17   Probe
+1:40    2400   12/17   Probe
+1:43    2462   13/17   Cybernetics Core
+2:42    3875   13/17   Stargate @done(Cybernetics Core)
+3:31    5033   13/17   Scout @done(Stargate)  | Hunts SCVs and scouts
+3:31    5033   16/17   Pylon
+4:10    5959   16/25   Citadel of Adun
+5:28    7811   16/25   Templar Archives @done(Citadel of Adun)
+6:06    8736   16/25   Dark Templar @done(Templar Archives)
+6:06    8736   18/25   Pylon
+7:05    10125  18/33   Arbiter Tribunal
+9:21    13366  18/33   Arbiter @done(Arbiter Tribunal)
+
+[variation 1 "Royal Stove" from 19]
+trigger = | Dark Archon instead of fast Arbiters
+5:28    7811   16/25   Pylon
+6:06    8736   16/33   Dark Templar @done(Templar Archives)
+6:45    9662   18/33   Dark Templar @done(Templar Archives)
+6:45    9662   20/33   Dark Archon  | Merge them
+8:03    11514  20/33   Mind Control  | Steal an SCV: a Terran economy too
+9:01    12903  20/33   Arbiter Tribunal
+11:18   16144  20/33   Arbiter @done(Arbiter Tribunal)

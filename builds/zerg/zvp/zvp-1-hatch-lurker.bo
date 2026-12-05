@@ -1,0 +1,96 @@
+BuildOrderStudio build-order 1
+origin = scratch
+title = 1 Hatch Lurker
+race = Zerg
+matchup = ZvP
+id = zvp-1-hatch-lurker
+type = all-in
+difficulty = advanced
+era = classic
+map-strong = Medusa
+map-strong = Destination
+map-strong = Python
+map-strong = Heartbreak Ridge
+map-weak = Blue Storm
+map-weak = Fighting Spirit
+reference = https://www.youtube.com/watch?v=VOsQ13AOcQs | ClubDay MSL 2008, Medusa, JaeDong vs free
+reference = https://www.youtube.com/watch?v=lMn-FOOr0co | Bacchus OSL 2008, Demon's Forest, JaeDong vs BeSt
+reference = https://www.youtube.com/watch?v=j2Wt04aryvY | 2009, God's Garden, 815 vs free
+reference = https://liquipedia.net/starcraft/1_Hatch_Lurker_(vs._Protoss) | Liquipedia
+timing = estimated
+source = BuildOrderBase
+contributor = Build Order Studio | first version | 2026-12-05 | https://github.com/cketiel/buildorderstudio
+
+[steps]
+# time  frame  supply  item  | note
+0:00    0      4/9     Drone
+0:09    223    5/9     Drone
+0:17    408    6/9     Drone
+0:23    567    7/9     Drone
+0:29    706    8/9     Drone
+0:43    1026   9/9     Overlord  | At 9
+1:08    1626   9/17    Drone
+1:11    1710   10/17   Drone
+1:11    1710   11/17   Extractor
+1:15    1798   10/17   Spawning Pool
+1:26    2052   9/17    Drone
+1:40    2394   10/17   Drone
+2:05    2998   11/17   Zergling @done(Spawning Pool)
+2:09    3078   12/17   Zergling @done(Spawning Pool)
+2:23    3420   13/17   Zergling @done(Spawning Pool)
+2:23    3420   14/17   Metabolic Boost @gas(100)
+2:54    4162   14/17   Lair @gas(100)
+2:54    4162   14/17   Drone
+2:54    4162   15/17   Overlord
+3:26    4912   15/25   Hydralisk Den @pct(50 Lair)
+3:26    4912   14/25   Drone
+3:26    4912   15/25   Drone
+3:35    5130   16/25   Drone
+3:49    5472   17/25   Drone
+4:04    5814   18/25   Drone
+4:18    6156   19/25   Hydralisk
+4:32    6498   20/25   Hydralisk
+4:47    6840   21/25   Hydralisk
+5:01    7182   22/25   Hydralisk
+5:10    7403   23/25   Lurker Aspect @done(Lair)
+5:16    7524   23/25   Zergling
+5:30    7866   24/25   Overlord
+6:26    9203   24/33   Lurker @done(Lurker Aspect)  | At 25
+6:28    9255   25/33   Lurker @done(Lurker Aspect)
+7:07    10181  26/33   Lurker @done(Lurker Aspect)
+7:46    11107  27/33   Lurker @done(Lurker Aspect)
+
+[variation 1 "9 Pool" from 10]
+trigger = | Pool first, gas at 9
+1:15    1798   10/17   Spawning Pool  | Variant from 9
+2:15    3236   9/17    Metabolic Boost @gas(100)
+2:54    4162   9/17    Lair @gas(100)
+3:26    4912   9/17    Hydralisk Den @pct(50 Lair)
+4:32    6477   8/17    Lurker Aspect @done(Lair)
+
+[variation 2 "vs proxy Gateways" from 10]
+trigger = 1:40 | Gateways near our base
+1:15    1798   10/17   Spawning Pool
+2:05    2998   9/17    Zergling @done(Spawning Pool)
+2:05    2998   10/17   Zergling @done(Spawning Pool)
+2:05    2998   11/17   Zergling @done(Spawning Pool)
+2:05    2998   12/17   Creep Colony
+2:18    3298   11/17   Sunken Colony  | Main
+2:18    3298   11/17   Lair @gas(100)
+2:50    4048   11/17   Hydralisk Den @pct(50 Lair)
+3:53    5551   10/17   Lurker Aspect @done(Lair)
+4:02    5783   10/17   Hydralisk
+4:12    6014   11/17   Hydralisk
+5:08    7351   12/17   Lurker @done(Lurker Aspect)
+5:30    7866   13/17   Lurker @done(Lurker Aspect)
+
+[variation-opponent 2]
+0:00    0      4/9     Probe
+0:12    300    5/9     Probe
+0:25    600    6/9     Probe
+0:37    900    7/9     Probe
+0:38    920    8/9     Pylon  | Hidden near the Zerg base
+0:57    1370   8/17    Gateway  | Proxy, at 9
+1:13    1753   8/17    Gateway  | Proxy, at 9
+1:35    2270   8/17    Zealot
+1:51    2653   10/17   Zealot

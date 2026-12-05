@@ -1,0 +1,45 @@
+BuildOrderStudio build-order 1
+origin = scratch
+title = Fake 2 Hatch Hydra
+race = Zerg
+matchup = ZvP
+id = zvp-fake-2-hatch-hydra
+type = balanced
+difficulty = intermediate
+era = classic
+parent = zvp-2-hatch-hydra
+reference = https://liquipedia.net/starcraft/Fake_2_Hatch_Hydra_(vs._Protoss) | Liquipedia
+timing = estimated
+source = BuildOrderBase
+contributor = Build Order Studio | first version | 2026-12-05 | https://github.com/cketiel/buildorderstudio
+
+[steps]
+# time  frame  supply  item  | note
+0:00    0      4/9     Drone
+0:09    223    5/9     Drone
+0:17    408    6/9     Drone
+0:23    567    7/9     Drone
+0:29    706    8/9     Drone
+0:43    1026   9/9     Overlord
+1:00    1447   9/9     Spawning Pool
+1:06    1585   8/9     Drone
+1:11    1710   9/17    Drone
+1:26    2052   10/17   Drone
+1:42    2447   11/17   Hatchery
+1:47    2558   10/17   Drone
+1:54    2736   11/17   Drone
+2:09    3078   12/17   Drone
+2:23    3420   13/17   Drone
+2:23    3420   14/17   Extractor
+2:38    3762   13/17   Drone
+2:52    4104   14/17   Drone
+2:58    4247   15/18   Drone
+3:06    4446   16/18   Overlord
+3:12    4589   16/18   Drone
+3:21    4788   17/18   Drone
+3:21    4788   18/18   Hydralisk Den @gas(50)  | 17 mining Drones before the first Hydralisk
+4:06    5872   17/26   Grooved Spines @done(Hydralisk Den)
+4:16    6104   17/26   Hydralisk  | Production must never seem to stop
+4:26    6335   18/26   Hydralisk
+4:35    6567   19/26   Hydralisk
+4:45    6798   20/26   Hydralisk

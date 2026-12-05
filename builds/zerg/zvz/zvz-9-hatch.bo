@@ -1,0 +1,50 @@
+BuildOrderStudio build-order 1
+origin = scratch
+title = 9 Hatch
+race = Zerg
+matchup = ZvZ
+id = zvz-9-hatch
+type = all-in
+difficulty = intermediate
+era = both
+counters-soft = zvz-9-pool
+counters-soft = zvz-11-gas-10-pool
+map-strong = Blue Storm
+map-weak = Large maps
+reference = https://liquipedia.net/starcraft/9_Hatch_(vs._Zerg) | Liquipedia
+timing = estimated
+source = BuildOrderBase
+contributor = Build Order Studio | first version | 2026-12-05 | https://github.com/cketiel/buildorderstudio
+
+[steps]
+# time  frame  supply  item  | note
+0:00    0      4/9     Drone
+0:09    223    5/9     Drone
+0:17    408    6/9     Drone
+0:23    567    7/9     Drone
+0:29    706    8/9     Drone
+1:00    1447   9/9     Hatchery  | Natural or main
+1:24    2002   8/9     Spawning Pool  | At 8
+1:30    2161   7/9     Extractor
+1:46    2531   6/9     Overlord
+1:54    2716   6/9     Drone
+2:14    3202   7/17    Zergling @done(Spawning Pool)  | Six
+2:15    3238   8/17    Zergling @done(Spawning Pool)
+2:27    3516   9/18    Zergling @done(Spawning Pool)
+2:50    4071   10/18   Metabolic Boost @gas(80)  | Drones off one by one: 104 gas
+3:02    4349   10/18   Zergling
+3:14    4627   11/18   Zergling
+3:25    4904   12/18   Zergling
+3:37    5182   13/18   Zergling
+3:49    5460   14/18   Zergling
+4:00    5738   15/18   Zergling
+
+[variation 1 "Recognised: one-base Drones" from 15]
+trigger = | He overreacts with Sunkens
+3:02    4349   10/18   Drone
+3:11    4571   11/18   Drone
+3:19    4756   12/18   Drone
+3:29    4995   13/18   Evolution Chamber
+3:54    5595   12/18   Spore Colony @done(Evolution Chamber)
+4:00    5735   12/18   Lair @gas(100)
+5:03    7235   12/18   Hydralisk Den @done(Lair)

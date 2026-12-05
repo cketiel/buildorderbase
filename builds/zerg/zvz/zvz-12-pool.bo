@@ -1,0 +1,105 @@
+BuildOrderStudio build-order 1
+origin = scratch
+title = 12 Pool
+race = Zerg
+matchup = ZvZ
+id = zvz-12-pool
+type = balanced
+difficulty = intermediate
+era = modern
+counters-soft = zvz-9-pool
+counters-soft = zvz-overpool
+map-strong = Faoi
+map-strong = Hannibal
+map-strong = Medusa
+map-strong = Longinus
+map-weak = Ride of Valkyries
+reference = https://www.youtube.com/watch?v=gXHrDqYaI9k | Neox vs MOO clan war 2017, Soulkey vs hero: against 12 Hatch
+reference = https://www.youtube.com/watch?v=Lj6TdTngtS0 | Spotimes Starleague S2, Larva vs ZerO: against 9 Pool Lair first
+reference = https://www.youtube.com/watch?v=tcFu-yf87Pw | CrispyDrone tutorial: 12 Pool vs 9 Pool and Overpool
+reference = https://liquipedia.net/starcraft/12_Pool_(vs._Zerg) | Liquipedia
+timing = estimated
+source = BuildOrderBase
+contributor = Build Order Studio | first version | 2026-12-05 | https://github.com/cketiel/buildorderstudio
+
+[steps]
+# time  frame  supply  item  | note
+0:00    0      4/9     Drone
+0:09    223    5/9     Drone
+0:17    408    6/9     Drone
+0:23    567    7/9     Drone
+0:29    706    8/9     Drone
+0:43    1026   9/9     Overlord
+1:08    1626   9/17    Drone
+1:11    1710   10/17   Drone
+1:26    2052   11/17   Drone
+1:26    2052   12/17   Spawning Pool
+1:26    2052   11/17   Extractor
+1:46    2542   10/17   Hatchery  | Natural, at 11
+1:52    2671   9/17    Drone
+2:16    3252   10/17   Zergling @done(Spawning Pool)  | Mirror what hatches from his eggs
+2:16    3252   11/17   Zergling @done(Spawning Pool)
+2:23    3420   12/17   Zergling @done(Spawning Pool)
+2:30    3578   13/17   Metabolic Boost @gas(100)  | One Drone off gas
+3:09    4504   13/18   Lair @gas(100)  | Near 3:00
+4:12    6004   13/18   Spire @done(Lair)
+
+[variation 1 "vs 9 Pool" from 14]
+trigger = | His speed lands ~15 s before your natural
+2:16    3252   10/17   Zergling @done(Spawning Pool)  | Two Drones help hold the natural
+2:16    3252   11/17   Zergling @done(Spawning Pool)
+2:23    3420   12/17   Zergling @done(Spawning Pool)
+2:30    3578   13/17   Metabolic Boost @gas(100)
+2:35    3703   13/17   Evolution Chamber
+3:00    4303   12/17   Spore Colony @done(Evolution Chamber)
+3:09    4504   12/18   Lair @gas(100)
+4:12    6004   12/18   Spire @done(Lair)
+
+[variation-opponent 1]
+0:00    0      4/9     Drone
+0:09    223    5/9     Drone
+0:17    408    6/9     Drone
+0:23    567    7/9     Drone
+0:29    706    8/9     Drone
+0:50    1200   9/9     Spawning Pool
+0:56    1338   8/9     Extractor
+1:09    1656   7/9     Overlord
+1:16    1815   7/9     Drone
+1:22    1963   8/9     Drone
+1:40    2400   9/17    Zergling @done(Spawning Pool)
+1:40    2400   10/17   Zergling @done(Spawning Pool)
+1:54    2736   11/17   Zergling @done(Spawning Pool)
+2:01    2889   12/17   Metabolic Boost @gas(100)
+2:09    3078   12/17   Zergling
+2:23    3420   13/17   Zergling
+2:38    3762   14/17   Zergling
+
+[variation 2 "vs 12 Hatch" from 14]
+trigger = | Scouted first try
+1:58    2830   10/17   Drone
+2:09    3078   11/17   Drone  | Third Drone back on gas
+2:23    3420   12/17   Zergling @done(Spawning Pool)
+2:38    3762   13/17   Zergling @done(Spawning Pool)
+2:52    4104   14/17   Zergling @done(Spawning Pool)
+2:52    4104   15/17   Creep Colony  | At the natural
+3:04    4404   14/18   Sunken Colony
+3:04    4404   14/18   Metabolic Boost @gas(100)
+3:09    4504   14/18   Lair @gas(100)
+4:12    6004   14/18   Spire @done(Lair)
+
+[variation-opponent 2]
+0:00    0      4/9     Drone
+0:09    223    5/9     Drone
+0:17    408    6/9     Drone
+0:23    567    7/9     Drone
+0:29    706    8/9     Drone
+0:43    1026   9/9     Overlord
+1:08    1626   9/17    Drone
+1:11    1710   10/17   Drone
+1:26    2052   11/17   Drone
+1:26    2052   12/17   Hatchery  | Natural
+1:40    2396   11/17   Spawning Pool
+1:45    2507   10/17   Extractor
+2:31    3596   9/17    Zergling @done(Spawning Pool)
+2:31    3596   10/17   Zergling @done(Spawning Pool)
+2:31    3596   11/17   Zergling @done(Spawning Pool)

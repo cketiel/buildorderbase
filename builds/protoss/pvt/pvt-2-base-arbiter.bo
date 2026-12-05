@@ -1,0 +1,67 @@
+BuildOrderStudio build-order 1
+origin = scratch
+title = 2 Base Arbiter
+race = Protoss
+matchup = PvT
+id = pvt-2-base-arbiter
+type = balanced
+difficulty = advanced
+era = both
+reference = https://www.youtube.com/watch?v=B-B3KE4zt-Q | Destination, JangBi vs FrOzean, Lost Saga MSL, 2009
+reference = https://www.youtube.com/watch?v=V4cEkMixJMI | Destination, Oystein vs EtBrooD, 2009: first person, with the DT drop
+reference = https://liquipedia.net/starcraft/2_Base_Arbiter_(vs._Terran) | Liquipedia
+timing = estimated
+source = BuildOrderBase
+contributor = Build Order Studio | first version | 2026-12-05 | https://github.com/cketiel/buildorderstudio
+
+[steps]
+# time  frame  supply  item  | note
+0:00    0      4/9     Probe
+0:12    300    5/9     Probe
+0:25    600    6/9     Probe
+0:37    900    7/9     Probe
+0:38    920    8/9     Pylon
+0:50    1200   8/9     Probe
+1:03    1500   9/17    Probe
+1:05    1562   10/17   Gateway
+1:15    1800   10/17   Probe
+1:28    2100   11/17   Probe
+1:28    2100   12/17   Assimilator
+1:40    2400   12/17   Probe
+1:53    2700   13/17   Probe
+1:53    2700   14/17   Cybernetics Core
+2:06    3000   14/17   Probe
+2:06    3000   15/17   Pylon
+2:18    3300   15/17   Probe
+2:31    3600   16/25   Probe
+2:31    3600   17/25   Dragoon @done(Cybernetics Core)
+2:43    3900   19/25   Probe
+3:11    4552   20/25   Singularity Charge
+3:11    4552   20/25   Probe
+3:23    4852   21/25   Probe
+3:23    4852   22/25   Pylon
+3:30    5015   22/25   Dragoon
+3:36    5152   24/25   Probe
+3:48    5452   25/33   Probe
+4:01    5752   26/33   Probe
+4:02    5765   27/33   Dragoon
+4:02    5765   29/33   Pylon
+4:02    5765   29/33   Nexus  | Natural
+4:14    6052   29/33   Probe
+4:33    6515   30/41   Dragoon
+4:33    6515   32/41   Probe
+4:48    6867   33/41   Citadel of Adun
+6:06    8719   33/50   Robotics Facility
+7:23    10571  33/50   Templar Archives @done(Citadel of Adun)
+7:23    10571  33/50   Gateway
+7:23    10571  33/50   Shuttle @done(Robotics Facility)
+8:02    11497  35/50   Dark Templar @done(Templar Archives)  | Drop them
+8:41    12423  37/50   Dark Templar @done(Templar Archives)
+8:41    12423  39/50   Assimilator  | Natural
+8:41    12423  39/50   Gateway
+8:41    12423  39/50   Gateway
+9:23    13418  39/50   Arbiter Tribunal  | Four Gateways and the Tribunal before the third base
+9:52    14112  39/50   Stargate
+11:00   15732  39/50   Arbiter @done(Arbiter Tribunal)
+11:29   16427  43/50   Recall
+11:29   16427  43/50   Nexus  | Third, once the first Arbiter is out

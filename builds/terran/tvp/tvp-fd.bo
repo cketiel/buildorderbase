@@ -1,0 +1,53 @@
+BuildOrderStudio build-order 1
+origin = scratch
+title = FD (Fake Double)
+race = Terran
+matchup = TvP
+id = tvp-fd
+type = balanced
+difficulty = intermediate
+era = both
+creator = Midas
+reference = https://www.youtube.com/watch?v=UbzqYHR_K9w | R-Point, BoxeR vs Pusan: from FD into a timing attack
+reference = https://tl.net/tlpd/games/11230_Flash_vs_Kal | Medusa, Flash vs Kal, 2009: modern FD against a fast Nexus
+reference = https://tl.net/tlpd/korean/games/65785_Flash_vs_Movie/vod | Beltway, Flash vs Movie, 2011: Strong FD
+reference = https://liquipedia.net/starcraft/FD_(vs._Protoss) | Liquipedia
+timing = estimated
+source = BuildOrderBase
+contributor = Build Order Studio | first version | 2026-12-05 | https://github.com/cketiel/buildorderstudio
+
+[steps]
+# time  frame  supply  item  | note
+0:00    0      4/10    SCV
+0:12    300    5/10    SCV
+0:25    600    6/10    SCV
+0:37    900    7/10    SCV
+0:50    1200   8/10    SCV
+0:50    1200   9/10    Supply Depot
+1:03    1500   9/10    SCV
+1:15    1800   10/18   SCV
+1:15    1800   11/18   Barracks
+1:19    1886   11/18   Refinery
+1:28    2100   11/18   SCV
+1:40    2400   12/18   SCV
+1:53    2700   13/18   SCV  | Scout
+2:06    3000   14/18   SCV
+2:06    3000   15/18   Marine @done(Barracks)  | Gas cut at 88
+2:23    3412   16/18   Factory
+2:23    3412   16/18   Supply Depot
+2:23    3412   16/18   Supply Depot
+3:13    4612   16/34   Machine Shop @done(Factory)
+3:38    5212   16/34   Siege Tank @done(Machine Shop)
+4:00    5727   18/34   Spider Mines
+4:10    5962   18/34   Vulture @done(Siege Tank)  | Out with tank, Vulture and Marines
+4:10    5962   20/34   Command Center @min(400)  | Natural
+
+[variation 1 "Strong FD (Flash)" from 20]
+trigger = | He expects the fake: the attack is real
+3:38    5212   16/34   Siege Tank @done(Machine Shop)
+3:38    5212   18/34   Supply Depot
+4:10    5962   18/42   Siege Tank
+4:39    6653   20/42   Spider Mines
+4:41    6712   20/42   Vulture
+5:00    7162   22/42   Vulture
+5:00    7162   24/42   Command Center @min(400)

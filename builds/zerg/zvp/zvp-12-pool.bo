@@ -1,0 +1,30 @@
+BuildOrderStudio build-order 1
+origin = scratch
+title = 12 Pool
+race = Zerg
+matchup = ZvP
+id = zvp-12-pool
+type = balanced
+difficulty = beginner
+era = classic
+reference = https://liquipedia.net/starcraft/12_Pool_(vs._Protoss) | Liquipedia
+timing = estimated
+source = BuildOrderBase
+contributor = Build Order Studio | first version | 2026-12-05 | https://github.com/cketiel/buildorderstudio
+
+[steps]
+# time  frame  supply  item  | note
+0:00    0      4/9     Drone
+0:09    223    5/9     Drone
+0:17    408    6/9     Drone
+0:23    567    7/9     Drone
+0:29    706    8/9     Drone
+0:43    1026   9/9     Overlord  | At 9
+1:08    1626   9/17    Drone
+1:11    1710   10/17   Drone
+1:26    2052   11/17   Drone
+1:26    2052   12/17   Spawning Pool
+1:40    2394   11/17   Drone
+2:16    3252   12/17   Zergling @done(Spawning Pool)
+2:16    3252   13/17   Zergling @done(Spawning Pool)
+2:23    3420   14/17   Zergling @done(Spawning Pool)
