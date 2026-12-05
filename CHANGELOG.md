@@ -5,6 +5,14 @@ date (`YYYY.MM.DD`), the same as `version` in database.txt.
 
 ## [Unreleased]
 
+### Changed
+
+- The database is now **Build Order Base** (repository `cketiel/buildorderbase`): the manifest starts
+  `BuildOrderBase database 1`, its id is `buildorderbase` and every build order has
+  `source = BuildOrderBase`.
+- Review automation: a bot summary of each proposal (`scripts/review_summary.py`), labels by matchup,
+  kind and door, a weekly digest and optional Discord notices.
+
 ### Added
 
 - The structure of the database: manifest, one folder per race and matchup, unit counters file.
@@ -14,3 +22,10 @@ date (`YYYY.MM.DD`), the same as `version` in database.txt.
   professional games and variations (`parent`).
 - Unit game data (`units-data.txt`) and generated statistics (`STATS.md`, `scripts/stats.py`).
 - Issue forms to suggest a build order and to report a correction.
+- 142 build orders across the nine matchups (ZvT, ZvP, ZvZ, TvZ, TvP, TvT, PvZ, PvT, PvP), written
+  from scratch with estimated times, counters, maps, variations and reference games.
+- A help page for every build order in English and Spanish.
+- Every build order signed by Build Order Studio as its first contributor, with a link to its repository.
+- The `contributor` key, which credits the people who wrote or improved a build order; `check.py`
+  checks its shape and rejects `[help]` sections, which belong in user files.
+- A contributing guide for pull requests, in English and Spanish (CONTRIBUTING.es.md).

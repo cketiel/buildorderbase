@@ -1,8 +1,8 @@
-BuildBase database 1
-id = buildorders-db
-title = BuildBase official build orders
+BuildOrderBase database 1
+id = buildorderbase
+title = Build Order Base
 version = 0.0.0
 updated = 2026-12-04
-build-orders = 0
+build-orders = 142
 license = CC-BY-4.0
-homepage = https://github.com/cketiel/buildorders-db
+homepage = https://github.com/cketiel/buildorderbase

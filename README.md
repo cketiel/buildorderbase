@@ -1,17 +1,17 @@
-# BuildBase official build orders
+# Build Order Base
 
 **English** · [Español](README.es.md) · [한국어](README.ko.md)
 
-[![Check](https://github.com/cketiel/buildorders-db/actions/workflows/check.yml/badge.svg)](https://github.com/cketiel/buildorders-db/actions/workflows/check.yml)
+[![Check](https://github.com/cketiel/buildorderbase/actions/workflows/check.yml/badge.svg)](https://github.com/cketiel/buildorderbase/actions/workflows/check.yml)
 [![License: CC BY 4.0](https://img.shields.io/badge/license-CC%20BY%204.0-blue.svg)](LICENSE)
 
 The official database of build orders for StarCraft: Brood War and Remastered, made for
-[BuildBase](https://github.com/cketiel/buildbase). Every build order is a `.bo` text file, organised by
+[Build Order Studio](https://github.com/cketiel/buildorderstudio). Every build order is a `.bo` text file, organised by
 race and matchup, with its counters and a help page in English, Spanish and Korean.
 
 > [!NOTE]
-> The database is empty for now: the structure, the format and the checks are ready, and the first
-> build orders and help pages are being written.
+> 142 build orders cover the nine matchups, each with a help page in English and Spanish. Times are
+> estimates worked out by `buildorderstudio --retime`; the Korean help is still to be written.
 
 ## Contents
 
@@ -29,15 +29,15 @@ Each build order also says its difficulty and era (classic or modern), the maps 
 
 ## Using it
 
-**In BuildBase**: **Database → Download the official database** downloads the latest release and
-checks it; **Check for updates** says whether there is a newer one. BuildBase does not connect to the
+**In Build Order Studio**: **Database → Download the official database** downloads the latest release and
+checks it; **Check for updates** says whether there is a newer one. Build Order Studio does not connect to the
 internet unless you ask it to.
 
-**By hand**: download `buildorders-db-<version>.zip` from
-[Releases](https://github.com/cketiel/buildorders-db/releases) and open its folder in BuildBase, or
+**By hand**: download `buildorderbase-<version>.zip` from
+[Releases](https://github.com/cketiel/buildorderbase/releases) and open its folder in Build Order Studio, or
 clone the repository. The files are plain text, readable in any editor.
 
-Build orders you add in BuildBase go to your own local database, shown next to the official one and
+Build orders you add in Build Order Studio go to your own local database, shown next to the official one and
 marked as not official. Updates of the official database never touch them.
 
 ## Versions
@@ -48,7 +48,7 @@ changes in each one is in the [CHANGELOG](CHANGELOG.md).
 ## Contributing
 
 Suggestions are welcome: use the issue form **Suggest a build order**, or **Suggest for the official
-database** in BuildBase, which fills it in for you. Pull requests follow
+database** in Build Order Studio, which fills it in for you. Pull requests follow
 [CONTRIBUTING.md](CONTRIBUTING.md). Every text is written in our own words, and every contribution is
 published under CC BY 4.0.
 
@@ -56,7 +56,7 @@ published under CC BY 4.0.
 
 The build orders, unit counters and help are licensed under
 [Creative Commons Attribution 4.0](LICENSE): free to use, share and adapt, crediting
-"BuildBase official build orders". The scripts are MIT.
+"Build Order Base". The scripts are MIT.
 
 StarCraft and Brood War are trademarks of Blizzard Entertainment, Inc. This project is not affiliated
 with Blizzard Entertainment.
