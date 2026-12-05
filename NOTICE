@@ -1,0 +1,16 @@
+BuildBase official build orders
+Copyright (c) 2026 cketiel and the contributors
+
+The build orders, unit counters and help in this repository are licensed under the
+Creative Commons Attribution 4.0 International License (CC BY 4.0).
+
+You are free to share and adapt them for any purpose, even commercially, as long as you give
+appropriate credit ("BuildBase official build orders, https://github.com/cketiel/buildorders-db"),
+provide a link to the license, and indicate if changes were made.
+
+Full license text: LICENSE (https://creativecommons.org/licenses/by/4.0/legalcode)
+
+The scripts in scripts/ and the workflows in .github/ are under the MIT License, the same as BuildBase.
+
+StarCraft and Brood War are trademarks of Blizzard Entertainment, Inc. This project is not affiliated
+with or endorsed by Blizzard Entertainment. No game assets are included.

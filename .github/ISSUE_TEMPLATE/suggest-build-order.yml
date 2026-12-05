@@ -1,0 +1,44 @@
+name: Suggest a build order
+description: Propose a build order for the official database.
+title: "[Build order] "
+labels: ["suggestion"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you. A suggestion is a starting point: the maintainers check it, write its notes and help
+        in the database's own words, and add it to a release. By sending it you agree that it is
+        published under CC-BY 4.0. Gracias · 감사합니다.
+  - type: input
+    id: name
+    attributes:
+      label: Name
+      description: The name the build order is known by. Other names, in any language, go below.
+      placeholder: 2 Hatch Muta
+    validations:
+      required: true
+  - type: dropdown
+    id: matchup
+    attributes:
+      label: Matchup
+      options: [PvP, PvT, PvZ, TvP, TvT, TvZ, ZvP, ZvT, ZvZ]
+    validations:
+      required: true
+  - type: input
+    id: aliases
+    attributes:
+      label: Other names
+      placeholder: 투해처리 뮤탈
+  - type: textarea
+    id: bo
+    attributes:
+      label: Build order (.bo)
+      description: Saved from BuildBase, or written by hand. "Suggest for the official database" in BuildBase fills this in.
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: What it is for
+      description: Its plan, what it beats and what beats it, and games where it was played (links to replays or VODs).

@@ -1,0 +1,18 @@
+name: Correction
+description: Something wrong in a build order or in the help.
+title: "[Correction] "
+labels: ["correction"]
+body:
+  - type: input
+    id: where
+    attributes:
+      label: Build order id or help page
+      placeholder: zvt-2-hatch-muta
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What is wrong and what it should be
+    validations:
+      required: true

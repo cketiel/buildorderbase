@@ -1,0 +1,3 @@
+BuildBase unit-data 1
+# unit | race | minerals | gas | supply | time (s) | size | hp | shields | armor | ground damage | ground type | air damage | air type | range | flags
+# Format: docs/FORMAT.md. Filled in with the unit counters help.
