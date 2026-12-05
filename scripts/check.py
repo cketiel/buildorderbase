@@ -14,9 +14,12 @@ RACES = {"protoss": "P", "terran": "T", "zerg": "Z"}
 MATCHUPS = {r: [f"{c}v{o}" for o in "ptz"] for r, c in (("protoss", "p"), ("terran", "t"), ("zerg", "z"))}
 TYPES = {"cheese", "aggressive", "all-in", "balanced", "economic", "defensive"}
 ORIGINS = {"scratch", "edited"}
+ROLES = {"project", "maintainer", "reviewer", "contributor"}
+DOORS = {"github", "app", "file", "key"}
 DIFFICULTIES = {"beginner", "intermediate", "advanced"}
 ERAS = {"classic", "modern", "both"}
 TIMED = re.compile(r"^\d+:[0-5]\d \| \S")
+CONTRIBUTOR = re.compile(r"^[^|]*\S[^|]* \| [^|]+ \| \d{4}-\d{2}-\d{2}( \| https://\S+)?$")
 ID = re.compile(r"^[a-z]v[a-z](-[a-z0-9]+)+$")
 
 
@@ -40,8 +43,8 @@ def main(root):
     err = errors.append
 
     first, manifest = header(root / "database.txt")
-    if not first.startswith("BuildBase database "):
-        err("database.txt: the first line must be 'BuildBase database 1'")
+    if not first.startswith("BuildOrderBase database "):
+        err("database.txt: the first line must be 'BuildOrderBase database 1'")
     manifest = dict(manifest)
     if manifest.get("license") != "CC-BY-4.0":
         err("database.txt: license must be CC-BY-4.0")
@@ -53,6 +56,24 @@ def main(root):
     if str(len(files)) != manifest.get("build-orders"):
         err(f"database.txt: build-orders = {manifest.get('build-orders')}, but there are {len(files)} files")
 
+    credited = set()
+    register = root / "CONTRIBUTORS.txt"
+    if not register.exists():
+        err("CONTRIBUTORS.txt is missing")
+    else:
+        for n, line in enumerate(register.read_text(encoding="utf-8").splitlines(), 1):
+            if not line.strip() or line.startswith("#"):
+                continue
+            parts = [x.strip() for x in line.split("|")]
+            if len(parts) != 5 or not all(parts):
+                err(f"CONTRIBUTORS.txt:{n}: must look like 'login | credit name | role | since | door'")
+                continue
+            if parts[2] not in ROLES:
+                err(f"CONTRIBUTORS.txt:{n}: role must be one of {', '.join(sorted(ROLES))}")
+            if parts[4] not in DOORS:
+                err(f"CONTRIBUTORS.txt:{n}: door must be one of {', '.join(sorted(DOORS))}")
+            credited.add(parts[1])
+
     ids, links = {}, []
     for path in files:
         rel = path.relative_to(root).as_posix()
@@ -62,7 +83,7 @@ def main(root):
         for k, v in pairs:
             keys.setdefault(k, []).append(v)
         one = lambda k: (keys.get(k) or [""])[0]
-        if not first.startswith("BuildBase build-order "):
+        if not first.startswith("BuildOrderStudio build-order "):
             err(f"{rel}: not a build order")
             continue
         if len(parts) != 3 or parts[0] not in RACES or parts[1] not in MATCHUPS[parts[0]]:
@@ -83,8 +104,8 @@ def main(root):
             err(f"{rel}: race '{one('race')}' does not match the folder")
         if one("matchup").lower() != matchup:
             err(f"{rel}: matchup '{one('matchup')}' does not match the folder")
-        if one("source") != "BuildBase":
-            err(f"{rel}: source must be BuildBase")
+        if one("source") != "BuildOrderBase":
+            err(f"{rel}: source must be BuildOrderBase")
         if one("type") and one("type") not in TYPES:
             err(f"{rel}: type must be one of {', '.join(sorted(TYPES))}")
         if one("origin") and one("origin") not in ORIGINS:
@@ -97,6 +118,13 @@ def main(root):
             for v in keys.get(k, []):
                 if not TIMED.match(v):
                     err(f"{rel}: {k} = {v} must look like '3:30 | text'")
+        for v in keys.get("contributor", []):
+            if not CONTRIBUTOR.match(v):
+                err(f"{rel}: contributor = {v} must look like 'name | what | YYYY-MM-DD' or '… | https://link'")
+            elif credited and v.split("|")[0].strip() not in credited:
+                err(f"{rel}: contributor {v.split('|')[0].strip()} is not in CONTRIBUTORS.txt")
+        if re.search(r"^\s*\[help[ \]]", path.read_text(encoding="utf-8"), re.M):
+            err(f"{rel}: [help] sections are not used in the database: the help goes in help/<lang>/builds/")
         for v in keys.get("reference", []):
             if not v.startswith("https://") or " | " not in v:
                 err(f"{rel}: reference = {v} must look like 'https://… | description'")

@@ -1,0 +1,11 @@
+# Register of the people credited in this database (see CONTRIBUTING.md).
+# GitHub teams decide permissions; this file decides names and roles in the credits.
+#
+# login | credit name | role | since | door
+#
+# login        GitHub login, or file:<name> (proposal file) or key:<id> (collaborator key)
+# credit name  the name written in `contributor` lines
+# role         project, maintainer, reviewer or contributor
+# door         github, app, file or key
+project | Build Order Studio | project | 2026-12-05 | github
+cketiel | cketiel | maintainer | 2026-12-05 | github

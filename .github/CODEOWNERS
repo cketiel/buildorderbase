@@ -1,0 +1,4 @@
+# Every change to the database needs the approval of a code owner.
+# Add owners for parts of it as the team grows, for example:
+# help/ko/  @a-korean-reviewer
+*  @cketiel

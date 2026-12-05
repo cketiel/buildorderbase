@@ -1,0 +1,24 @@
+name: Notify
+
+# Optional: tells a private Discord channel about every new proposal.
+# Set the repository secret DISCORD_WEBHOOK to turn it on; without it, it does nothing.
+on:
+  pull_request_target:
+    types: [opened, ready_for_review]
+
+permissions: {}
+
+jobs:
+  discord:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Send
+        env:
+          WEBHOOK: ${{ secrets.DISCORD_WEBHOOK }}
+          TITLE: ${{ github.event.pull_request.title }}
+          AUTHOR: ${{ github.event.pull_request.user.login }}
+          URL: ${{ github.event.pull_request.html_url }}
+        run: |
+          [ -z "$WEBHOOK" ] && { echo "DISCORD_WEBHOOK is not set"; exit 0; }
+          jq -n --arg c "New proposal by $AUTHOR: $TITLE — $URL" '{content: $c}' |
+            curl -sf -H "Content-Type: application/json" -d @- "$WEBHOOK"

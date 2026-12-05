@@ -1,0 +1,43 @@
+name: Triage
+
+# Labels every proposal by matchup, by kind and by the door it came through,
+# and welcomes first-time contributors. It reads only the list of changed files.
+on:
+  pull_request_target:
+    types: [opened, reopened, synchronize]
+
+permissions:
+  pull-requests: write
+  issues: write
+
+jobs:
+  label:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/github-script@v7
+        with:
+          script: |
+            const { owner, repo } = context.repo;
+            const pr = context.payload.pull_request;
+            const files = await github.paginate(github.rest.pulls.listFiles, { owner, repo, pull_number: pr.number });
+            const labels = new Set();
+            for (const f of files) {
+              const bo = f.filename.match(/^builds\/\w+\/(\w{3})\/.+\.bo$/);
+              if (bo) { labels.add(bo[1]); labels.add(f.status === 'added' ? 'new-build' : 'correction'); }
+              const help = f.filename.match(/^help\/(\w+)\//);
+              if (help) labels.add(help[1] === 'en' ? 'help' : 'translation');
+            }
+            // The door: Build Order Studio writes a marker in the description.
+            const door = (pr.body || '').match(/<!-- via:(app|file|key) -->/);
+            labels.add('via:' + (door ? door[1] : 'pr'));
+            const colours = { 'new-build': '0e8a16', correction: 'fbca04', help: '1d76db', translation: '5319e7' };
+            for (const name of labels) {
+              try { await github.rest.issues.createLabel({ owner, repo, name, color: colours[name] || (name.startsWith('via:') ? 'c5def5' : 'ededed') }); }
+              catch (e) { /* it exists already */ }
+            }
+            await github.rest.issues.addLabels({ owner, repo, issue_number: pr.number, labels: [...labels] });
+            if (context.payload.action === 'opened' && ['FIRST_TIME_CONTRIBUTOR', 'FIRST_TIMER'].includes(pr.author_association)) {
+              await github.rest.issues.createComment({ owner, repo, issue_number: pr.number, body:
+                'Thank you for your first proposal! A maintainer will review it soon. ' +
+                'Check that you added your `contributor` line and that you are in CONTRIBUTORS.txt (see CONTRIBUTING.md).' });
+            }

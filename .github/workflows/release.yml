@@ -2,7 +2,7 @@ name: Release
 
 # Pushing a tag named after the release date (for example `v2026.12.04`, the
 # same date as `version` in database.txt) checks the database and publishes it
-# as a draft GitHub release that BuildBase can download.
+# as a draft GitHub release that Build Order Studio can download.
 on:
   push:
     tags: ["v*"]
@@ -26,7 +26,7 @@ jobs:
           test "v$version" = "${GITHUB_REF_NAME}" || { echo "database.txt says $version"; exit 1; }
       - name: Package
         run: |
-          name="buildorders-db-${GITHUB_REF_NAME#v}"
+          name="buildorderbase-${GITHUB_REF_NAME#v}"
           mkdir -p "dist/$name"
           cp -r database.txt units.txt units-data.txt STATS.md builds help LICENSE NOTICE README.md README.es.md README.ko.md "dist/$name"
           find "dist/$name" -name .gitkeep -delete
@@ -35,5 +35,5 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          name="buildorders-db-${GITHUB_REF_NAME#v}"
+          name="buildorderbase-${GITHUB_REF_NAME#v}"
           gh release create "$GITHUB_REF_NAME" "dist/$name.zip" "dist/$name.zip.sha256" --draft --title "Build orders $GITHUB_REF_NAME" --notes-file <(sed -n "/^## \[${GITHUB_REF_NAME#v}\]/,/^## \[/p" CHANGELOG.md | sed '1d;$d')

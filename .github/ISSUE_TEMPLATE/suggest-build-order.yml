@@ -33,7 +33,7 @@ body:
     id: bo
     attributes:
       label: Build order (.bo)
-      description: Saved from BuildBase, or written by hand. "Suggest for the official database" in BuildBase fills this in.
+      description: Saved from Build Order Studio, or written by hand. "Suggest for the official database" in Build Order Studio fills this in.
       render: text
     validations:
       required: true
