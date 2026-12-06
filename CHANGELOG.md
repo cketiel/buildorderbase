@@ -5,6 +5,10 @@ date (`YYYY.MM.DD`), the same as `version` in database.txt.
 
 ## [Unreleased]
 
+## [2026.12.05]
+
+First release.
+
 ### Changed
 
 - The database is now **Build Order Base** (repository `cketiel/buildorderbase`): the manifest starts
