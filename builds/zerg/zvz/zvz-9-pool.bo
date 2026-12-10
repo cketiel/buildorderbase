@@ -52,21 +52,7 @@ trigger = | Hatchery first: rally to his main
 3:46    5388   17/25   Zergling
 
 [variation-opponent 1]
-0:00    0      4/9     Drone
-0:09    223    5/9     Drone
-0:17    408    6/9     Drone
-0:23    567    7/9     Drone
-0:29    706    8/9     Drone
-0:43    1026   9/9     Overlord
-1:08    1626   9/17    Drone
-1:11    1710   10/17   Drone
-1:26    2052   11/17   Drone
-1:26    2052   12/17   Hatchery  | Natural
-1:40    2396   11/17   Spawning Pool
-1:45    2507   10/17   Extractor
-2:31    3596   9/17    Zergling @done(Spawning Pool)
-2:31    3596   10/17   Zergling @done(Spawning Pool)
-2:31    3596   11/17   Zergling @done(Spawning Pool)
+id = zvz-12-hatch
 
 [variation 2 "vs 9 Pool" from 11]
 trigger = | Mirror: as many Drones as possible
@@ -80,20 +66,5 @@ trigger = | Mirror: as many Drones as possible
 3:47    5414   14/17   Spire @done(Lair)
 
 [variation-opponent 2]
-0:00    0      4/9     Drone
-0:09    223    5/9     Drone
-0:17    408    6/9     Drone
-0:23    567    7/9     Drone
-0:29    706    8/9     Drone
-0:50    1200   9/9     Spawning Pool
-0:56    1338   8/9     Extractor
-1:09    1656   7/9     Overlord
-1:16    1815   7/9     Drone
-1:22    1963   8/9     Drone
-1:40    2400   9/17    Zergling @done(Spawning Pool)
-1:40    2400   10/17   Zergling @done(Spawning Pool)
-1:54    2736   11/17   Zergling @done(Spawning Pool)
-2:01    2889   12/17   Metabolic Boost @gas(100)
-2:09    3078   12/17   Zergling
-2:23    3420   13/17   Zergling
-2:38    3762   14/17   Zergling
+id = zvz-9-pool
+

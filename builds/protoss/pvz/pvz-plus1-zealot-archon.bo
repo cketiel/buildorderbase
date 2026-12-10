@@ -167,40 +167,7 @@ trigger = | Natural gas, only three Hatcheries
 11:47   16838  29/34   Corsair
 
 [variation-opponent 5]
-0:00    0      4/9     Drone
-0:09    223    5/9     Drone
-0:17    408    6/9     Drone
-0:23    567    7/9     Drone
-0:29    706    8/9     Drone
-0:43    1026   9/9     Overlord
-1:08    1626   9/17    Drone
-1:11    1710   10/17   Drone
-1:26    2052   11/17   Drone
-1:26    2052   12/17   Hatchery  | Natural
-1:40    2396   11/17   Spawning Pool
-1:45    2507   10/17   Drone
-1:54    2736   11/17   Drone
-2:09    3078   12/17   Drone
-2:16    3253   13/17   Hatchery  | Third
-2:23    3420   12/17   Drone
-2:38    3762   13/17   Drone
-2:41    3852   14/18   Drone
-2:52    4104   15/18   Drone
-2:52    4104   16/18   Extractor
-3:56    5630   15/19   Lair @gas(100)
-3:56    5630   15/19   Extractor  | Natural
-4:59    7130   14/19   Spire @done(Lair)
-6:15    8930   13/19   Mutalisk @done(Spire)
-6:15    8930   15/19   Mutalisk @done(Spire)
-6:15    8930   17/19   Mutalisk @done(Spire)
-6:15    8930   19/19   Overlord
-6:40    9530   19/27   Mutalisk @done(Spire)
-6:40    9530   21/27   Mutalisk @done(Spire)
-6:40    9530   23/27   Mutalisk @done(Spire)
-6:54    9866   25/27   Mutalisk @done(Spire)
-6:54    9866   27/27   Overlord
-7:19    10466  27/35   Mutalisk @done(Spire)
-7:33    10792  29/35   Mutalisk @done(Spire)
+id = zvp-3-hatch-spire
 
 [variation 6 "vs fast Lurkers" from 35]
 trigger = | Lurkers soon: a contain

@@ -143,40 +143,7 @@ trigger = | About 9 Marines, 1 Medic, a Bunker at the Spire
 7:53    11271  53/59   Hatchery  | Third, held by Mutalisks and Zerglings
 
 [variation-opponent 2]
-0:00    0      4/10    SCV
-0:12    302    5/10    SCV
-0:25    604    6/10    SCV
-0:38    906    7/10    SCV
-0:50    1200   8/10    Supply Depot
-0:50    1208   8/10    SCV
-1:03    1510   9/10    SCV
-1:15    1800   10/18   Barracks
-1:16    1812   10/18   SCV
-1:28    2114   11/18   SCV
-1:41    2416   12/18   SCV
-1:54    2718   13/18   SCV
-2:06    3000   14/18   Command Center  | Natural
-2:06    3002   14/18   Marine @done(Barracks)
-2:06    3020   15/18   SCV
-2:07    3026   16/18   Supply Depot
-2:13    3175   16/18   Bunker
-2:19    3323   16/18   Refinery
-2:27    3508   16/18   Engineering Bay
-3:05    4408   16/26   Academy
-3:05    4408   16/26   Barracks
-3:05    4408   16/26   Barracks
-3:05    4410   16/26   Missile Turret @done(Engineering Bay)
-3:15    4654   16/26   Barracks
-3:27    4932   16/36   Barracks
-3:34    5117   16/36   Terran Infantry Weapons 1 @done(Engineering Bay)
-4:02    5775   16/36   Stim Packs @done(Academy)
-4:02    5775   16/36   Marine
-4:02    5775   17/36   Marine
-4:02    5775   18/36   Marine
-4:05    5856   19/36   Marine
-4:17    6134   20/36   Marine
-4:17    6137   21/36   Marine
-4:17    6137   22/36   Medic
+id = tvz-5-rax
 
 [variation 3 "vs 2-3 Rax" from 44]
 trigger = | 10+ Marines, no Bunker: the nine-minute push

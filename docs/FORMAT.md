@@ -109,7 +109,9 @@ trigger = 1:45 | Spawning Pool started before 10 supply
 - Ids are numbered like chapters: `1`, `2`… branch off the main line, `1.1` off variation 1.
 - `from` is the step (counted from 1) of that line where the variation takes over.
 - `trigger` is what is seen of the opponent: an optional time, `|`, and the text.
-- `[variation-opponent <id>]` holds the opponent's steps in that line.
+- `[variation-opponent <id>]` says what the opponent does in that line. When that build order is in the
+  database, write only its id (`id = zvp-9-pool`): the viewer reads it, so it is written once. Write
+  the opponent's steps only when no build order of the database is that line.
 - The `parent` key still links separate build orders; variations stay inside one file.
 
 Step notes and the `notes` key are written in our own words (see CONTRIBUTING.md).

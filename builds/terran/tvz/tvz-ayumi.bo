@@ -91,34 +91,5 @@ trigger = | Early gas before a third Hatchery
 4:12    6002   22/44   Missile Turret @done(Engineering Bay)
 
 [variation-opponent 1]
-0:00    0      4/9     Drone
-0:09    223    5/9     Drone
-0:17    408    6/9     Drone
-0:23    567    7/9     Drone
-0:29    706    8/9     Drone
-0:43    1026   9/9     Overlord
-1:08    1626   9/17    Drone
-1:11    1710   10/17   Drone
-1:26    2052   11/17   Drone
-1:26    2052   12/17   Hatchery  | Natural
-1:40    2396   11/17   Spawning Pool
-1:45    2507   10/17   Drone
-1:49    2608   11/17   Extractor
-2:31    3596   10/17   Zergling @done(Spawning Pool)
-2:53    4134   11/18   Lair @gas(100)
-2:53    4134   11/18   Drone
-2:53    4134   12/18   Drone
-2:53    4134   13/18   Drone
-2:53    4134   14/18   Drone
-2:56    4194   15/18   Drone
-3:07    4476   16/18   Overlord
-3:56    5634   16/26   Spire @done(Lair)
-3:56    5634   15/26   Extractor
-3:56    5634   14/26   Overlord
-3:56    5634   14/26   Overlord
-5:12    7434   14/42   Mutalisk @done(Spire)
-5:12    7434   16/42   Mutalisk @done(Spire)
-5:12    7434   18/42   Mutalisk @done(Spire)
-5:24    7731   20/42   Mutalisk @done(Spire)
-5:44    8194   22/42   Mutalisk @done(Spire)
-6:03    8657   24/42   Mutalisk @done(Spire)
+id = zvt-2-hatch-muta
+

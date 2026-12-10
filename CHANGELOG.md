@@ -5,6 +5,12 @@ date (`YYYY.MM.DD`), the same as `version` in database.txt.
 
 ## [Unreleased]
 
+### Changed
+
+- The opponent of a variation is now the id of its build order whenever the database has it
+  (`id = zvp-9-pool`), not its steps written again: 52 variations in 38 build orders. Steps stay
+  written only for lines no build order of the database covers.
+
 ### Fixed
 
 - Every build order now follows the game's rules: no step comes before what it needs is finished

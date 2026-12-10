@@ -52,18 +52,7 @@ contributor = Build Order Studio | first version | 2026-12-05 | https://github.c
 2:55    4183   21/26   Marine @done(Barracks)
 
 [variation-opponent 1]
-0:00    0      4/9     Drone
-0:09    223    5/9     Drone
-0:17    408    6/9     Drone
-0:23    567    7/9     Drone
-0:29    706    8/9     Drone
-0:50    1200   9/9     Spawning Pool
-0:56    1338   8/9     Drone
-1:06    1585   9/9     Overlord
-1:40    2400   9/17    Zergling @done(Spawning Pool)
-1:40    2400   10/17   Zergling @done(Spawning Pool)
-1:40    2400   11/17   Zergling @done(Spawning Pool)
-1:53    2697   12/17   Hatchery
+id = zvt-9-pool
 
 [variation 2 "vs 9 Pool speed" from 15]
 2:09    3095   14/18   Marine @done(Barracks)  | Out with ten

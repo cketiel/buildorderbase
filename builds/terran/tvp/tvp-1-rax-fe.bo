@@ -81,16 +81,7 @@ trigger = | Early Zealots: Bunker at 18
 2:33    3662   17/18   Marine
 
 [variation-opponent 1]
-0:00    0      4/9     Probe
-0:12    302    5/9     Probe
-0:25    604    6/9     Probe
-0:38    906    7/9     Probe
-0:38    920    8/9     Pylon  | Proxy
-1:00    1441   8/17    Gateway  | Proxy
-1:13    1753   8/17    Gateway  | Proxy
-1:51    2653   8/17    Zealot @done(Gateway)
-1:54    2724   10/17   Zealot
-2:16    3255   12/17   Zealot
+id = pvt-2-gate-zealot
 
 [variation 2 "Safe: no scouting information" from 25]
 trigger = | Protoss scouted late

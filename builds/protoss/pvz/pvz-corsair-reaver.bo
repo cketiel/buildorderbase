@@ -97,32 +97,5 @@ trigger = | Mutalisks off two Hatcheries
 7:20    10487  24/34   Robotics Facility
 
 [variation-opponent 2]
-0:00    0      4/9     Drone
-0:09    223    5/9     Drone
-0:17    408    6/9     Drone
-0:23    567    7/9     Drone
-0:29    706    8/9     Drone
-0:43    1026   9/9     Overlord
-1:08    1626   9/17    Drone
-1:11    1710   10/17   Drone
-1:26    2052   11/17   Drone
-1:26    2052   12/17   Hatchery  | Natural
-1:40    2396   11/17   Spawning Pool
-1:45    2507   10/17   Drone
-1:54    2736   11/17   Drone
-1:54    2736   12/17   Extractor  | Gas never stops
-2:31    3596   11/17   Zergling @done(Spawning Pool)
-2:31    3596   12/17   Zergling @done(Spawning Pool)
-2:59    4262   13/18   Lair @gas(100)
-2:59    4262   13/18   Drone
-2:59    4262   14/18   Drone
-2:59    4262   15/18   Drone
-2:59    4262   16/18   Extractor  | Early second gas
-4:02    5762   15/18   Spire @done(Lair)
-5:17    7562   14/18   Mutalisk @done(Spire)
-5:17    7562   16/18   Mutalisk @done(Spire)
-5:17    7562   18/18   Overlord
-5:42    8162   18/26   Mutalisk @done(Spire)
-5:42    8162   20/26   Mutalisk @done(Spire)
-5:42    8162   22/26   Mutalisk @done(Spire)
-5:42    8162   24/26   Mutalisk @done(Spire)
+id = zvp-2-hatch-muta
+

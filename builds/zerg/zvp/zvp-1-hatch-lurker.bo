@@ -85,12 +85,5 @@ trigger = 1:40 | Gateways near our base
 5:30    7866   13/17   Lurker @done(Lurker Aspect)
 
 [variation-opponent 2]
-0:00    0      4/9     Probe
-0:12    302    5/9     Probe
-0:25    604    6/9     Probe
-0:38    906    7/9     Probe
-0:38    920    8/9     Pylon  | Hidden near the Zerg base
-1:00    1441   8/17    Gateway  | Proxy, at 9
-1:13    1753   8/17    Gateway  | Proxy, at 9
-1:41    2412   8/17    Zealot
-1:54    2724   10/17   Zealot
+id = pvz-2-gateway
+

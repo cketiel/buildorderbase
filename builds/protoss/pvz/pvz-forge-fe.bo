@@ -70,18 +70,7 @@ trigger = | Spawning Pool at 9
 3:19    4753   21/25   Probe
 
 [variation-opponent 1]
-0:00    0      4/9     Drone
-0:09    223    5/9     Drone
-0:17    408    6/9     Drone
-0:23    567    7/9     Drone
-0:29    706    8/9     Drone
-0:50    1200   9/9     Spawning Pool
-0:56    1338   8/9     Drone
-1:06    1585   9/9     Overlord
-1:40    2400   9/17    Zergling @done(Spawning Pool)
-1:40    2400   10/17   Zergling @done(Spawning Pool)
-1:40    2400   11/17   Zergling @done(Spawning Pool)
-1:53    2697   12/17   Hatchery  | Natural
+id = zvp-9-pool
 
 [variation 2 "vs 12 Pool" from 10]
 trigger = | Spawning Pool at 12
@@ -102,20 +91,7 @@ trigger = | Spawning Pool at 12
 3:04    4384   20/25   Probe
 
 [variation-opponent 2]
-0:00    0      4/9     Drone
-0:09    223    5/9     Drone
-0:17    408    6/9     Drone
-0:23    567    7/9     Drone
-0:29    706    8/9     Drone
-0:43    1026   9/9     Overlord
-1:08    1626   9/17    Drone
-1:11    1710   10/17   Drone
-1:26    2052   11/17   Drone
-1:26    2052   12/17   Spawning Pool
-1:40    2394   11/17   Drone
-2:16    3252   12/17   Zergling @done(Spawning Pool)
-2:16    3252   13/17   Zergling @done(Spawning Pool)
-2:23    3420   14/17   Zergling @done(Spawning Pool)
+id = zvp-12-pool
 
 [variation 3 "vs 12 Hatch" from 10]
 trigger = | Hatchery before Pool
@@ -139,17 +115,7 @@ trigger = | Hatchery before Pool
 3:29    4988   23/34   Probe
 
 [variation-opponent 3]
-0:00    0      4/9     Drone
-0:09    223    5/9     Drone
-0:17    408    6/9     Drone
-0:23    567    7/9     Drone
-0:29    706    8/9     Drone
-0:43    1026   9/9     Overlord
-1:08    1626   9/17    Drone
-1:11    1710   10/17   Drone
-1:26    2052   11/17   Drone
-1:26    2052   12/17   Hatchery  | Natural
-1:40    2396   11/17   Spawning Pool
+id = zvp-12-hatch
 
 [variation 4 "vs 4/5/6 Pool" from 10]
 trigger = | Six Zerglings before the first Cannons
@@ -161,16 +127,7 @@ trigger = | Six Zerglings before the first Cannons
 2:50    4065   13/25   Zealot
 
 [variation-opponent 4]
-0:35    834    4/9     Spawning Pool  | 4 Pool
-0:50    1204   3/9     Drone
-1:02    1482   4/9     Drone
-1:25    2034   5/9     Zergling @done(Spawning Pool)
-1:25    2034   6/9     Zergling @done(Spawning Pool)
-1:30    2149   7/9     Zergling @done(Spawning Pool)
-1:48    2593   8/9     Overlord
-1:58    2815   8/9     Zergling
-2:14    3193   9/17    Zergling
-2:22    3402   10/17   Zergling
+id = zvp-5-pool
 
 [variation 5 "vs Zergling bust" from 23]
 trigger = | Few Drones, one idle Extractor, Zerglings
@@ -222,35 +179,7 @@ trigger = | Gas never stops, early Lair, second Extractor
 5:23    7709   20/34   Corsair
 
 [variation-opponent 6]
-0:00    0      4/9     Drone
-0:09    223    5/9     Drone
-0:17    408    6/9     Drone
-0:23    567    7/9     Drone
-0:29    706    8/9     Drone
-0:43    1026   9/9     Overlord
-1:08    1626   9/17    Drone
-1:11    1710   10/17   Drone
-1:26    2052   11/17   Drone
-1:26    2052   12/17   Hatchery  | Natural
-1:40    2396   11/17   Spawning Pool
-1:45    2507   10/17   Drone
-1:54    2736   11/17   Drone
-1:54    2736   12/17   Extractor  | Gas never stops
-2:31    3596   11/17   Zergling @done(Spawning Pool)
-2:31    3596   12/17   Zergling @done(Spawning Pool)
-2:59    4262   13/18   Lair @gas(100)
-2:59    4262   13/18   Drone
-2:59    4262   14/18   Drone
-2:59    4262   15/18   Drone
-2:59    4262   16/18   Extractor  | Early second gas
-4:02    5762   15/18   Spire @done(Lair)
-5:17    7562   14/18   Mutalisk @done(Spire)
-5:17    7562   16/18   Mutalisk @done(Spire)
-5:17    7562   18/18   Overlord
-5:42    8162   18/26   Mutalisk @done(Spire)
-5:42    8162   20/26   Mutalisk @done(Spire)
-5:42    8162   22/26   Mutalisk @done(Spire)
-5:42    8162   24/26   Mutalisk @done(Spire)
+id = zvp-2-hatch-muta
 
 [variation 7 "vs Lurker bust" from 23]
 trigger = | Early Lair, Hydralisk Den after it, no Spire
@@ -260,35 +189,7 @@ trigger = | Early Lair, Hydralisk Den after it, no Spire
 4:53    6978   18/34   Corsair @done(Stargate)  | The Overlords have no cover
 
 [variation-opponent 7]
-0:00    0      4/9     Drone
-0:09    223    5/9     Drone
-0:17    408    6/9     Drone
-0:23    567    7/9     Drone
-0:29    706    8/9     Drone
-0:43    1026   9/9     Overlord
-1:08    1626   9/17    Drone
-1:11    1710   10/17   Drone
-1:26    2052   11/17   Drone
-1:26    2052   12/17   Hatchery  | Natural
-1:40    2396   11/17   Spawning Pool
-1:45    2507   10/17   Drone
-1:54    2736   11/17   Drone
-1:54    2736   12/17   Extractor
-2:31    3596   11/17   Zergling @done(Spawning Pool)
-2:31    3596   12/17   Zergling @done(Spawning Pool)
-2:38    3762   13/17   Zergling @done(Spawning Pool)
-2:59    4262   14/18   Lair @gas(100)
-3:30    5012   14/18   Hydralisk Den @pct(50 Lair)  | No Spire
-4:36    6577   13/18   Lurker Aspect @done(Lair)
-4:45    6809   13/18   Hydralisk
-4:55    7040   14/18   Hydralisk
-5:05    7272   15/18   Hydralisk
-5:15    7503   16/18   Hydralisk
-5:54    8429   17/18   Lurker @done(Lurker Aspect)
-5:54    8429   18/18   Overlord
-6:32    9355   18/26   Lurker @done(Lurker Aspect)
-7:11    10281  19/26   Lurker @done(Lurker Aspect)
-7:50    11207  20/26   Lurker @done(Lurker Aspect)
+id = zvp-2-hatch-lurker
 
 [variation 8 "vs Hydralisk bust" from 23]
 trigger = | Early Hydralisk Den, no Lair, few Drones
@@ -301,41 +202,7 @@ trigger = | Early Hydralisk Den, no Lair, few Drones
 6:41    9561   20/34   Templar Archives
 
 [variation-opponent 8]
-0:00    0      4/9     Drone
-0:09    223    5/9     Drone
-0:17    408    6/9     Drone
-0:23    567    7/9     Drone
-0:29    706    8/9     Drone
-0:43    1026   9/9     Overlord
-1:08    1626   9/17    Drone
-1:11    1710   10/17   Drone
-1:26    2052   11/17   Drone
-1:26    2052   12/17   Hatchery  | Natural
-1:40    2396   11/17   Spawning Pool
-1:45    2507   10/17   Drone
-1:54    2736   11/17   Drone
-1:54    2736   12/17   Extractor
-2:39    3799   11/17   Hydralisk Den @gas(50)  | No Lair
-2:39    3799   10/17   Drone
-2:39    3799   11/17   Drone
-2:39    3799   12/17   Drone
-2:41    3852   13/18   Drone
-2:53    4141   14/18   Drone
-3:37    5188   15/18   Grooved Spines
-3:47    5420   15/18   Hydralisk
-3:57    5651   16/18   Hydralisk
-4:07    5883   17/18   Hydralisk
-4:07    5883   18/18   Overlord
-4:32    6483   18/26   Hydralisk
-4:32    6483   19/26   Hydralisk
-4:36    6577   20/26   Hydralisk
-4:45    6809   21/26   Hydralisk
-4:55    7040   22/26   Hydralisk
-5:05    7272   23/26   Hydralisk
-5:15    7503   24/26   Hydralisk
-5:24    7735   25/26   Hydralisk
-5:24    7735   26/26   Overlord
-5:50    8335   26/34   Hydralisk
+id = zvp-2-hatch-hydra
 
 [variation 9 "vs slow drop" from 23]
 trigger = | Lair, early Den, an Overlord waiting by the main

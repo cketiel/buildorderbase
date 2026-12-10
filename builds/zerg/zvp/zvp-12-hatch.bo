@@ -75,15 +75,7 @@ trigger = 1:40 | Gateways near our base
 3:57    5654   12/18   Hydralisk
 
 [variation-opponent 3]
-0:00    0      4/9     Probe
-0:12    302    5/9     Probe
-0:25    604    6/9     Probe
-0:38    906    7/9     Probe
-0:38    920    8/9     Pylon  | Hidden near the Zerg base
-1:00    1441   8/17    Gateway  | Proxy, at 9
-1:13    1753   8/17    Gateway  | Proxy, at 9
-1:41    2412   8/17    Zealot
-1:54    2724   10/17   Zealot
+id = pvz-2-gateway
 
 [variation 4 "vs 9/9 at home" from 12]
 trigger = 1:50 | Two Gateways at 9
@@ -168,18 +160,5 @@ trigger = 2:00 | Forge and Nexus
 2:52    4104   16/18   Drone
 
 [variation-opponent 7]
-0:00    0      4/9     Probe
-0:12    302    5/9     Probe
-0:25    604    6/9     Probe
-0:38    906    7/9     Probe
-0:38    920    8/9     Pylon
-0:50    1208   8/9     Probe
-1:03    1510   9/17    Probe
-1:15    1800   10/17   Forge
-1:16    1812   10/17   Probe
-1:28    2114   11/17   Probe
-1:41    2416   12/17   Probe
-1:50    2626   13/17   Nexus
-2:01    2883   13/17   Photon Cannon
-2:11    3139   13/17   Photon Cannon
-2:22    3395   13/17   Gateway
+id = pvz-forge-fe
+

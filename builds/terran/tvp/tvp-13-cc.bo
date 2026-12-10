@@ -46,20 +46,7 @@ trigger = | He expanded too: skip Marines
 4:24    6296   13/36   Siege Tank @done(Machine Shop)
 
 [variation-opponent 1]
-0:00    0      4/9     Probe
-0:12    302    5/9     Probe
-0:25    604    6/9     Probe
-0:38    906    7/9     Probe
-0:38    920    8/9     Pylon
-0:50    1208   8/9     Probe
-1:03    1510   9/17    Probe
-1:16    1812   10/17   Probe
-1:28    2114   11/17   Probe
-1:35    2275   12/17   Nexus  | Natural, before any Gateway
-1:41    2416   12/17   Probe
-1:50    2626   13/17   Gateway
-1:57    2797   13/17   Assimilator
-2:31    3597   13/17   Cybernetics Core
+id = pvt-12-nexus
 
 [variation 2 "vs 2+ Gateways" from 15]
 trigger = | Bunker and a tank at once

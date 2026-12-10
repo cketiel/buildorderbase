@@ -113,15 +113,5 @@ trigger = 2:10 | Two Gateways
 3:08    4488   15/17   Hatchery @done(Metabolic Boost)  | Only then
 
 [variation-opponent 5]
-0:00    0      4/9     Probe
-0:12    302    5/9     Probe
-0:25    604    6/9     Probe
-0:38    906    7/9     Probe
-0:38    920    8/9     Pylon
-0:50    1208   8/9     Probe
-1:00    1445   9/17    Gateway
-1:05    1568   9/17    Probe
-1:19    1902   10/17   Gateway
-1:24    2013   10/17   Probe
-1:41    2416   11/17   Zealot
-2:00    2873   13/17   Zealot
+id = pvz-2-gateway
+

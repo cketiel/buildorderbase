@@ -54,18 +54,5 @@ trigger = | Rally to his main and pump Zerglings
 4:18    6156   20/25   Zergling
 
 [variation-opponent 1]
-0:00    0      4/9     Drone
-0:09    223    5/9     Drone
-0:17    408    6/9     Drone
-0:23    567    7/9     Drone
-0:29    706    8/9     Drone
-0:43    1026   9/9     Overlord
-1:08    1626   9/17    Drone
-1:11    1710   10/17   Drone
-1:26    2052   11/17   Drone
-1:26    2052   12/17   Hatchery  | Natural
-1:40    2396   11/17   Spawning Pool
-1:45    2507   10/17   Extractor
-2:31    3596   9/17    Zergling @done(Spawning Pool)
-2:31    3596   10/17   Zergling @done(Spawning Pool)
-2:31    3596   11/17   Zergling @done(Spawning Pool)
+id = zvz-12-hatch
+
