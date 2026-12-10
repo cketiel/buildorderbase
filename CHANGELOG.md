@@ -5,6 +5,8 @@ date (`YYYY.MM.DD`), the same as `version` in database.txt.
 
 ## [Unreleased]
 
+## [2026.12.10]
+
 ### Changed
 
 - The opponent of a variation is now the id of its build order whenever the database has it
