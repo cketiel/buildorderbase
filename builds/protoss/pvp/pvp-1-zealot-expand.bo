@@ -17,34 +17,34 @@ contributor = Build Order Studio | first version | 2026-12-05 | https://github.c
 [steps]
 # time  frame  supply  item  | note
 0:00    0      4/9     Probe
-0:12    300    5/9     Probe
-0:25    600    6/9     Probe
-0:37    900    7/9     Probe
+0:12    302    5/9     Probe
+0:25    604    6/9     Probe
+0:38    906    7/9     Probe
 0:38    920    8/9     Pylon
-0:50    1200   8/9     Probe
-1:03    1500   9/17    Probe
+0:50    1208   8/9     Probe
+1:03    1510   9/17    Probe
 1:05    1562   10/17   Gateway
-1:15    1800   10/17   Probe
-1:28    2100   11/17   Probe
-1:28    2100   12/17   Pylon
-1:40    2400   12/17   Probe
-1:43    2462   13/17   Zealot @done(Gateway)
-1:53    2700   15/25   Probe
-2:06    3000   16/25   Probe
-2:18    3300   17/25   Probe
-2:18    3300   18/25   Nexus  | Natural
-2:31    3600   18/25   Probe
-2:31    3600   19/25   Zealot
-2:31    3600   21/25   Forge
-2:56    4200   21/25   Photon Cannon @done(Forge)
+1:16    1812   10/17   Probe
+1:28    2100   11/17   Pylon
+1:28    2114   11/17   Probe
+1:41    2416   12/17   Probe
+1:46    2533   13/17   Zealot @done(Gateway)
+1:54    2718   15/25   Probe
+2:06    3020   16/25   Probe
+2:18    3300   17/25   Nexus  | Natural
+2:19    3322   17/25   Probe
+2:31    3600   18/25   Zealot
+2:31    3600   20/25   Forge
+2:32    3624   20/25   Probe
+2:59    4271   21/25   Photon Cannon @done(Forge)
 
 [variation 1 "Two Zealots first" from 14]
 trigger = | Zealot pressure expected
-1:53    2700   15/25   Probe
-2:06    3000   16/25   Probe
-2:08    3062   17/25   Zealot
-2:18    3300   19/25   Probe
-2:31    3600   20/25   Probe
-2:31    3600   21/25   Nexus  | Natural
-2:31    3600   21/25   Forge
-2:56    4200   21/25   Photon Cannon @done(Forge)
+1:54    2718   15/25   Probe
+2:06    3020   16/25   Probe
+2:11    3135   17/25   Zealot
+2:19    3322   19/25   Probe
+2:31    3600   20/25   Nexus  | Natural
+2:31    3600   20/25   Forge
+2:32    3624   20/25   Probe
+2:59    4271   21/25   Photon Cannon @done(Forge)

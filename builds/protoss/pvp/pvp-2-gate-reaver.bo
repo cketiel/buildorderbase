@@ -15,25 +15,25 @@ contributor = Build Order Studio | first version | 2026-12-05 | https://github.c
 [steps]
 # time  frame  supply  item  | note
 0:00    0      4/9     Probe
-0:12    300    5/9     Probe
-0:25    600    6/9     Probe
-0:37    900    7/9     Probe
+0:12    302    5/9     Probe
+0:25    604    6/9     Probe
+0:38    906    7/9     Probe
 0:38    920    8/9     Pylon
-0:50    1200   8/9     Probe
-1:03    1500   9/17    Probe
+0:50    1208   8/9     Probe
+1:03    1510   9/17    Probe
 1:05    1562   10/17   Gateway
-1:15    1800   10/17   Probe
+1:16    1812   10/17   Probe
 1:19    1886   11/17   Assimilator
-1:28    2100   11/17   Probe
-1:40    2400   12/17   Probe
-1:43    2462   13/17   Cybernetics Core
-1:53    2700   13/17   Probe
+1:28    2114   11/17   Probe
+1:41    2416   12/17   Probe
+1:46    2533   13/17   Cybernetics Core
+1:54    2718   13/17   Probe
 1:56    2772   14/17   Zealot
 2:04    2974   16/17   Pylon
-2:23    3424   16/25   Dragoon @done(Cybernetics Core)
-2:23    3424   18/25   Probe
-2:36    3724   19/25   Probe
-2:49    4024   20/25   Probe
+2:23    3424   16/25   Probe
+2:27    3504   17/25   Dragoon @done(Cybernetics Core)
+2:36    3726   19/25   Probe
+2:49    4028   20/25   Probe
 3:02    4338   21/25   Singularity Charge
 3:02    4338   21/25   Probe
 3:21    4801   22/25   Dragoon
@@ -42,35 +42,35 @@ contributor = Build Order Studio | first version | 2026-12-05 | https://github.c
 4:39    6653   25/33   Robotics Facility
 4:58    7116   25/33   Dragoon
 4:58    7116   27/33   Probe
-5:11    7416   28/33   Probe
-5:11    7416   29/33   Gateway
-5:24    7716   29/33   Probe
-5:36    8016   30/33   Probe
-5:49    8316   31/33   Probe
-6:01    8616   32/33   Probe
-6:01    8616   33/33   Pylon
-6:01    8616   33/33   Observatory @done(Robotics Facility)
-6:20    9066   33/41   Observer @done(Observatory)
-6:20    9066   34/41   Probe
-6:33    9366   35/41   Probe
-6:45    9666   36/41   Probe
-6:58    9966   37/41   Probe
-7:11    10266  38/41   Probe
-7:23    10566  39/41   Probe
-7:23    10566  40/41   Robotics Support Bay
-7:23    10566  40/41   Pylon
-7:36    10866  40/41   Probe
-7:42    11016  41/49   Reaver @done(Robotics Support Bay)
-7:48    11166  45/49   Probe
-8:01    11466  46/49   Probe
-8:14    11766  47/49   Probe
-8:26    12066  48/49   Probe
-8:26    12066  49/49   Pylon
+5:11    7416   28/33   Gateway
+5:11    7418   28/33   Probe
+5:24    7720   29/33   Probe
+5:36    8022   30/33   Probe
+5:49    8324   31/33   Probe
+6:01    8616   32/33   Pylon
+6:01    8616   32/33   Observatory @done(Robotics Facility)
+6:02    8626   32/33   Probe
+6:20    9066   33/41   Probe
+6:23    9137   34/41   Observer @done(Observatory)
+6:33    9368   35/41   Probe
+6:46    9670   36/41   Probe
+6:58    9972   37/41   Probe
+7:11    10274  38/41   Probe
+7:23    10566  39/41   Robotics Support Bay
+7:23    10566  39/41   Pylon
+7:24    10576  39/41   Probe
+7:36    10878  40/41   Probe
+7:45    11087  41/49   Reaver @done(Robotics Support Bay)
+7:49    11180  45/49   Probe
+8:02    11482  46/49   Probe
+8:14    11784  47/49   Probe
+8:26    12066  48/49   Pylon
+8:27    12086  48/49   Probe
 8:45    12516  49/57   Reaver
 8:45    12516  53/57   Probe
-8:58    12816  54/57   Probe
-9:10    13116  55/57   Probe
-9:23    13416  56/57   Probe
-9:23    13416  57/57   Pylon
+8:58    12818  54/57   Probe
+9:11    13120  55/57   Probe
+9:23    13416  56/57   Pylon
+9:23    13422  56/57   Probe
 9:42    13866  57/65   Shuttle
 9:42    13866  59/65   Nexus  | Around 65

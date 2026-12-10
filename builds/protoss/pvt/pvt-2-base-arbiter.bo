@@ -17,45 +17,45 @@ contributor = Build Order Studio | first version | 2026-12-05 | https://github.c
 [steps]
 # time  frame  supply  item  | note
 0:00    0      4/9     Probe
-0:12    300    5/9     Probe
-0:25    600    6/9     Probe
-0:37    900    7/9     Probe
+0:12    302    5/9     Probe
+0:25    604    6/9     Probe
+0:38    906    7/9     Probe
 0:38    920    8/9     Pylon
-0:50    1200   8/9     Probe
-1:03    1500   9/17    Probe
+0:50    1208   8/9     Probe
+1:03    1510   9/17    Probe
 1:05    1562   10/17   Gateway
-1:15    1800   10/17   Probe
-1:28    2100   11/17   Probe
-1:28    2100   12/17   Assimilator
-1:40    2400   12/17   Probe
-1:53    2700   13/17   Probe
-1:53    2700   14/17   Cybernetics Core
-2:06    3000   14/17   Probe
-2:06    3000   15/17   Pylon
-2:18    3300   15/17   Probe
-2:31    3600   16/25   Probe
-2:31    3600   17/25   Dragoon @done(Cybernetics Core)
-2:43    3900   19/25   Probe
+1:16    1812   10/17   Probe
+1:28    2100   11/17   Assimilator
+1:28    2114   11/17   Probe
+1:41    2416   12/17   Probe
+1:53    2700   13/17   Cybernetics Core
+1:54    2718   13/17   Probe
+2:06    3000   14/17   Pylon
+2:06    3020   14/17   Probe
+2:19    3322   15/17   Probe
+2:32    3624   16/25   Probe
+2:34    3671   17/25   Dragoon @done(Cybernetics Core)
+2:44    3926   19/25   Probe
 3:11    4552   20/25   Singularity Charge
 3:11    4552   20/25   Probe
-3:23    4852   21/25   Probe
-3:23    4852   22/25   Pylon
+3:23    4852   21/25   Pylon
+3:23    4854   21/25   Probe
 3:30    5015   22/25   Dragoon
-3:36    5152   24/25   Probe
-3:48    5452   25/33   Probe
-4:01    5752   26/33   Probe
-4:02    5765   27/33   Dragoon
-4:02    5765   29/33   Pylon
-4:02    5765   29/33   Nexus  | Natural
-4:14    6052   29/33   Probe
-4:33    6515   30/41   Dragoon
-4:33    6515   32/41   Probe
+3:36    5156   24/25   Probe
+3:49    5458   25/33   Probe
+4:01    5760   26/33   Probe
+4:02    5765   27/33   Pylon
+4:02    5765   27/33   Nexus  | Natural
+4:02    5767   27/33   Dragoon
+4:14    6062   29/33   Probe
+4:33    6515   30/41   Probe
+4:33    6519   31/41   Dragoon
 4:48    6867   33/41   Citadel of Adun
 6:06    8719   33/50   Robotics Facility
 7:23    10571  33/50   Templar Archives @done(Citadel of Adun)
 7:23    10571  33/50   Gateway
 7:23    10571  33/50   Shuttle @done(Robotics Facility)
-8:02    11497  35/50   Dark Templar @done(Templar Archives)  | Drop them
+8:04    11542  35/50   Dark Templar @done(Templar Archives)  | Drop them
 8:41    12423  37/50   Dark Templar @done(Templar Archives)
 8:41    12423  39/50   Assimilator  | Natural
 8:41    12423  39/50   Gateway

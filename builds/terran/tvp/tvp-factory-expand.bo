@@ -16,31 +16,31 @@ contributor = Build Order Studio | first version | 2026-12-05 | https://github.c
 [steps]
 # time  frame  supply  item  | note
 0:00    0      4/10    SCV
-0:12    300    5/10    SCV
-0:25    600    6/10    SCV
-0:37    900    7/10    SCV
-0:50    1200   8/10    SCV
-0:50    1200   9/10    Supply Depot
-1:03    1500   9/10    SCV
-1:15    1800   10/18   SCV
-1:15    1800   11/18   Barracks
-1:28    2100   11/18   SCV
-1:28    2100   12/18   Refinery
-1:40    2400   12/18   SCV
-1:53    2700   13/18   SCV
-2:06    3000   14/18   SCV
-2:06    3000   15/18   Marine @done(Barracks)
-2:06    3000   16/18   Supply Depot
+0:12    302    5/10    SCV
+0:25    604    6/10    SCV
+0:38    906    7/10    SCV
+0:50    1200   8/10    Supply Depot
+0:50    1208   8/10    SCV
+1:03    1510   9/10    SCV
+1:15    1800   10/18   Barracks
+1:16    1812   10/18   SCV
+1:28    2100   11/18   Refinery
+1:28    2114   11/18   SCV
+1:41    2416   12/18   SCV
+1:54    2718   13/18   SCV
+2:06    3000   14/18   Supply Depot
+2:06    3002   14/18   Marine @done(Barracks)
+2:06    3020   15/18   SCV
 2:32    3626   16/26   Factory  | About 2:30 is great
 2:32    3626   16/26   Marine
-2:47    3986   17/26   Marine
-2:47    3986   18/26   SCV
-3:00    4286   19/26   SCV
-3:12    4586   20/26   SCV
-3:22    4826   21/26   Vulture @done(Factory)
-3:22    4826   23/26   Command Center
-3:25    4886   23/26   SCV
-3:25    4886   24/26   Supply Depot
-3:25    4886   24/26   Machine Shop
+2:47    3986   17/26   SCV
+2:47    3988   18/26   Marine
+3:00    4288   19/26   SCV
+3:12    4590   20/26   SCV
+3:22    4826   21/26   Command Center
+3:22    4828   21/26   Vulture @done(Factory)
+3:25    4886   23/26   Supply Depot
+3:25    4886   23/26   Machine Shop
+3:25    4892   23/26   SCV
 3:50    5486   24/34   Siege Tank @done(Machine Shop)
 4:09    5941   26/34   Spider Mines

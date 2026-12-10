@@ -5,6 +5,13 @@ date (`YYYY.MM.DD`), the same as `version` in database.txt.
 
 ## [Unreleased]
 
+### Fixed
+
+- Every build order now follows the game's rules: no step comes before what it needs is finished
+  (Protoss warp-in included), a building makes or researches one thing at a time, and Zerg steps
+  wait for a larva. 118 build orders had steps too early; each one moved only by the frames it
+  lacked (mostly 1–30 frames; a few research steps by up to a minute, waiting for their building).
+
 ## [2026.12.05]
 
 First release.

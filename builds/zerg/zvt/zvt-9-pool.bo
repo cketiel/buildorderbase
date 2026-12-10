@@ -72,16 +72,16 @@ trigger = | Command Center before Barracks
 
 [variation-opponent 2]
 0:00    0      4/10    SCV
-0:12    300    5/10    SCV
-0:25    600    6/10    SCV
-0:37    900    7/10    SCV
-0:50    1200   8/10    SCV
-0:50    1200   9/10    Supply Depot
-1:03    1500   9/10    SCV
-1:15    1800   10/18   SCV
-1:28    2100   11/18   SCV
-1:40    2400   12/18   SCV
-1:53    2700   13/18   SCV
-1:53    2700   14/18   Command Center  | Natural, before any Barracks
-2:06    3000   14/18   SCV
-2:06    3000   15/18   Barracks
+0:12    302    5/10    SCV
+0:25    604    6/10    SCV
+0:38    906    7/10    SCV
+0:50    1200   8/10    Supply Depot
+0:50    1208   8/10    SCV
+1:03    1510   9/10    SCV
+1:16    1812   10/18   SCV
+1:28    2114   11/18   SCV
+1:41    2416   12/18   SCV
+1:53    2700   13/18   Command Center  | Natural, before any Barracks
+1:54    2718   13/18   SCV
+2:06    3000   14/18   Barracks
+2:06    3020   14/18   SCV

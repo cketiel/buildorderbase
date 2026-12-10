@@ -24,30 +24,30 @@ contributor = Build Order Studio | first version | 2026-12-05 | https://github.c
 [steps]
 # time  frame  supply  item  | note
 0:00    0      4/9     Probe
-0:12    300    5/9     Probe
-0:25    600    6/9     Probe
-0:37    900    7/9     Probe
+0:12    302    5/9     Probe
+0:25    604    6/9     Probe
+0:38    906    7/9     Probe
 0:38    920    8/9     Pylon
-0:50    1200   8/9     Probe
-1:03    1500   9/17    Probe
-1:15    1800   10/17   Probe
-1:28    2100   11/17   Probe
-1:40    2400   12/17   Probe
-1:40    2400   13/17   Nexus  | Natural
-1:53    2700   13/17   Probe
-1:53    2711   14/17   Gateway
-2:06    3000   14/17   Probe
-2:06    3000   15/17   Assimilator
-2:18    3300   15/17   Probe
-2:31    3600   16/17   Probe
-2:31    3611   17/17   Cybernetics Core
-2:31    3611   17/17   Gateway
+0:50    1208   8/9     Probe
+1:03    1510   9/17    Probe
+1:16    1812   10/17   Probe
+1:28    2114   11/17   Probe
+1:40    2400   12/17   Nexus  | Natural
+1:41    2416   12/17   Probe
+1:53    2711   13/17   Gateway
+1:54    2718   13/17   Probe
+2:06    3000   14/17   Assimilator
+2:06    3020   14/17   Probe
+2:19    3322   15/17   Probe
+2:31    3611   16/17   Gateway
+2:32    3624   16/17   Probe
+2:34    3682   17/17   Cybernetics Core
 2:56    4200   17/26   Zealot
 2:56    4200   19/26   Probe
-2:56    4200   20/26   Probe
-2:56    4200   21/26   Pylon
-3:09    4511   21/26   Dragoon @done(Cybernetics Core)
-3:21    4800   23/34   Dragoon @done(Cybernetics Core)
+2:56    4200   20/26   Pylon
+2:59    4271   20/26   Probe
+3:15    4653   21/34   Dragoon @done(Cybernetics Core)
+3:21    4802   23/34   Dragoon @done(Cybernetics Core)
 4:08    5915   25/34   Singularity Charge
 4:08    5915   25/34   Probe
 4:08    5915   26/34   Probe
@@ -62,40 +62,40 @@ contributor = Build Order Studio | first version | 2026-12-05 | https://github.c
 
 [variation 1 "Bisu's version" from 21]
 trigger = | Reaver harassment into the midgame
-3:09    4511   19/26   Dragoon @done(Cybernetics Core)
-3:21    4800   21/26   Dragoon
-3:21    4800   23/26   Probe
-3:21    4800   24/26   Probe
-3:34    5100   25/26   Probe
+3:15    4653   19/26   Dragoon @done(Cybernetics Core)
+3:21    4800   21/26   Probe
+3:21    4800   22/26   Probe
+3:21    4802   23/26   Dragoon
+3:34    5102   25/26   Probe
 4:08    5915   26/26   Singularity Charge
 4:08    5915   26/26   Pylon
 4:27    6365   26/34   Probe
 4:27    6365   27/34   Probe
-4:39    6665   28/34   Probe
-4:39    6665   29/34   Probe
-4:52    6965   30/34   Probe
-4:52    6965   31/34   Pylon
-4:52    6965   31/34   Probe
-4:52    6965   32/34   Assimilator
-5:05    7265   32/34   Probe
-5:05    7265   33/34   Probe
-5:17    7565   34/42   Probe
-5:17    7565   35/42   Probe
+4:40    6667   28/34   Probe
+4:40    6667   29/34   Probe
+4:52    6965   30/34   Pylon
+4:52    6965   30/34   Assimilator
+4:52    6969   30/34   Probe
+4:52    6969   31/34   Probe
+5:05    7271   32/34   Probe
+5:05    7271   33/34   Probe
+5:18    7573   34/42   Probe
+5:18    7573   35/42   Probe
 5:21    7666   36/42   Robotics Facility
-5:30    7865   36/42   Probe
-5:30    7865   37/42   Probe
-5:30    7865   38/42   Pylon
-5:42    8165   38/42   Probe
-5:42    8165   39/42   Probe
-5:55    8465   40/50   Probe
-5:55    8465   41/50   Probe
-6:08    8765   42/50   Probe
-6:08    8765   43/50   Probe
-6:20    9065   44/50   Probe
-6:20    9065   45/50   Pylon
-6:20    9065   45/50   Probe
-6:33    9365   46/50   Probe
-6:33    9365   47/50   Probe
-6:45    9665   48/58   Probe
-6:45    9665   49/58   Probe
-6:45    9665   50/58   Robotics Support Bay
+5:30    7865   36/42   Pylon
+5:30    7875   36/42   Probe
+5:30    7875   37/42   Probe
+5:43    8177   38/42   Probe
+5:43    8177   39/42   Probe
+5:56    8479   40/50   Probe
+5:56    8479   41/50   Probe
+6:08    8781   42/50   Probe
+6:08    8781   43/50   Probe
+6:20    9065   44/50   Pylon
+6:21    9083   44/50   Probe
+6:21    9083   45/50   Probe
+6:34    9385   46/50   Probe
+6:34    9385   47/50   Probe
+6:45    9665   48/58   Robotics Support Bay
+6:46    9687   48/58   Probe
+6:46    9687   49/58   Probe

@@ -20,32 +20,32 @@ contributor = Build Order Studio | first version | 2026-12-05 | https://github.c
 [steps]
 # time  frame  supply  item  | note
 0:00    0      4/10    SCV
-0:12    300    5/10    SCV
-0:25    600    6/10    SCV
-0:37    900    7/10    SCV
+0:12    302    5/10    SCV
+0:25    604    6/10    SCV
+0:38    906    7/10    SCV
 0:38    920    8/10    Supply Depot
-0:50    1200   8/10    SCV
-1:03    1500   9/10    SCV
-1:15    1800   10/18   SCV
-1:15    1800   11/18   Barracks  | Wall if possible
-1:28    2100   11/18   SCV
-1:40    2400   12/18   SCV
-1:40    2400   13/18   Refinery
-2:06    3000   13/18   Marine @done(Barracks)
-2:06    3000   14/18   SCV
-2:18    3300   15/18   SCV
-2:31    3600   16/18   SCV
-2:43    3900   17/18   SCV
-2:43    3900   18/18   Command Center
-2:43    3900   18/18   Supply Depot
+0:50    1208   8/10    SCV
+1:03    1510   9/10    SCV
+1:15    1800   10/18   Barracks  | Wall if possible
+1:16    1812   10/18   SCV
+1:28    2114   11/18   SCV
+1:40    2400   12/18   Refinery
+1:41    2416   12/18   SCV
+2:06    3000   13/18   SCV
+2:06    3002   14/18   Marine @done(Barracks)
+2:18    3302   15/18   SCV
+2:31    3604   16/18   SCV
+2:43    3900   17/18   Command Center
+2:43    3900   17/18   Supply Depot
+2:44    3906   17/18   SCV
 2:44    3926   18/18   Factory
-3:35    5126   18/26   Starport @done(Factory)
+3:35    5128   18/26   Starport @done(Factory)
 4:19    6176   18/36   Engineering Bay @done(Starport)
 4:19    6176   18/36   Barracks
 4:22    6241   18/36   Science Facility
-4:57    7076   18/36   Missile Turret @done(Engineering Bay)
-4:57    7076   18/36   Missile Turret
 4:57    7076   18/36   Control Tower
+4:57    7078   18/36   Missile Turret @done(Engineering Bay)
+4:57    7078   18/36   Missile Turret
 4:59    7141   18/36   Academy @done(Science Facility)
 5:59    8556   18/36   Irradiate
 7:26    10639  18/36   Science Vessel

@@ -17,37 +17,37 @@ contributor = Build Order Studio | first version | 2026-12-05 | https://github.c
 [steps]
 # time  frame  supply  item  | note
 0:00    0      4/10    SCV
-0:12    300    5/10    SCV
-0:25    600    6/10    SCV
-0:37    900    7/10    SCV
-0:50    1200   8/10    SCV
-0:50    1200   9/10    Supply Depot
-1:03    1500   9/10    SCV
-1:15    1800   10/18   SCV
-1:28    2100   11/18   SCV
-1:28    2100   12/18   Barracks
-1:28    2100   12/18   Refinery
-2:18    3300   12/18   Marine @done(Barracks)  | Up to four; each delays the Starport
-2:18    3300   13/18   SCV
-2:31    3600   14/18   SCV
-2:43    3900   15/18   SCV
-2:43    3900   16/18   Factory
-2:56    4200   16/18   SCV
-2:56    4200   17/18   Supply Depot
-3:34    5100   17/26   Vulture @done(Factory)
-3:34    5100   19/26   Machine Shop
-3:34    5100   19/26   SCV
-3:46    5400   20/26   SCV
-3:59    5700   21/26   SCV
-4:12    6000   22/26   SCV
-4:24    6300   23/26   SCV
-4:24    6300   24/26   Starport
-4:24    6300   24/26   Supply Depot
-5:08    7350   24/34   Wraith @done(Starport)
-5:08    7350   26/34   Control Tower
-5:08    7350   26/34   SCV
-5:21    7650   27/34   SCV
-5:21    7650   28/34   Supply Depot
-5:33    7950   28/34   Cloaking Field @done(Control Tower)
+0:12    302    5/10    SCV
+0:25    604    6/10    SCV
+0:38    906    7/10    SCV
+0:50    1200   8/10    Supply Depot
+0:50    1208   8/10    SCV
+1:03    1510   9/10    SCV
+1:16    1812   10/18   SCV
+1:28    2100   11/18   Barracks
+1:28    2100   11/18   Refinery
+1:28    2114   11/18   SCV
+2:18    3300   12/18   SCV
+2:18    3302   13/18   Marine @done(Barracks)  | Up to four; each delays the Starport
+2:31    3602   14/18   SCV
+2:43    3900   15/18   Factory
+2:43    3904   15/18   SCV
+2:56    4200   16/18   Supply Depot
+2:56    4206   16/18   SCV
+3:34    5100   17/26   SCV
+3:34    5102   18/26   Vulture @done(Factory)
+3:34    5102   20/26   Machine Shop
+3:46    5402   20/26   SCV
+3:59    5704   21/26   SCV
+4:12    6006   22/26   SCV
+4:24    6300   23/26   Starport
+4:24    6300   23/26   Supply Depot
+4:24    6308   23/26   SCV
+5:08    7350   24/34   SCV
+5:08    7352   25/34   Wraith @done(Starport)
+5:08    7352   27/34   Control Tower
+5:21    7650   27/34   Supply Depot
+5:21    7652   27/34   SCV
+5:33    7952   28/34   Cloaking Field @done(Control Tower)
 6:06    8719   28/42   Wraith
 6:06    8719   30/42   Command Center  | Natural, once the Wraith halted him

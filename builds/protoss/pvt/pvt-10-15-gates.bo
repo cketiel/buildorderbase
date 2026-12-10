@@ -17,21 +17,21 @@ contributor = Build Order Studio | first version | 2026-12-05 | https://github.c
 [steps]
 # time  frame  supply  item  | note
 0:00    0      4/9     Probe
-0:12    300    5/9     Probe
-0:25    600    6/9     Probe
-0:37    900    7/9     Probe
+0:12    302    5/9     Probe
+0:25    604    6/9     Probe
+0:38    906    7/9     Probe
 0:38    920    8/9     Pylon
-0:50    1200   8/9     Probe
-1:03    1500   9/17    Probe
+0:50    1208   8/9     Probe
+1:03    1510   9/17    Probe
 1:05    1562   10/17   Gateway
-1:15    1800   10/17   Probe
+1:16    1812   10/17   Probe
 1:19    1886   11/17   Assimilator
-1:28    2100   11/17   Probe
-1:40    2400   12/17   Probe
-1:43    2462   13/17   Cybernetics Core
-1:53    2700   13/17   Probe
-2:06    3000   14/17   Probe
-2:06    3000   15/17   Gateway
+1:28    2114   11/17   Probe
+1:41    2416   12/17   Probe
+1:46    2533   13/17   Cybernetics Core
+1:54    2718   13/17   Probe
+2:06    3000   14/17   Gateway
+2:06    3020   14/17   Probe
 2:42    3875   15/17   Singularity Charge @done(Cybernetics Core)
 3:02    4338   15/17   Dragoon
 3:02    4338   17/17   Pylon
@@ -47,24 +47,24 @@ contributor = Build Order Studio | first version | 2026-12-05 | https://github.c
 [variation 1 "Faster Dragoon" from 17]
 trigger = | Earliest Dragoon, later range
 2:12    3161   15/17   Pylon
-2:22    3393   15/17   Dragoon @done(Cybernetics Core)
+2:27    3504   15/17   Dragoon @done(Cybernetics Core)
 3:02    4338   17/25   Singularity Charge
 3:21    4801   17/25   Dragoon
 
 [variation-opponent 1]
 0:00    0      4/10    SCV
-0:12    300    5/10    SCV
-0:25    600    6/10    SCV
-0:37    900    7/10    SCV
-0:50    1200   8/10    SCV
-0:50    1200   9/10    Supply Depot
-1:03    1500   9/10    SCV
-1:15    1800   10/18   SCV
-1:28    2100   11/18   SCV
-1:40    2400   12/18   SCV
-1:53    2700   13/18   SCV
-1:53    2700   14/18   Command Center  | Natural
-1:53    2711   14/18   Barracks
+0:12    302    5/10    SCV
+0:25    604    6/10    SCV
+0:38    906    7/10    SCV
+0:50    1200   8/10    Supply Depot
+0:50    1208   8/10    SCV
+1:03    1510   9/10    SCV
+1:16    1812   10/18   SCV
+1:28    2114   11/18   SCV
+1:41    2416   12/18   SCV
+1:53    2700   13/18   Command Center  | Natural
+1:53    2711   13/18   Barracks
+1:54    2718   13/18   SCV
 2:00    2870   14/18   Refinery
 
 [variation 2 "Into Dark Templar" from 17]
@@ -76,5 +76,5 @@ trigger = | He held the Bunker: hidden tech
 3:41    5264   19/25   Dragoon
 4:19    6190   21/25   Citadel of Adun
 5:37    8042   21/25   Templar Archives @done(Citadel of Adun)
-6:16    8968   21/25   Dark Templar @done(Templar Archives)
+6:18    9013   21/25   Dark Templar @done(Templar Archives)
 6:55    9894   23/25   Dark Templar @done(Templar Archives)

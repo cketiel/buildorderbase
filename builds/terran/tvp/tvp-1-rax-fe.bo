@@ -20,82 +20,82 @@ contributor = Build Order Studio | first version | 2026-12-05 | https://github.c
 [steps]
 # time  frame  supply  item  | note
 0:00    0      4/10    SCV
-0:12    300    5/10    SCV
-0:25    600    6/10    SCV
-0:37    900    7/10    SCV
-0:50    1200   8/10    SCV
-0:50    1200   9/10    Supply Depot
-1:03    1500   9/10    SCV
-1:15    1800   10/18   SCV
-1:15    1800   11/18   Barracks
-1:28    2100   11/18   SCV
-1:40    2400   12/18   SCV
-1:53    2700   13/18   SCV
-2:06    3000   14/18   SCV
-2:06    3000   15/18   Command Center  | The fastest version
-2:06    3000   15/18   Supply Depot
+0:12    302    5/10    SCV
+0:25    604    6/10    SCV
+0:38    906    7/10    SCV
+0:50    1200   8/10    Supply Depot
+0:50    1208   8/10    SCV
+1:03    1510   9/10    SCV
+1:15    1800   10/18   Barracks
+1:16    1812   10/18   SCV
+1:28    2114   11/18   SCV
+1:41    2416   12/18   SCV
+1:54    2718   13/18   SCV
+2:06    3000   14/18   Command Center  | The fastest version
+2:06    3000   14/18   Supply Depot
+2:06    3020   14/18   SCV
 2:10    3101   15/18   Refinery
 2:13    3175   15/18   Marine @done(Barracks)
-2:28    3535   16/18   Marine
-2:28    3535   17/18   SCV
-2:41    3835   18/26   SCV
-2:53    4135   19/26   SCV
-3:06    4435   20/26   SCV
+2:28    3535   16/18   SCV
+2:28    3537   17/18   Marine
+2:41    3837   18/26   SCV
+2:53    4139   19/26   SCV
+3:06    4441   20/26   SCV
 3:14    4627   21/26   Factory
 3:14    4627   21/26   Bunker  | At the natural
-3:18    4735   21/26   SCV
-3:21    4800   22/36   SCV
-3:31    5035   23/36   SCV
-3:34    5100   24/36   SCV
+3:19    4743   21/26   SCV
+3:21    4802   22/36   SCV
+3:31    5045   23/36   SCV
+3:34    5104   24/36   SCV
 3:53    5553   25/36   Factory
 4:43    6753   25/36   Machine Shop @done(Factory)
 4:43    6753   25/36   SCV
 4:43    6753   26/36   SCV
-4:56    7053   27/36   SCV
-4:56    7053   28/36   Supply Depot
-4:56    7053   28/36   SCV
-5:08    7353   29/36   SCV
-5:08    7353   30/36   Refinery  | Natural
-5:08    7353   30/36   Siege Tank @done(Machine Shop)
+4:56    7053   27/36   Supply Depot
+4:56    7055   27/36   SCV
+4:56    7055   28/36   SCV
+5:08    7353   29/36   Refinery  | Natural
+5:08    7353   29/36   Siege Tank @done(Machine Shop)
+5:08    7357   31/36   SCV
 5:41    8142   32/44   Tank Siege Mode
 5:41    8142   32/44   SCV
 5:41    8142   33/44   SCV
-5:54    8442   34/44   SCV
-5:54    8442   35/44   SCV
-6:07    8742   36/44   SCV
-6:07    8742   37/44   Supply Depot
-6:07    8742   37/44   Engineering Bay
+5:54    8444   34/44   SCV
+5:54    8444   35/44   SCV
+6:07    8742   36/44   Supply Depot
+6:07    8742   36/44   Engineering Bay
+6:07    8746   36/44   SCV
 
 [variation 1 "Against Zealot pressure" from 10]
 trigger = | Early Zealots: Bunker at 18
-1:28    2100   11/18   SCV
-1:40    2400   12/18   SCV
-1:53    2700   13/18   SCV
-2:06    3000   14/18   SCV
-2:18    3300   15/18   SCV
-2:18    3300   16/18   Supply Depot
-2:18    3300   16/18   Marine @done(Barracks)
-2:33    3660   17/18   Marine
-2:33    3660   18/18   Bunker  | At 18
-2:33    3660   18/18   Command Center  | At 17
-2:33    3660   18/18   Refinery
+1:28    2114   11/18   SCV
+1:41    2416   12/18   SCV
+1:54    2718   13/18   SCV
+2:06    3020   14/18   SCV
+2:18    3300   15/18   Supply Depot
+2:18    3300   15/18   Marine @done(Barracks)
+2:19    3322   16/18   SCV
+2:33    3660   17/18   Bunker  | At 18
+2:33    3660   17/18   Command Center  | At 17
+2:33    3660   17/18   Refinery
+2:33    3662   17/18   Marine
 
 [variation-opponent 1]
 0:00    0      4/9     Probe
-0:12    300    5/9     Probe
-0:25    600    6/9     Probe
-0:37    900    7/9     Probe
+0:12    302    5/9     Probe
+0:25    604    6/9     Probe
+0:38    906    7/9     Probe
 0:38    920    8/9     Pylon  | Proxy
-0:57    1370   8/17    Gateway  | Proxy
+1:00    1441   8/17    Gateway  | Proxy
 1:13    1753   8/17    Gateway  | Proxy
 1:51    2653   8/17    Zealot @done(Gateway)
-1:51    2653   10/17   Zealot
-2:16    3253   12/17   Zealot
+1:54    2724   10/17   Zealot
+2:16    3255   12/17   Zealot
 
 [variation 2 "Safe: no scouting information" from 25]
 trigger = | Protoss scouted late
 3:14    4627   21/26   Engineering Bay  | At 25
-3:52    5527   21/36   Missile Turret @done(Engineering Bay)
-4:04    5827   21/36   Machine Shop
-4:29    6427   21/36   Siege Tank @done(Machine Shop)
+3:52    5529   21/36   Missile Turret @done(Engineering Bay)
+4:04    5829   21/36   Machine Shop
+4:30    6429   21/36   Siege Tank @done(Machine Shop)
 5:11    7405   23/36   Tank Siege Mode

@@ -17,36 +17,36 @@ contributor = Build Order Studio | first version | 2026-12-05 | https://github.c
 [steps]
 # time  frame  supply  item  | note
 0:00    0      4/9     Probe
-0:12    300    5/9     Probe
-0:25    600    6/9     Probe
-0:37    900    7/9     Probe
+0:12    302    5/9     Probe
+0:25    604    6/9     Probe
+0:38    906    7/9     Probe
 0:38    920    8/9     Pylon
-0:50    1200   8/9     Probe
-1:03    1500   9/17    Probe
+0:50    1208   8/9     Probe
+1:03    1510   9/17    Probe
 1:05    1562   10/17   Gateway
-1:15    1800   10/17   Probe
-1:28    2100   11/17   Probe
-1:28    2100   12/17   Gateway
+1:16    1812   10/17   Probe
+1:28    2100   11/17   Gateway
+1:28    2114   11/17   Probe
 2:06    3000   12/17   Zealot @done(Gateway)  | Probe scouts: block the wall gap with a Pylon
-2:06    3000   14/17   Zealot
-2:06    3000   16/17   Pylon
-2:31    3600   16/25   Zealot
-2:31    3600   18/25   Zealot
-2:31    3600   20/25   Pylon
-2:56    4200   20/33   Zealot
-2:56    4200   22/33   Zealot
+2:06    3000   14/17   Pylon
+2:08    3071   14/17   Zealot
+2:31    3600   16/25   Pylon
+2:31    3602   16/25   Zealot
+2:34    3673   18/25   Zealot
+2:56    4204   20/33   Zealot
+2:59    4275   22/33   Zealot
 
 [variation 1 "9/9 proxy Gateways" from 1]
 trigger = | Big four-player map: rarely expected
 0:00    0      4/9     Probe
-0:12    300    5/9     Probe
-0:25    600    6/9     Probe  | Sent to the middle of the map
-0:37    900    7/9     Probe
+0:12    302    5/9     Probe
+0:25    604    6/9     Probe  | Sent to the middle of the map
+0:38    906    7/9     Probe
 0:38    920    8/9     Pylon  | Proxy
-0:50    1200   8/9     Probe
+0:50    1208   8/9     Probe
 1:00    1445   9/17    Gateway  | Proxy
 1:16    1815   9/17    Gateway  | Proxy
 1:54    2715   9/17    Zealot @done(Gateway)
-1:54    2715   11/17   Zealot
-2:19    3315   13/17   Zealot
-2:19    3315   15/17   Zealot
+1:57    2786   11/17   Zealot
+2:19    3317   13/17   Zealot
+2:22    3388   15/17   Zealot

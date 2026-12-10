@@ -17,53 +17,53 @@ contributor = Build Order Studio | first version | 2026-12-05 | https://github.c
 [steps]
 # time  frame  supply  item  | note
 0:00    0      4/10    SCV
-0:12    300    5/10    SCV
-0:25    600    6/10    SCV
-0:37    900    7/10    SCV
-0:50    1200   8/10    SCV
-0:50    1200   9/10    Supply Depot
-1:03    1500   9/10    SCV
-1:15    1800   10/18   SCV
-1:15    1800   11/18   Barracks
-1:28    2100   11/18   SCV
-1:28    2100   12/18   Refinery
-2:06    3000   12/18   Marine @done(Barracks)  | Only one
-2:06    3000   13/18   SCV
-2:18    3300   14/18   SCV
-2:31    3600   15/18   SCV
-2:31    3600   16/18   Supply Depot
-2:43    3900   16/18   SCV
-2:43    3900   17/18   Factory  | SCVs off gas at 100
-2:56    4200   17/26   SCV
-3:09    4500   18/26   SCV
-3:21    4800   19/26   SCV
-3:21    4800   20/26   Command Center  | Natural; full gas again
-3:34    5100   20/26   Vulture @done(Factory)  | One to three
-3:53    5550   22/26   Vulture
-4:12    6000   24/26   Vulture
-4:12    6000   26/26   Supply Depot
-4:12    6000   26/26   Armory
-4:12    6000   26/26   Factory
-4:12    6000   26/26   Machine Shop
-5:02    7200   26/44   Terran Vehicle Plating 1 @done(Armory)
-5:02    7200   26/44   Goliath @done(Machine Shop)  | Goliaths and SCVs non-stop
+0:12    302    5/10    SCV
+0:25    604    6/10    SCV
+0:38    906    7/10    SCV
+0:50    1200   8/10    Supply Depot
+0:50    1208   8/10    SCV
+1:03    1510   9/10    SCV
+1:15    1800   10/18   Barracks
+1:16    1812   10/18   SCV
+1:28    2100   11/18   Refinery
+1:28    2114   11/18   SCV
+2:06    3000   12/18   SCV
+2:06    3002   13/18   Marine @done(Barracks)  | Only one
+2:18    3302   14/18   SCV
+2:31    3600   15/18   Supply Depot
+2:31    3604   15/18   SCV
+2:43    3900   16/18   Factory  | SCVs off gas at 100
+2:44    3906   16/18   SCV
+2:56    4208   17/26   SCV
+3:09    4510   18/26   SCV
+3:21    4800   19/26   Command Center  | Natural; full gas again
+3:22    4812   19/26   SCV
+3:34    5102   20/26   Vulture @done(Factory)  | One to three
+3:53    5554   22/26   Vulture
+4:12    6000   24/26   Supply Depot
+4:12    6000   24/26   Armory
+4:12    6000   24/26   Factory
+4:12    6000   24/26   Machine Shop
+4:12    6006   24/26   Vulture
+5:02    7202   26/44   Terran Vehicle Plating 1 @done(Armory)
+5:02    7202   26/44   Goliath @done(Machine Shop)  | Goliaths and SCVs non-stop
 5:27    7793   28/44   Charon Boosters
 5:27    7793   28/44   SCV
 5:27    7793   29/44   SCV
-5:39    8093   30/44   SCV
-5:39    8093   31/44   SCV
-5:52    8393   32/44   SCV
-5:52    8393   33/44   SCV
-6:05    8693   34/44   SCV
-6:05    8693   35/44   Supply Depot
+5:39    8095   30/44   SCV
+5:39    8095   31/44   SCV
+5:52    8397   32/44   SCV
+5:52    8397   33/44   SCV
+6:05    8693   34/44   Supply Depot
+6:05    8699   34/44   SCV
 6:06    8719   35/44   Factory
 6:06    8719   35/44   Engineering Bay
 6:06    8719   35/44   Supply Depot
 6:06    8719   35/44   Supply Depot
-6:43    9619   35/68   Missile Turret @done(Engineering Bay)
 6:43    9619   35/68   Supply Depot
 6:43    9619   35/68   Refinery
 6:43    9619   35/68   Goliath
+6:44    9621   37/68   Missile Turret @done(Engineering Bay)
 6:45    9645   37/68   Goliath
 7:04    10108  39/68   Goliath
 7:16    10395  41/76   Goliath
@@ -77,8 +77,8 @@ contributor = Build Order Studio | first version | 2026-12-05 | https://github.c
 8:53    12710  51/76   Academy
 9:03    12941  51/76   Machine Shop
 9:22    13404  51/76   Siege Tank
-9:44    13910  53/76   Comsat Station @done(Academy)
-9:44    13910  53/76   Comsat Station
+9:44    13912  53/76   Comsat Station @done(Academy)
+9:44    13912  53/76   Comsat Station
 10:11   14562  53/76   Tank Siege Mode
 10:21   14793  53/76   Goliath
 10:31   15025  55/76   Goliath

@@ -20,29 +20,29 @@ contributor = Build Order Studio | first version | 2026-12-05 | https://github.c
 [steps]
 # time  frame  supply  item  | note
 0:00    0      4/9     Probe
-0:12    300    5/9     Probe
-0:25    600    6/9     Probe
-0:37    900    7/9     Probe
+0:12    302    5/9     Probe
+0:25    604    6/9     Probe
+0:38    906    7/9     Probe
 0:38    920    8/9     Pylon
-0:50    1200   8/9     Probe
-1:03    1500   9/17    Probe
+0:50    1208   8/9     Probe
+1:03    1510   9/17    Probe
 1:05    1562   10/17   Forge
-1:15    1800   10/17   Probe
-1:28    2100   11/17   Probe
-1:40    2400   12/17   Probe
-1:40    2400   13/17   Photon Cannon
+1:16    1812   10/17   Probe
+1:28    2114   11/17   Probe
+1:40    2400   12/17   Photon Cannon
+1:41    2416   12/17   Probe
 1:43    2455   13/17   Photon Cannon
-1:53    2700   13/17   Probe
-2:06    3000   14/17   Probe
-2:06    3000   15/17   Pylon
-2:18    3300   15/17   Probe
-2:31    3600   16/25   Probe
-2:43    3900   17/25   Probe
-2:43    3900   18/25   Nexus
-2:43    3900   18/25   Gateway
-2:56    4200   18/25   Probe
-2:56    4200   19/25   Assimilator
-3:21    4800   19/25   Cybernetics Core
+1:54    2718   13/17   Probe
+2:06    3000   14/17   Pylon
+2:06    3020   14/17   Probe
+2:19    3322   15/17   Probe
+2:32    3624   16/25   Probe
+2:43    3900   17/25   Nexus
+2:43    3900   17/25   Gateway
+2:44    3926   17/25   Probe
+2:56    4200   18/25   Assimilator
+2:57    4228   18/25   Probe
+3:24    4871   19/25   Cybernetics Core
 4:19    6189   19/34   Stargate @done(Cybernetics Core)  | A Corsair to scout
 4:58    7115   19/34   Protoss Ground Weapons 1 @gas(100)
 4:58    7115   19/34   Zealot
@@ -61,7 +61,7 @@ contributor = Build Order Studio | first version | 2026-12-05 | https://github.c
 12:26   17763  33/34   Pylon
 12:44   18213  33/42   Zealot
 12:44   18213  35/42   Zealot
-12:51   18363  37/42   Zealot
+12:51   18365  37/42   Zealot
 
 [variation 1 "Faster tech" from 17]
 trigger = | Tech 35 s sooner, 250 minerals less
@@ -69,26 +69,26 @@ trigger = | Tech 35 s sooner, 250 minerals less
 2:31    3619   15/25   Gateway
 2:35    3693   15/25   Probe
 2:40    3832   16/25   Pylon
-2:47    3993   16/25   Probe
+2:47    3995   16/25   Probe
 2:49    4038   17/25   Assimilator
-3:09    4519   17/33   Cybernetics Core
+3:12    4590   17/33   Cybernetics Core
 4:13    6027   17/42   Stargate @done(Cybernetics Core)
 4:52    6953   17/42   Protoss Ground Weapons 1 @gas(100)
 
 [variation 2 "After 1 Gate tech" from 1]
 trigger = | Corsair sooner, one base
 0:00    0      4/9     Probe
-0:12    300    5/9     Probe
-0:25    600    6/9     Probe
-0:37    900    7/9     Probe
+0:12    302    5/9     Probe
+0:25    604    6/9     Probe
+0:38    906    7/9     Probe
 0:38    920    8/9     Pylon
-0:50    1200   8/9     Probe
-1:03    1500   9/17    Probe
+0:50    1208   8/9     Probe
+1:03    1510   9/17    Probe
 1:05    1562   10/17   Gateway
-1:15    1800   10/17   Probe
-1:28    2100   11/17   Probe
-1:28    2100   12/17   Assimilator
-1:43    2462   12/17   Cybernetics Core
+1:16    1812   10/17   Probe
+1:28    2100   11/17   Assimilator
+1:28    2114   11/17   Probe
+1:46    2533   12/17   Cybernetics Core
 1:51    2645   12/17   Forge
 2:32    3626   12/17   Protoss Ground Weapons 1 @gas(100)
 3:11    4552   12/17   Citadel of Adun
@@ -113,9 +113,9 @@ trigger = | Confident: a faster attack, weaker against cheese
 [variation 4 "No Spire" from 35]
 trigger = | Hydralisk/Lurker coming
 9:50    14060  23/34   Robotics Facility
-10:29   14986  23/34   Robotics Support Bay
-10:40   15260  23/34   Shuttle
-11:18   16160  25/34   Reaver  | Lurkers would tear the Zealots apart
+10:43   15331  23/34   Robotics Support Bay
+10:43   15331  23/34   Shuttle
+11:21   16233  25/34   Reaver  | Lurkers would tear the Zealots apart
 11:47   16838  29/34   Corsair
 
 [variation-opponent 4]
@@ -207,8 +207,8 @@ trigger = | Lurkers soon: a contain
 8:32    12208  23/34   Gateway
 8:32    12208  23/34   Gateway
 9:50    14060  23/34   Robotics Facility
-10:29   14986  23/34   Observatory
-10:58   15680  23/34   Observer
+10:43   15331  23/34   Observatory
+11:05   15852  23/34   Observer
 11:56   17069  24/34   Singularity Charge
 12:35   17995  24/34   Dark Templar @done(Templar Archives)  | Harass through the contain
 

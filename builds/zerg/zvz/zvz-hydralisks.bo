@@ -68,7 +68,6 @@ contributor = Build Order Studio | first version | 2026-12-05 | https://github.c
 6:53    9856   22/28   Extractor
 7:27    10656  21/28   Lair @pct(70 Zerg Carapace 1)
 7:27    10656  21/28   Muscular Augments @done(Hydralisk Den)
-7:27    10656  21/28   Grooved Spines
 7:27    10656  21/28   Hydralisk
 7:27    10656  22/28   Hydralisk
 7:27    10656  23/28   Hydralisk
@@ -77,10 +76,10 @@ contributor = Build Order Studio | first version | 2026-12-05 | https://github.c
 7:27    10656  26/28   Hydralisk
 7:27    10656  27/28   Evolution Chamber
 7:52    11256  26/28   Zerg Missile Attacks 1 @done(Evolution Chamber)
-8:30    12156  26/28   Lurker Aspect @done(Lair)
 8:30    12156  26/28   Hydralisk
 8:30    12156  27/28   Hydralisk
 8:30    12156  28/28   Overlord
+8:30    12157  28/28   Grooved Spines
 8:55    12756  28/36   Hydralisk
 8:55    12756  29/36   Hydralisk
 8:55    12756  30/36   Hydralisk
@@ -92,9 +91,10 @@ contributor = Build Order Studio | first version | 2026-12-05 | https://github.c
 9:07    13036  36/36   Overlord
 9:32    13636  36/44   Hydralisk
 9:32    13636  37/44   Hydralisk
-9:46    13956  38/44   Lurker
-9:56    14193  39/44   Lurker  | Out with four groups and two Lurkers
-9:56    14193  40/44   Hatchery  | Third base
+9:33    13658  38/44   Lurker Aspect @done(Lair)
+9:56    14193  38/44   Hatchery  | Third base
+10:49   15458  37/44   Lurker
+10:49   15458  38/44   Lurker  | Out with four groups and two Lurkers
 
 [variation 1 "Early mass Hydralisks" from 39]
 trigger = | Over two minutes sooner, no Lair or Lurkers
@@ -107,7 +107,6 @@ trigger = | Over two minutes sooner, no Lair or Lurkers
 5:29    7856   23/27   Hydralisk Den
 5:55    8456   22/27   Extractor @done(Hydralisk Den)
 5:55    8456   21/27   Muscular Augments
-5:55    8456   21/27   Grooved Spines
 5:55    8456   21/27   Drone
 5:55    8456   22/27   Drone
 5:56    8498   23/27   Drone
@@ -125,6 +124,7 @@ trigger = | Over two minutes sooner, no Lair or Lurkers
 6:42    9582   34/36   Hydralisk
 6:42    9582   35/36   Hydralisk
 6:42    9586   36/36   Overlord
+6:58    9957   36/36   Grooved Spines
 7:07    10186  36/44   Hydralisk
 7:07    10186  37/44   Hydralisk
 7:07    10186  38/44   Hydralisk

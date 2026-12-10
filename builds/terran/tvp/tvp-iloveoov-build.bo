@@ -26,41 +26,41 @@ contributor = Build Order Studio | first version | 2026-12-05 | https://github.c
 [steps]
 # time  frame  supply  item  | note
 0:00    0      4/10    SCV
-0:12    300    5/10    SCV
-0:25    600    6/10    SCV
-0:37    900    7/10    SCV
-0:50    1200   8/10    SCV
-0:50    1200   9/10    Supply Depot  | Wall if possible
-1:03    1500   9/10    SCV
-1:15    1800   10/18   SCV
-1:28    2100   11/18   SCV
-1:28    2100   12/18   Barracks
-1:28    2100   12/18   Refinery
-1:40    2400   12/18   SCV
-1:53    2700   13/18   SCV
-2:06    3000   14/18   SCV
-2:06    3000   15/18   Supply Depot
-2:18    3300   15/18   SCV
+0:12    302    5/10    SCV
+0:25    604    6/10    SCV
+0:38    906    7/10    SCV
+0:50    1200   8/10    Supply Depot  | Wall if possible
+0:50    1208   8/10    SCV
+1:03    1510   9/10    SCV
+1:16    1812   10/18   SCV
+1:28    2100   11/18   Barracks
+1:28    2100   11/18   Refinery
+1:28    2114   11/18   SCV
+1:41    2416   12/18   SCV
+1:54    2718   13/18   SCV
+2:06    3000   14/18   Supply Depot
+2:06    3020   14/18   SCV
+2:19    3322   15/18   SCV
 2:32    3626   16/26   Factory
 2:32    3626   16/26   Marine @done(Barracks)
 2:32    3626   17/26   SCV
-2:44    3926   18/26   SCV
-2:57    4226   19/26   SCV
-3:10    4526   20/26   SCV
-3:10    4526   21/26   Command Center
-3:22    4826   21/26   Machine Shop @done(Factory)
+2:44    3928   18/26   SCV
+2:57    4230   19/26   SCV
+3:10    4526   20/26   Command Center
+3:10    4532   20/26   SCV
+3:22    4828   21/26   Machine Shop @done(Factory)
 3:50    5478   21/26   Tank Siege Mode @done(Machine Shop)
-4:28    6404   21/36   Spider Mines
 4:28    6404   21/36   Academy
+4:40    6679   21/36   Spider Mines
 5:07    7330   21/36   Starport
 5:46    8256   21/36   Ion Thrusters
 6:06    8719   21/36   Control Tower @done(Starport)
 6:45    9645   21/36   Dropship @done(Control Tower)  | Four Vultures into his base
 6:45    9645   23/36   Vulture
-7:03    10095  25/36   Vulture
-7:22    10545  27/36   Vulture
-7:41    10995  29/36   Vulture
-7:41    10995  31/36   Factory
+7:04    10097  25/36   Vulture
+7:23    10549  27/36   Vulture
+7:41    10995  29/36   Factory
+7:42    11001  29/36   Vulture
 8:02    11497  31/36   Factory
 8:02    11497  31/36   Command Center
 8:22    11960  31/36   Armory

@@ -20,40 +20,40 @@ contributor = Build Order Studio | first version | 2026-12-05 | https://github.c
 [steps]
 # time  frame  supply  item  | note
 0:00    0      4/9     Probe
-0:12    300    5/9     Probe
-0:25    600    6/9     Probe
-0:37    900    7/9     Probe
+0:12    302    5/9     Probe
+0:25    604    6/9     Probe
+0:38    906    7/9     Probe
 0:38    920    8/9     Pylon
-0:50    1200   8/9     Probe
-1:03    1500   9/17    Probe
+0:50    1208   8/9     Probe
+1:03    1510   9/17    Probe
 1:05    1562   10/17   Gateway
-1:15    1800   10/17   Probe
+1:16    1812   10/17   Probe
 1:19    1886   11/17   Assimilator
-1:28    2100   11/17   Probe
-1:40    2400   12/17   Probe
-1:43    2462   13/17   Cybernetics Core
-1:53    2700   13/17   Probe
-2:06    3000   14/17   Probe
-2:06    3000   15/17   Pylon
-2:18    3300   15/17   Probe
-2:24    3450   16/25   Dragoon @done(Cybernetics Core)
+1:28    2114   11/17   Probe
+1:41    2416   12/17   Probe
+1:46    2533   13/17   Cybernetics Core
+1:54    2718   13/17   Probe
+2:06    3000   14/17   Pylon
+2:06    3020   14/17   Probe
+2:19    3322   15/17   Probe
+2:27    3504   16/25   Dragoon @done(Cybernetics Core)
 3:02    4338   18/25   Singularity Charge
 3:21    4801   18/25   Dragoon
 3:21    4801   20/25   Probe
-3:34    5101   21/25   Probe
-3:46    5401   22/25   Probe
-3:59    5701   23/25   Probe
-3:59    5701   24/25   Pylon
+3:34    5103   21/25   Probe
+3:47    5405   22/25   Probe
+3:59    5701   23/25   Pylon
+3:59    5707   23/25   Probe
 4:18    6151   24/33   Dragoon
 4:18    6151   26/33   Probe
-4:30    6451   27/33   Probe
-4:30    6451   28/33   Nexus  | Natural
-4:30    6451   28/33   Assimilator  | Early second gas
-4:30    6451   28/33   Gateway
+4:30    6451   27/33   Nexus  | Natural
+4:30    6451   27/33   Assimilator  | Early second gas
+4:30    6451   27/33   Gateway
+4:31    6453   27/33   Probe
 4:57    7084   28/33   Robotics Facility
 5:26    7778   28/33   Stargate  | Hide it
-5:47    8284   28/42   Observatory @done(Robotics Facility)
 5:47    8284   28/42   Pylon
+5:50    8355   28/42   Observatory @done(Robotics Facility)
 6:25    9167   28/50   Fleet Beacon @done(Stargate)
 6:44    9630   28/50   Protoss Air Weapons 1
 6:44    9630   28/50   Pylon

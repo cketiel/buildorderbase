@@ -17,30 +17,30 @@ contributor = Build Order Studio | first version | 2026-12-05 | https://github.c
 [steps]
 # time  frame  supply  item  | note
 0:00    0      4/9     Probe
-0:12    300    5/9     Probe
-0:25    600    6/9     Probe
-0:37    900    7/9     Probe
+0:12    302    5/9     Probe
+0:25    604    6/9     Probe
+0:38    906    7/9     Probe
 0:38    920    8/9     Pylon
-0:50    1200   8/9     Probe
-1:03    1500   9/17    Probe
+0:50    1208   8/9     Probe
+1:03    1510   9/17    Probe
 1:05    1562   10/17   Gateway
-1:15    1800   10/17   Probe
-1:28    2100   11/17   Probe
-1:28    2100   12/17   Assimilator
-1:40    2400   12/17   Probe
-1:43    2462   13/17   Cybernetics Core
-1:53    2700   13/17   Probe
-1:53    2714   14/17   Zealot @done(Gateway)  | Deny the SCV scout
+1:16    1812   10/17   Probe
+1:28    2100   11/17   Assimilator
+1:28    2114   11/17   Probe
+1:41    2416   12/17   Probe
+1:46    2533   13/17   Cybernetics Core
+1:53    2714   13/17   Zealot @done(Gateway)  | Deny the SCV scout
+1:54    2718   15/17   Probe
 2:02    2916   16/17   Pylon
-2:06    3017   16/17   Probe
+2:06    3020   16/17   Probe
 2:21    3366   17/25   Probe
 2:32    3626   18/25   Citadel of Adun @done(Cybernetics Core)
 2:51    4089   18/25   Dragoon
 2:51    4089   20/25   Probe
-3:04    4389   21/25   Probe
-3:16    4689   22/25   Probe
-3:16    4689   23/25   Pylon
+3:04    4391   21/25   Probe
+3:16    4689   22/25   Pylon
+3:17    4693   22/25   Probe
 4:09    5941   23/33   Templar Archives @done(Citadel of Adun)
 4:09    5941   23/33   Probe
-4:48    6867   24/33   Dark Templar @done(Templar Archives)  | Straight into his base
-4:48    6867   26/33   Nexus  | Natural
+4:48    6867   24/33   Nexus  | Natural
+4:50    6912   24/33   Dark Templar @done(Templar Archives)  | Straight into his base

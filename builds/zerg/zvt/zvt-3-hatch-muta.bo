@@ -144,28 +144,28 @@ trigger = | About 9 Marines, 1 Medic, a Bunker at the Spire
 
 [variation-opponent 2]
 0:00    0      4/10    SCV
-0:12    300    5/10    SCV
-0:25    600    6/10    SCV
-0:37    900    7/10    SCV
-0:50    1200   8/10    SCV
-0:50    1200   9/10    Supply Depot
-1:03    1500   9/10    SCV
-1:15    1800   10/18   SCV
-1:15    1800   11/18   Barracks
-1:28    2100   11/18   SCV
-1:40    2400   12/18   SCV
-1:53    2700   13/18   SCV
-2:06    3000   14/18   SCV
-2:06    3000   15/18   Command Center  | Natural
-2:06    3000   15/18   Marine @done(Barracks)
+0:12    302    5/10    SCV
+0:25    604    6/10    SCV
+0:38    906    7/10    SCV
+0:50    1200   8/10    Supply Depot
+0:50    1208   8/10    SCV
+1:03    1510   9/10    SCV
+1:15    1800   10/18   Barracks
+1:16    1812   10/18   SCV
+1:28    2114   11/18   SCV
+1:41    2416   12/18   SCV
+1:54    2718   13/18   SCV
+2:06    3000   14/18   Command Center  | Natural
+2:06    3002   14/18   Marine @done(Barracks)
+2:06    3020   15/18   SCV
 2:07    3026   16/18   Supply Depot
 2:13    3175   16/18   Bunker
 2:19    3323   16/18   Refinery
 2:27    3508   16/18   Engineering Bay
-3:05    4408   16/26   Missile Turret @done(Engineering Bay)
 3:05    4408   16/26   Academy
 3:05    4408   16/26   Barracks
 3:05    4408   16/26   Barracks
+3:05    4410   16/26   Missile Turret @done(Engineering Bay)
 3:15    4654   16/26   Barracks
 3:27    4932   16/36   Barracks
 3:34    5117   16/36   Terran Infantry Weapons 1 @done(Engineering Bay)
@@ -173,10 +173,10 @@ trigger = | About 9 Marines, 1 Medic, a Bunker at the Spire
 4:02    5775   16/36   Marine
 4:02    5775   17/36   Marine
 4:02    5775   18/36   Marine
-4:05    5854   19/36   Marine
-4:17    6132   20/36   Marine
-4:17    6135   21/36   Marine
-4:17    6135   22/36   Medic
+4:05    5856   19/36   Marine
+4:17    6134   20/36   Marine
+4:17    6137   21/36   Marine
+4:17    6137   22/36   Medic
 
 [variation 3 "vs 2-3 Rax" from 44]
 trigger = | 10+ Marines, no Bunker: the nine-minute push
@@ -200,23 +200,23 @@ trigger = | 10+ Marines, no Bunker: the nine-minute push
 
 [variation-opponent 3]
 0:00    0      4/10    SCV
-0:12    300    5/10    SCV
-0:25    600    6/10    SCV
-0:37    900    7/10    SCV
-0:50    1200   8/10    SCV
-0:50    1200   9/10    Supply Depot
-1:03    1500   9/10    SCV
-1:15    1800   10/18   SCV
-1:15    1800   11/18   Barracks
-1:28    2100   11/18   SCV
-1:40    2400   12/18   SCV
-1:40    2400   13/18   Barracks
+0:12    302    5/10    SCV
+0:25    604    6/10    SCV
+0:38    906    7/10    SCV
+0:50    1200   8/10    Supply Depot
+0:50    1208   8/10    SCV
+1:03    1510   9/10    SCV
+1:15    1800   10/18   Barracks
+1:16    1812   10/18   SCV
+1:28    2114   11/18   SCV
+1:40    2400   12/18   Barracks
+1:41    2416   12/18   SCV
 2:31    3600   13/18   Marine @done(Barracks)
-2:31    3600   14/18   Marine
-2:46    3960   15/18   Marine
-2:46    3960   16/18   Supply Depot
-2:46    3960   16/18   Marine
-3:01    4320   17/18   Marine
+2:31    3602   14/18   Marine
+2:46    3960   15/18   Supply Depot
+2:46    3962   15/18   Marine
+2:46    3964   16/18   Marine
+3:01    4324   17/18   Marine
 
 [variation 4 "vs Vulture harass" from 12]
 trigger = | Early Vultures
@@ -232,23 +232,23 @@ trigger = | Early Vultures
 
 [variation-opponent 4]
 0:00    0      4/10    SCV
-0:12    300    5/10    SCV
-0:25    600    6/10    SCV
-0:37    900    7/10    SCV
-0:50    1200   8/10    SCV
-0:50    1200   9/10    Supply Depot
-1:03    1500   9/10    SCV
-1:15    1800   10/18   SCV
-1:15    1800   11/18   Barracks
-1:28    2100   11/18   SCV
-1:28    2100   12/18   Refinery
-1:40    2400   12/18   SCV
-1:53    2700   13/18   SCV
-2:06    3000   14/18   SCV
+0:12    302    5/10    SCV
+0:25    604    6/10    SCV
+0:38    906    7/10    SCV
+0:50    1200   8/10    Supply Depot
+0:50    1208   8/10    SCV
+1:03    1510   9/10    SCV
+1:15    1800   10/18   Barracks
+1:16    1812   10/18   SCV
+1:28    2100   11/18   Refinery
+1:28    2114   11/18   SCV
+1:41    2416   12/18   SCV
+1:54    2718   13/18   SCV
+2:06    3020   14/18   SCV
 2:32    3626   15/18   Factory
-3:22    4826   15/18   Vulture @done(Factory)
-3:22    4826   17/18   Machine Shop
-3:47    5426   17/18   Ion Thrusters @done(Machine Shop)
+3:22    4828   15/18   Vulture @done(Factory)
+3:22    4828   17/18   Machine Shop
 3:47    5426   17/18   Supply Depot
+3:47    5428   17/18   Ion Thrusters @done(Machine Shop)
 4:13    6026   17/26   Vulture
-4:31    6476   19/26   Vulture  | Into the mineral line
+4:32    6478   19/26   Vulture  | Into the mineral line

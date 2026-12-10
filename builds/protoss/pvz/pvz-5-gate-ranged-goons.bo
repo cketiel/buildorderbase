@@ -23,29 +23,29 @@ contributor = Build Order Studio | first version | 2026-12-05 | https://github.c
 [steps]
 # time  frame  supply  item  | note
 0:00    0      4/9     Probe
-0:12    300    5/9     Probe
-0:25    600    6/9     Probe
-0:37    900    7/9     Probe
+0:12    302    5/9     Probe
+0:25    604    6/9     Probe
+0:38    906    7/9     Probe
 0:38    920    8/9     Pylon  | Natural
-0:50    1200   8/9     Probe
-1:03    1500   9/17    Probe
+0:50    1208   8/9     Probe
+1:03    1510   9/17    Probe
 1:05    1562   10/17   Forge  | Natural
-1:30    2162   10/17   Photon Cannon @done(Forge)
 1:30    2162   10/17   Probe
-1:43    2462   11/17   Probe
-1:56    2762   12/17   Probe
-2:08    3062   13/17   Probe
-2:21    3362   14/17   Probe
-2:21    3362   15/17   Pylon
-2:33    3662   15/17   Probe
-2:46    3962   16/25   Probe
-2:59    4262   17/25   Probe
-2:59    4262   18/25   Nexus
-3:11    4562   18/25   Probe
-3:11    4562   19/25   Gateway
-3:11    4562   19/25   Assimilator
-3:49    5462   19/25   Cybernetics Core @done(Gateway)
-3:49    5462   19/25   Zealot
+1:33    2233   11/17   Photon Cannon @done(Forge)
+1:43    2464   11/17   Probe
+1:56    2766   12/17   Probe
+2:08    3068   13/17   Probe
+2:21    3362   14/17   Pylon
+2:21    3370   14/17   Probe
+2:34    3672   15/17   Probe
+2:46    3974   16/25   Probe
+2:59    4262   17/25   Nexus
+2:59    4276   17/25   Probe
+3:11    4562   18/25   Gateway
+3:11    4562   18/25   Assimilator
+3:12    4578   18/25   Probe
+3:52    5533   19/25   Cybernetics Core @done(Gateway)
+3:52    5533   19/25   Zealot
 4:35    6551   21/34   Singularity Charge @done(Cybernetics Core)
 4:54    7014   21/34   Dragoon
 4:54    7014   23/34   Assimilator
@@ -53,8 +53,8 @@ contributor = Build Order Studio | first version | 2026-12-05 | https://github.c
 4:54    7014   23/34   Gateway
 4:54    7014   23/34   Gateway
 4:54    7014   23/34   Gateway
-5:26    7764   23/34   Dragoon  | Test the waters with the Zealot
-5:32    7914   25/34   Dragoon
+5:26    7766   23/34   Dragoon  | Test the waters with the Zealot
+5:35    7985   25/34   Dragoon
 5:36    8009   27/34   Dragoon  | Straight to the army
 5:46    8240   29/34   Dragoon
 5:55    8472   31/34   Dragoon

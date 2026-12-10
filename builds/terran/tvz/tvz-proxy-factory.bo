@@ -18,17 +18,17 @@ contributor = Build Order Studio | first version | 2026-12-05 | https://github.c
 [steps]
 # time  frame  supply  item  | note
 0:00    0      4/10    SCV
-0:12    300    5/10    SCV
-0:25    600    6/10    SCV
-0:37    900    7/10    SCV
+0:12    302    5/10    SCV
+0:25    604    6/10    SCV
+0:38    906    7/10    SCV
 0:44    1059   8/10    Barracks  | SCVs stop
 0:56    1337   8/10    Refinery  | Three on gas; all off at 100
 2:00    2863   8/10    Factory  | Proxy, by the eighth SCV
 2:00    2863   8/10    Supply Depot
 2:00    2863   8/10    SCV
-2:12    3163   9/10    SCV
-2:50    4063   10/18   Vulture @done(Factory)  | Three or more into his base until Sunkens
-3:09    4513   12/18   Vulture
-3:28    4963   14/18   Vulture
-3:28    4963   16/18   Academy  | Follow-up: M&M and an elevator Dropship
-3:28    4963   16/18   Starport
+2:12    3165   9/10    SCV
+2:50    4065   10/18   Vulture @done(Factory)  | Three or more into his base until Sunkens
+3:09    4517   12/18   Vulture
+3:28    4963   14/18   Academy  | Follow-up: M&M and an elevator Dropship
+3:28    4963   14/18   Starport
+3:28    4969   14/18   Vulture

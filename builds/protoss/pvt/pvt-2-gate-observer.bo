@@ -18,45 +18,45 @@ contributor = Build Order Studio | first version | 2026-12-05 | https://github.c
 [steps]
 # time  frame  supply  item  | note
 0:00    0      4/9     Probe
-0:12    300    5/9     Probe
-0:25    600    6/9     Probe
-0:37    900    7/9     Probe
+0:12    302    5/9     Probe
+0:25    604    6/9     Probe
+0:38    906    7/9     Probe
 0:38    920    8/9     Pylon
-0:50    1200   8/9     Probe
-1:03    1500   9/17    Probe
+0:50    1208   8/9     Probe
+1:03    1510   9/17    Probe
 1:05    1562   10/17   Gateway
-1:15    1800   10/17   Probe
-1:28    2100   11/17   Probe
-1:28    2100   12/17   Assimilator
-1:40    2400   12/17   Probe
-1:53    2700   13/17   Probe
-1:53    2700   14/17   Cybernetics Core
-2:06    3000   14/17   Probe
-2:06    3000   15/17   Pylon
-2:18    3300   15/17   Probe
-2:31    3600   16/25   Probe
-2:31    3600   17/25   Dragoon @done(Cybernetics Core)
+1:16    1812   10/17   Probe
+1:28    2100   11/17   Assimilator
+1:28    2114   11/17   Probe
+1:41    2416   12/17   Probe
+1:53    2700   13/17   Cybernetics Core
+1:54    2718   13/17   Probe
+2:06    3000   14/17   Pylon
+2:06    3020   14/17   Probe
+2:19    3322   15/17   Probe
+2:32    3624   16/25   Probe
+2:34    3671   17/25   Dragoon @done(Cybernetics Core)
 3:11    4552   19/25   Singularity Charge
 3:30    5015   19/25   Dragoon
-4:02    5765   21/25   Dragoon
-4:02    5765   23/25   Probe
-4:14    6065   24/25   Probe
+4:02    5765   21/25   Probe
+4:02    5767   22/25   Dragoon
+4:14    6067   24/25   Probe
 5:07    7330   25/25   Robotics Facility
 5:07    7330   25/25   Pylon
 5:26    7780   25/33   Probe
-5:39    8080   26/33   Probe
-5:51    8380   27/33   Probe
-6:04    8680   28/33   Probe
-6:04    8680   29/33   Gateway
-6:17    8980   29/33   Probe
-6:29    9280   30/33   Probe
-6:29    9280   31/33   Pylon
-6:29    9280   31/33   Dragoon
+5:39    8082   26/33   Probe
+5:52    8384   27/33   Probe
+6:04    8680   28/33   Gateway
+6:04    8686   28/33   Probe
+6:17    8988   29/33   Probe
+6:29    9280   30/33   Pylon
+6:29    9280   30/33   Dragoon
+6:30    9290   32/33   Probe
 6:48    9730   33/41   Probe
-7:01    10030  34/41   Probe
-7:13    10330  35/41   Probe
-7:26    10630  36/41   Probe
-7:39    10930  37/41   Probe
-7:39    10930  38/41   Observatory
-7:57    11380  38/41   Observer @done(Observatory)  | Clears the mines
-7:57    11380  39/41   Nexus  | Natural, late
+7:01    10032  34/41   Probe
+7:14    10334  35/41   Probe
+7:26    10636  36/41   Probe
+7:39    10930  37/41   Observatory
+7:39    10938  37/41   Probe
+7:57    11380  38/41   Nexus  | Natural, late
+8:00    11451  38/41   Observer @done(Observatory)  | Clears the mines

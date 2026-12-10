@@ -18,34 +18,34 @@ contributor = Build Order Studio | first version | 2026-12-05 | https://github.c
 [steps]
 # time  frame  supply  item  | note
 0:00    0      4/10    SCV
-0:12    300    5/10    SCV
-0:25    600    6/10    SCV
-0:37    900    7/10    SCV
-0:50    1200   8/10    SCV
-0:50    1200   9/10    Supply Depot
-1:03    1500   9/10    SCV
-1:15    1800   10/18   SCV
-1:15    1800   11/18   Barracks
-1:28    2100   11/18   SCV
-1:28    2100   12/18   Refinery
-2:06    3000   12/18   Marine @done(Barracks)
-2:06    3000   13/18   SCV
-2:18    3300   14/18   SCV
-2:31    3600   15/18   SCV
-2:31    3600   16/18   Supply Depot
+0:12    302    5/10    SCV
+0:25    604    6/10    SCV
+0:38    906    7/10    SCV
+0:50    1200   8/10    Supply Depot
+0:50    1208   8/10    SCV
+1:03    1510   9/10    SCV
+1:15    1800   10/18   Barracks
+1:16    1812   10/18   SCV
+1:28    2100   11/18   Refinery
+1:28    2114   11/18   SCV
+2:06    3000   12/18   SCV
+2:06    3002   13/18   Marine @done(Barracks)
+2:18    3302   14/18   SCV
+2:31    3600   15/18   Supply Depot
+2:31    3604   15/18   SCV
 2:32    3626   16/18   Factory
-3:22    4826   16/26   Vulture @done(Factory)  | About 3:40: map control
-3:22    4826   18/26   SCV
-3:35    5126   19/26   SCV
-3:47    5426   20/26   SCV
-4:00    5726   21/26   SCV
-4:00    5726   22/26   Command Center
-4:00    5726   22/26   Machine Shop
-4:00    5726   22/26   Armory
-4:00    5726   22/26   Factory
-4:00    5726   22/26   Supply Depot
+3:22    4826   16/26   SCV
+3:22    4828   17/26   Vulture @done(Factory)  | About 3:40: map control
+3:35    5128   19/26   SCV
+3:48    5430   20/26   SCV
+4:00    5726   21/26   Command Center
+4:00    5726   21/26   Machine Shop
+4:00    5726   21/26   Armory
+4:00    5726   21/26   Factory
+4:00    5726   21/26   Supply Depot
+4:00    5732   21/26   SCV
 4:28    6404   22/34   Factory
-4:50    6926   22/34   Goliath @done(Armory)
+4:50    6928   22/34   Goliath @done(Armory)
 5:27    7793   24/44   Charon Boosters
 6:06    8719   24/44   Terran Vehicle Weapons 1
 6:25    9182   24/44   Goliath

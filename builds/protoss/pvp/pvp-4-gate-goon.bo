@@ -26,39 +26,39 @@ contributor = Build Order Studio | first version | 2026-12-05 | https://github.c
 [steps]
 # time  frame  supply  item  | note
 0:00    0      4/9     Probe
-0:12    300    5/9     Probe
-0:25    600    6/9     Probe
-0:37    900    7/9     Probe
+0:12    302    5/9     Probe
+0:25    604    6/9     Probe
+0:38    906    7/9     Probe
 0:38    920    8/9     Pylon
-0:50    1200   8/9     Probe
-1:03    1500   9/17    Probe
+0:50    1208   8/9     Probe
+1:03    1510   9/17    Probe
 1:05    1562   10/17   Gateway
-1:15    1800   10/17   Probe
-1:28    2100   11/17   Probe
-1:28    2100   12/17   Pylon
-1:40    2400   12/17   Probe
-1:43    2462   13/17   Zealot @done(Gateway)
-1:53    2700   15/25   Probe
-1:53    2700   16/25   Assimilator
-2:06    3000   16/25   Probe
-2:06    3000   17/25   Cybernetics Core
-2:18    3300   17/25   Probe
-2:18    3300   18/25   Zealot
-2:31    3600   20/25   Probe
-2:43    3900   21/25   Probe
-2:43    3900   22/25   Pylon
-2:56    4200   22/25   Probe
-2:56    4200   23/25   Dragoon @done(Cybernetics Core)
-3:09    4500   25/33   Probe
+1:16    1812   10/17   Probe
+1:28    2100   11/17   Pylon
+1:28    2114   11/17   Probe
+1:41    2416   12/17   Probe
+1:46    2533   13/17   Zealot @done(Gateway)
+1:53    2700   15/25   Assimilator
+1:54    2718   15/25   Probe
+2:06    3000   16/25   Cybernetics Core
+2:06    3020   16/25   Probe
+2:18    3300   17/25   Zealot
+2:19    3322   19/25   Probe
+2:32    3624   20/25   Probe
+2:43    3900   21/25   Pylon
+2:44    3926   21/25   Probe
+2:56    4200   22/25   Dragoon @done(Cybernetics Core)
+2:57    4228   24/25   Probe
+3:10    4530   25/33   Probe
 3:36    5152   26/33   Singularity Charge
 3:36    5152   26/33   Probe
 3:55    5615   27/33   Dragoon  | Last Probe
 3:55    5615   29/33   Gateway
 3:55    5615   29/33   Gateway
 3:55    5615   29/33   Gateway
-4:27    6365   29/33   Dragoon
-4:27    6365   31/33   Pylon
-4:34    6541   31/33   Dragoon
+4:27    6365   29/33   Pylon
+4:27    6367   29/33   Dragoon
+4:36    6586   31/33   Dragoon
 4:54    7004   33/41   Dragoon
 5:13    7467   35/41   Dragoon
 5:33    7930   37/41   Dragoon

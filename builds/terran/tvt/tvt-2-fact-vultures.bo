@@ -16,39 +16,39 @@ contributor = Build Order Studio | first version | 2026-12-05 | https://github.c
 [steps]
 # time  frame  supply  item  | note
 0:00    0      4/10    SCV
-0:12    300    5/10    SCV
-0:25    600    6/10    SCV
-0:37    900    7/10    SCV
-0:50    1200   8/10    SCV
-0:50    1200   9/10    Supply Depot
-1:03    1500   9/10    SCV
-1:15    1800   10/18   SCV
-1:15    1800   11/18   Barracks  | One Marine only
+0:12    302    5/10    SCV
+0:25    604    6/10    SCV
+0:38    906    7/10    SCV
+0:50    1200   8/10    Supply Depot
+0:50    1208   8/10    SCV
+1:03    1510   9/10    SCV
+1:15    1800   10/18   Barracks  | One Marine only
+1:16    1812   10/18   SCV
 1:19    1886   11/18   Refinery  | By 1:45
-1:28    2100   11/18   SCV
-1:40    2400   12/18   SCV
-1:53    2700   13/18   SCV
-2:06    3000   14/18   SCV
-2:06    3000   15/18   Supply Depot
-2:06    3000   15/18   Marine @done(Barracks)
+1:28    2114   11/18   SCV
+1:41    2416   12/18   SCV
+1:54    2718   13/18   SCV
+2:06    3000   14/18   Supply Depot
+2:06    3002   14/18   Marine @done(Barracks)
+2:06    3020   15/18   SCV
 2:23    3412   16/18   Factory
-3:13    4612   16/26   Vulture @done(Factory)
-3:13    4612   18/26   Machine Shop
+3:13    4614   16/26   Vulture @done(Factory)
+3:13    4614   18/26   Machine Shop
 3:21    4801   18/26   Factory
 4:12    6001   18/26   Machine Shop @done(Factory)
 4:12    6001   18/26   SCV
-4:24    6301   19/26   SCV
-4:37    6601   20/26   SCV
-4:49    6901   21/26   SCV
-5:02    7201   22/26   SCV
-5:02    7201   23/26   Supply Depot
-5:02    7201   23/26   Ion Thrusters  | First: it takes longer
-5:02    7201   23/26   Spider Mines
-5:02    7201   23/26   Vulture
+4:24    6303   19/26   SCV
+4:37    6605   20/26   SCV
+4:50    6907   21/26   SCV
+5:02    7201   22/26   Supply Depot
+5:02    7201   22/26   Ion Thrusters  | First: it takes longer
+5:02    7201   22/26   Spider Mines
+5:02    7201   22/26   Vulture
+5:02    7209   24/26   SCV
 5:27    7801   25/34   Vulture
 5:27    7801   27/34   SCV
 5:27    7801   28/34   Supply Depot
 5:27    7801   28/34   Vulture
-5:46    8251   30/34   Vulture
-5:46    8251   32/34   Vulture
-6:05    8701   34/42   Vulture  | Attack at six to eight
+5:46    8253   30/34   Vulture
+5:46    8253   32/34   Vulture
+6:05    8705   34/42   Vulture  | Attack at six to eight

@@ -60,17 +60,17 @@ trigger = 2:30 | Nexus without Forge or Cannon
 
 [variation-opponent 3]
 0:00    0      4/9     Probe
-0:12    300    5/9     Probe
-0:25    600    6/9     Probe
-0:37    900    7/9     Probe
+0:12    302    5/9     Probe
+0:25    604    6/9     Probe
+0:38    906    7/9     Probe
 0:38    920    8/9     Pylon
-0:50    1200   8/9     Probe
-1:03    1500   9/17    Probe
-1:15    1800   10/17   Probe
-1:28    2100   11/17   Probe
-1:40    2400   12/17   Probe
-1:53    2700   13/17   Probe
-1:53    2700   14/17   Nexus  | Natural, no Forge, no Cannon
+0:50    1208   8/9     Probe
+1:03    1510   9/17    Probe
+1:16    1812   10/17   Probe
+1:28    2114   11/17   Probe
+1:41    2416   12/17   Probe
+1:53    2700   13/17   Nexus  | Natural, no Forge, no Cannon
+1:54    2718   13/17   Probe
 
 [variation 4 "vs one Cannon" from 9]
 trigger = 2:30 | One Cannon, no Probe at the natural
@@ -81,16 +81,16 @@ trigger = 2:30 | One Cannon, no Probe at the natural
 
 [variation-opponent 4]
 0:00    0      4/9     Probe
-0:12    300    5/9     Probe
-0:25    600    6/9     Probe
-0:37    900    7/9     Probe
+0:12    302    5/9     Probe
+0:25    604    6/9     Probe
+0:38    906    7/9     Probe
 0:38    920    8/9     Pylon
-0:50    1200   8/9     Probe
-1:03    1500   9/17    Probe
-1:15    1800   10/17   Probe
-1:15    1800   11/17   Forge
-1:28    2100   11/17   Probe
-1:40    2400   12/17   Probe
+0:50    1208   8/9     Probe
+1:03    1510   9/17    Probe
+1:15    1800   10/17   Forge
+1:16    1812   10/17   Probe
+1:28    2114   11/17   Probe
+1:41    2416   12/17   Probe
 1:50    2626   13/17   Nexus
 2:01    2883   13/17   Photon Cannon  | The only Cannon
 
@@ -104,16 +104,16 @@ trigger = 2:30 | Two Cannons
 
 [variation-opponent 5]
 0:00    0      4/9     Probe
-0:12    300    5/9     Probe
-0:25    600    6/9     Probe
-0:37    900    7/9     Probe
+0:12    302    5/9     Probe
+0:25    604    6/9     Probe
+0:38    906    7/9     Probe
 0:38    920    8/9     Pylon
-0:50    1200   8/9     Probe
-1:03    1500   9/17    Probe
-1:15    1800   10/17   Probe
-1:15    1800   11/17   Forge
-1:28    2100   11/17   Probe
-1:40    2400   12/17   Probe
+0:50    1208   8/9     Probe
+1:03    1510   9/17    Probe
+1:15    1800   10/17   Forge
+1:16    1812   10/17   Probe
+1:28    2114   11/17   Probe
+1:41    2416   12/17   Probe
 1:50    2626   13/17   Nexus
 2:01    2883   13/17   Photon Cannon
 2:11    3139   13/17   Photon Cannon
@@ -133,14 +133,14 @@ trigger = 2:00 | Two Gateways
 
 [variation-opponent 6]
 0:00    0      4/9     Probe
-0:12    300    5/9     Probe
-0:25    600    6/9     Probe
-0:37    900    7/9     Probe
+0:12    302    5/9     Probe
+0:25    604    6/9     Probe
+0:38    906    7/9     Probe
 0:38    920    8/9     Pylon
-0:50    1200   8/9     Probe
+0:50    1208   8/9     Probe
 1:00    1445   9/17    Gateway
 1:05    1568   9/17    Probe
 1:19    1902   10/17   Gateway
 1:24    2013   10/17   Probe
-1:38    2345   11/17   Zealot
-1:57    2802   13/17   Zealot
+1:41    2416   11/17   Zealot
+2:00    2873   13/17   Zealot

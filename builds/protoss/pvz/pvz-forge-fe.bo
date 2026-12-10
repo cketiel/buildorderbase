@@ -25,10 +25,10 @@ contributor = Build Order Studio | first version | 2026-12-05 | https://github.c
 # time  frame  supply  item  | note
 0:00    0      4/9     Probe
 0:15    358    5/9     Probe
-0:27    643    6/9     Probe  | Queued at 0:24
-0:40    953    7/9     Probe  | Queued between 0:33 and 0:38
+0:27    660    6/9     Probe  | Queued at 0:24
+0:40    962    7/9     Probe  | Queued between 0:33 and 0:38
 0:47    1120   8/9     Pylon  | Natural; the Probe leaves the main at 0:38 and arrives at 0:46, then scouts
-0:53    1262   8/9     Probe
+0:53    1264   8/9     Probe
 1:09    1643   9/17    Probe  | Queued between 1:00 and 1:03
 1:22    1953   10/17   Probe
 1:26    2048   11/17   Forge  | Natural; a second Probe leaves the main at 1:17
@@ -37,37 +37,37 @@ contributor = Build Order Studio | first version | 2026-12-05 | https://github.c
 1:50    2626   13/17   Nexus  | Against Overpool
 2:01    2883   13/17   Photon Cannon
 2:04    2968   13/17   Probe
-2:17    3268   14/17   Probe
+2:17    3270   14/17   Probe
 2:17    3284   15/17   Gateway
-2:29    3568   15/17   Probe
-2:29    3568   16/17   Pylon
-2:42    3868   16/17   Probe
-2:42    3868   17/17   Assimilator
-2:55    4168   17/25   Probe
-2:55    4184   18/25   Cybernetics Core
-3:05    4426   18/34   Probe
-3:07    4468   19/34   Probe
-3:07    4468   20/34   Zealot
+2:29    3568   15/17   Pylon
+2:30    3572   15/17   Probe
+2:42    3868   16/17   Assimilator
+2:42    3874   16/17   Probe
+2:55    4176   17/25   Probe
+2:58    4255   18/25   Cybernetics Core
+3:07    4468   18/34   Zealot
+3:08    4478   20/34   Probe
+3:08    4497   21/34   Probe
 
 [variation 1 "vs 9 Pool" from 10]
 trigger = | Spawning Pool at 9
 1:35    2262   11/17   Probe
 1:48    2572   12/17   Probe
-1:49    2596   13/17   Photon Cannon
-1:52    2667   13/17   Photon Cannon
-1:53    2700   13/17   Probe
-2:06    3000   14/17   Probe
+1:54    2719   13/17   Photon Cannon
+1:54    2719   13/17   Photon Cannon
+2:00    2874   13/17   Probe
+2:13    3176   14/17   Probe
 2:16    3249   15/17   Nexus
 2:25    3471   15/17   Gateway
 2:28    3545   15/17   Probe
 2:34    3684   16/17   Pylon
-2:41    3845   16/17   Probe
+2:41    3847   16/17   Probe
 2:43    3889   17/17   Assimilator
-2:54    4145   17/25   Probe
-3:03    4371   18/25   Cybernetics Core
-3:06    4445   18/25   Probe
-3:19    4745   19/25   Probe
-3:19    4745   20/25   Zealot
+2:54    4149   17/25   Probe
+3:06    4442   18/25   Cybernetics Core
+3:06    4451   18/25   Probe
+3:19    4745   19/25   Zealot
+3:19    4753   21/25   Probe
 
 [variation-opponent 1]
 0:00    0      4/9     Drone
@@ -87,19 +87,19 @@ trigger = | Spawning Pool at 9
 trigger = | Spawning Pool at 12
 1:35    2262   11/17   Probe
 1:48    2572   12/17   Probe
-1:53    2700   13/17   Probe
-2:06    3000   14/17   Probe
-2:06    3000   15/17   Nexus
-2:07    3026   15/17   Photon Cannon
+2:00    2874   13/17   Probe
+2:06    3000   14/17   Nexus
+2:07    3026   14/17   Photon Cannon
+2:13    3176   14/17   Probe
 2:16    3249   15/17   Gateway
-2:19    3323   15/17   Probe
-2:25    3462   16/17   Pylon
-2:32    3623   16/17   Probe
-2:34    3667   17/17   Assimilator
-2:44    3923   17/25   Probe
-2:54    4149   18/25   Cybernetics Core
-2:57    4223   18/25   Probe
-2:57    4223   19/25   Zealot
+2:25    3462   15/17   Pylon
+2:26    3478   15/17   Probe
+2:34    3667   16/17   Assimilator
+2:38    3780   16/17   Probe
+2:51    4082   17/25   Probe
+2:57    4220   18/25   Cybernetics Core
+2:57    4223   18/25   Zealot
+3:04    4384   20/25   Probe
 
 [variation-opponent 2]
 0:00    0      4/9     Drone
@@ -121,22 +121,22 @@ trigger = | Spawning Pool at 12
 trigger = | Hatchery before Pool
 1:35    2262   11/17   Probe
 1:48    2572   12/17   Probe
-1:53    2700   13/17   Probe
-2:06    3000   14/17   Probe
-2:06    3000   15/17   Nexus
-2:18    3300   15/17   Probe
-2:18    3300   16/17   Pylon
-2:31    3600   16/17   Probe
-2:31    3600   17/17   Gateway
-2:43    3900   17/25   Probe
-2:43    3900   18/25   Photon Cannon
-2:56    4200   18/25   Probe
-2:56    4200   19/25   Assimilator
-3:09    4500   19/25   Probe
-3:09    4500   20/25   Cybernetics Core
-3:21    4800   20/34   Probe
-3:21    4800   21/34   Probe
-3:21    4800   22/34   Zealot
+2:00    2874   13/17   Probe
+2:06    3000   14/17   Nexus
+2:13    3176   14/17   Probe
+2:18    3300   15/17   Pylon
+2:26    3478   15/17   Probe
+2:31    3600   16/17   Gateway
+2:38    3780   16/25   Probe
+2:43    3900   17/25   Photon Cannon
+2:51    4082   17/25   Probe
+2:56    4200   18/25   Assimilator
+3:04    4384   18/25   Probe
+3:11    4571   19/25   Cybernetics Core
+3:16    4686   19/25   Probe
+3:21    4800   20/34   Zealot
+3:24    4871   22/34   Probe
+3:29    4988   23/34   Probe
 
 [variation-opponent 3]
 0:00    0      4/9     Drone
@@ -154,11 +154,11 @@ trigger = | Hatchery before Pool
 [variation 4 "vs 4/5/6 Pool" from 10]
 trigger = | Six Zerglings before the first Cannons
 1:19    1886   11/17   Pylon  | Main
-1:40    2400   11/25   Photon Cannon @done(Pylon)  | Covers the Nexus first, the minerals second
 1:44    2492   11/25   Gateway
-2:22    3392   11/25   Zealot @done(Gateway)
-2:47    3992   13/25   Zealot
-2:47    3992   15/25   Nexus  | Only once safe
+1:54    2719   11/25   Photon Cannon @done(Pylon)  | Covers the Nexus first, the minerals second
+2:25    3463   11/25   Zealot @done(Gateway)
+2:47    3992   13/25   Nexus  | Only once safe
+2:50    4065   13/25   Zealot
 
 [variation-opponent 4]
 0:35    834    4/9     Spawning Pool  | 4 Pool
@@ -178,7 +178,7 @@ trigger = | Few Drones, one idle Extractor, Zerglings
 3:06    4431   18/34   Photon Cannon
 3:15    4646   18/34   Photon Cannon  | Four in all; no lone Pylon to snipe
 3:21    4794   18/34   Zealot
-3:46    5394   20/34   Zealot  | Never underestimate a second wave
+3:46    5396   20/34   Zealot  | Never underestimate a second wave
 
 [variation-opponent 5]
 0:00    0      4/9     Drone
@@ -216,9 +216,9 @@ trigger = | Few Drones, one idle Extractor, Zerglings
 trigger = | Gas never stops, early Lair, second Extractor
 4:05    5857   18/34   Stargate @done(Cybernetics Core)  | First priority; Probes may stop
 4:05    5857   18/34   Photon Cannon  | Main
-4:50    6907   18/34   Corsair @done(Stargate)
-4:50    6907   20/34   Photon Cannon  | Main
-4:50    6907   20/34   Photon Cannon  | Main
+4:50    6907   18/34   Photon Cannon  | Main
+4:50    6907   18/34   Photon Cannon  | Main
+4:53    6978   18/34   Corsair @done(Stargate)
 5:23    7709   20/34   Corsair
 
 [variation-opponent 6]
@@ -257,7 +257,7 @@ trigger = | Early Lair, Hydralisk Den after it, no Spire
 2:58    4246   18/25   Photon Cannon
 3:06    4431   18/34   Photon Cannon  | Cover the whole choke and any second entrance
 4:05    5857   18/34   Stargate @done(Cybernetics Core)
-4:50    6907   18/34   Corsair @done(Stargate)  | The Overlords have no cover
+4:53    6978   18/34   Corsair @done(Stargate)  | The Overlords have no cover
 
 [variation-opponent 7]
 0:00    0      4/9     Drone
@@ -296,7 +296,7 @@ trigger = | Early Hydralisk Den, no Lair, few Drones
 3:06    4431   18/34   Photon Cannon
 3:15    4646   18/34   Photon Cannon  | As many as needed, not one more
 4:05    5857   18/34   Stargate @done(Cybernetics Core)
-4:50    6907   18/34   Corsair @done(Stargate)  | Watches his economy
+4:53    6978   18/34   Corsair @done(Stargate)  | Watches his economy
 5:23    7709   20/34   Citadel of Adun
 6:41    9561   20/34   Templar Archives
 
@@ -343,8 +343,8 @@ trigger = | Lair, early Den, an Overlord waiting by the main
 3:06    4431   18/34   Photon Cannon  | Main Nexus
 3:12    4572   18/34   Pylon  | Base edge: early warning
 4:05    5857   18/42   Stargate @done(Cybernetics Core)
-4:50    6907   18/42   Corsair @done(Stargate)  | Snipe the Overlord before it unloads
-4:50    6907   20/42   Zealot  | Blocks the dropped units
+4:50    6907   18/42   Zealot  | Blocks the dropped units
+4:53    6978   20/42   Corsair @done(Stargate)  | Snipe the Overlord before it unloads
 
 [variation-opponent 9]
 0:00    0      4/9     Drone

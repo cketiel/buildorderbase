@@ -22,32 +22,32 @@ contributor = Build Order Studio | first version | 2026-12-05 | https://github.c
 [steps]
 # time  frame  supply  item  | note
 0:00    0      4/10    SCV
-0:12    300    5/10    SCV
-0:25    600    6/10    SCV
-0:37    900    7/10    SCV
-0:50    1200   8/10    SCV
-0:50    1200   9/10    Supply Depot  | Wall
-1:03    1500   9/10    SCV
-1:15    1800   10/18   SCV
-1:15    1800   11/18   Barracks  | Wall
-1:28    2100   11/18   SCV
-1:28    2100   12/18   Refinery
-2:06    3000   12/18   Marine @done(Barracks)
+0:12    302    5/10    SCV
+0:25    604    6/10    SCV
+0:38    906    7/10    SCV
+0:50    1200   8/10    Supply Depot  | Wall
+0:50    1208   8/10    SCV
+1:03    1510   9/10    SCV
+1:15    1800   10/18   Barracks  | Wall
+1:16    1812   10/18   SCV
+1:28    2100   11/18   Refinery
+1:28    2114   11/18   SCV
+2:06    3002   12/18   Marine @done(Barracks)
 2:32    3626   13/18   Factory  | As soon as possible
-3:22    4826   13/18   Machine Shop @done(Factory)
+3:22    4828   13/18   Machine Shop @done(Factory)
 3:30    5015   13/18   Starport @done(Factory)
 3:47    5426   13/18   Vulture @done(Machine Shop)
 4:09    5941   15/18   Spider Mines
 4:09    5941   15/18   Vulture
-4:48    6867   17/18   Ion Thrusters
 4:48    6867   17/18   Supply Depot
+4:59    7142   17/18   Ion Thrusters
 5:13    7467   17/26   Vulture
-5:32    7917   19/26   Vulture
-5:32    7917   21/26   Command Center  | Natural
-5:32    7917   21/26   Control Tower @done(Starport)
+5:32    7917   19/26   Command Center  | Natural
+5:32    7917   19/26   Control Tower @done(Starport)
+5:32    7919   19/26   Vulture
 5:57    8517   21/26   Dropship @done(Control Tower)  | Vultures and Mines into his main
 6:06    8719   23/26   Armory
-6:56    9919   23/36   Terran Vehicle Plating 1 @done(Armory)
+6:56    9921   23/36   Terran Vehicle Plating 1 @done(Armory)
 7:23    10571  23/36   Factory
 8:12    11728  23/36   Valkyrie
 8:32    12191  26/36   Goliath

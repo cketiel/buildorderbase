@@ -24,24 +24,24 @@ contributor = Build Order Studio | first version | 2026-12-05 | https://github.c
 [steps]
 # time  frame  supply  item  | note
 0:00    0      4/10    SCV
-0:12    300    5/10    SCV
-0:25    600    6/10    SCV
-0:37    900    7/10    SCV
+0:12    302    5/10    SCV
+0:25    604    6/10    SCV
+0:38    906    7/10    SCV
 0:38    920    8/10    Supply Depot
-0:50    1200   8/10    SCV
-1:03    1500   9/10    SCV
-1:15    1800   10/18   SCV
-1:15    1800   11/18   Barracks
-1:28    2100   11/18   SCV
-1:28    2100   12/18   Refinery
-2:06    3000   12/18   Marine @done(Barracks)
-2:06    3000   13/18   SCV
-2:18    3300   14/18   SCV
-2:18    3300   15/18   Supply Depot
-2:31    3600   15/18   SCV
+0:50    1208   8/10    SCV
+1:03    1510   9/10    SCV
+1:15    1800   10/18   Barracks
+1:16    1812   10/18   SCV
+1:28    2100   11/18   Refinery
+1:28    2114   11/18   SCV
+2:06    3000   12/18   SCV
+2:06    3002   13/18   Marine @done(Barracks)
+2:18    3300   14/18   Supply Depot
+2:18    3302   14/18   SCV
+2:31    3604   15/18   SCV
 2:32    3626   16/18   Factory
-3:22    4826   16/26   Vulture @done(Factory)  | One or two: threaten a run-by
-3:22    4826   18/26   Starport @done(Factory)
+3:22    4828   16/26   Vulture @done(Factory)  | One or two: threaten a run-by
+3:22    4828   18/26   Starport @done(Factory)
 3:30    5015   18/26   Machine Shop
 4:09    5941   18/26   Spider Mines @done(Machine Shop)
 4:48    6867   18/26   Wraith @done(Starport)  | Scout and snipe Overlords
@@ -56,9 +56,9 @@ contributor = Build Order Studio | first version | 2026-12-05 | https://github.c
 7:14    10339  23/36   Barracks
 7:14    10339  23/36   Barracks
 7:14    10339  23/36   Barracks
-8:04    11539  23/36   Stim Packs @done(Academy)
-8:51    12654  23/36   U-238 Shells
+8:04    11541  23/36   Stim Packs @done(Academy)
 8:51    12654  23/36   Engineering Bay
+8:55    12742  23/36   U-238 Shells
 
 [variation 1 "vs fast Hydralisk Den" from 25]
 trigger = | A fast Den on two bases: a Hydra all-in
@@ -95,11 +95,11 @@ trigger = | A fast Den on two bases: a Hydra all-in
 [variation 2 "vs 2 Hatch Lair, no Den" from 25]
 trigger = | Mutalisks coming
 5:46    8256   20/26   Engineering Bay
-6:24    9156   20/26   Missile Turret @done(Engineering Bay)
-6:24    9156   20/26   Missile Turret
 6:24    9156   20/26   Armory
+6:24    9158   20/26   Missile Turret @done(Engineering Bay)
+6:24    9158   20/26   Missile Turret
 6:25    9182   20/26   Control Tower
-7:14    10356  20/36   Valkyrie @done(Control Tower)
+7:15    10358  20/36   Valkyrie @done(Control Tower)
 8:02    11497  23/36   Valkyrie
 
 [variation-opponent 2]

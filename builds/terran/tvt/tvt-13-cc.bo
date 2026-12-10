@@ -22,61 +22,61 @@ contributor = Build Order Studio | first version | 2026-12-05 | https://github.c
 [steps]
 # time  frame  supply  item  | note
 0:00    0      4/10    SCV
-0:12    300    5/10    SCV
-0:25    600    6/10    SCV
-0:37    900    7/10    SCV
-0:50    1200   8/10    SCV
-0:50    1200   9/10    Supply Depot
-1:03    1500   9/10    SCV
-1:15    1800   10/18   SCV
-1:28    2100   11/18   SCV
-1:40    2400   12/18   SCV
-1:40    2400   13/18   Command Center  | Natural
-1:53    2700   13/18   SCV
-2:06    3000   14/18   SCV
-2:06    3000   15/18   Barracks
-2:06    3000   15/18   Refinery
-2:18    3300   15/18   SCV
-2:18    3300   16/18   Supply Depot
-2:31    3600   16/18   SCV
-2:43    3900   17/26   SCV
-2:56    4200   18/36   SCV
-2:56    4200   19/36   SCV
-2:56    4200   20/36   Marine @done(Barracks)
+0:12    302    5/10    SCV
+0:25    604    6/10    SCV
+0:38    906    7/10    SCV
+0:50    1200   8/10    Supply Depot
+0:50    1208   8/10    SCV
+1:03    1510   9/10    SCV
+1:16    1812   10/18   SCV
+1:28    2114   11/18   SCV
+1:40    2400   12/18   Command Center  | Natural
+1:41    2416   12/18   SCV
+1:54    2718   13/18   SCV
+2:06    3000   14/18   Barracks
+2:06    3000   14/18   Refinery
+2:06    3020   14/18   SCV
+2:18    3300   15/18   Supply Depot
+2:19    3322   15/18   SCV
+2:32    3624   16/18   SCV
+2:44    3926   17/26   SCV
+2:56    4202   18/36   SCV
+2:56    4202   19/36   Marine @done(Barracks)
+2:57    4228   20/36   SCV
 3:10    4526   21/36   Factory
 3:10    4526   21/36   SCV
-3:10    4526   22/36   SCV
-3:10    4526   23/36   Bunker
-3:22    4826   23/36   SCV
-3:22    4826   24/36   SCV
-3:22    4826   25/36   Marine
-4:00    5726   26/36   Starport @done(Factory)
+3:10    4526   22/36   Bunker
+3:10    4530   22/36   SCV
+3:22    4826   23/36   Marine
+3:22    4828   24/36   SCV
+3:22    4832   25/36   SCV
 4:00    5726   26/36   Refinery  | Natural
+4:00    5728   26/36   Starport @done(Factory)
 
 [variation 1 "Flash's 14 CC" from 7]
 trigger = | A walled natural
-1:03    1500   9/10    SCV
-1:15    1800   10/18   SCV
-1:28    2100   11/18   SCV
-1:40    2400   12/18   SCV
-1:53    2700   13/18   SCV
-1:53    2700   14/18   Command Center  | Natural
-2:06    3000   14/18   SCV
-2:06    3000   15/18   Barracks  | Natural wall
-2:18    3300   15/18   SCV
-2:18    3300   16/18   Refinery
-2:18    3300   16/18   Supply Depot  | Natural wall
-2:31    3600   16/18   SCV
-2:43    3900   17/26   SCV
-2:56    4200   18/26   SCV
-3:09    4500   19/36   SCV
-3:09    4500   20/36   Marine @done(Barracks)
+1:03    1510   9/10    SCV
+1:16    1812   10/18   SCV
+1:28    2114   11/18   SCV
+1:41    2416   12/18   SCV
+1:53    2700   13/18   Command Center  | Natural
+1:54    2718   13/18   SCV
+2:06    3000   14/18   Barracks  | Natural wall
+2:06    3020   14/18   SCV
+2:18    3300   15/18   Refinery
+2:18    3300   15/18   Supply Depot  | Natural wall
+2:19    3322   15/18   SCV
+2:32    3624   16/18   SCV
+2:44    3926   17/26   SCV
+2:57    4228   18/26   SCV
+3:09    4500   19/36   Marine @done(Barracks)
+3:09    4502   20/36   SCV
 3:22    4826   21/36   Factory
 3:22    4826   21/36   SCV
 3:22    4826   22/36   SCV
-3:24    4860   23/36   Marine
-3:24    4860   24/36   Bunker  | Finish the wall if needed
-3:35    5126   24/36   SCV
-3:35    5126   25/36   SCV
-3:39    5220   26/36   Marine
-3:39    5220   27/36   Refinery  | Natural
+3:24    4860   23/36   Bunker  | Finish the wall if needed
+3:24    4862   23/36   Marine
+3:35    5128   24/36   SCV
+3:35    5128   25/36   SCV
+3:39    5220   26/36   Refinery  | Natural
+3:39    5224   26/36   Marine

@@ -20,48 +20,48 @@ contributor = Build Order Studio | first version | 2026-12-05 | https://github.c
 [steps]
 # time  frame  supply  item  | note
 0:00    0      4/10    SCV
-0:12    300    5/10    SCV
-0:25    600    6/10    SCV
-0:37    900    7/10    SCV
-0:50    1200   8/10    SCV
-0:50    1200   9/10    Supply Depot
-1:03    1500   9/10    SCV
+0:12    302    5/10    SCV
+0:25    604    6/10    SCV
+0:38    906    7/10    SCV
+0:50    1200   8/10    Supply Depot
+0:50    1208   8/10    SCV
+1:03    1510   9/10    SCV
 1:15    1800   10/18   Barracks
-1:15    1800   10/18   SCV
-1:28    2100   11/18   SCV
-1:40    2400   12/18   SCV
-1:53    2700   13/18   SCV
-1:53    2700   14/18   Supply Depot
-2:06    3000   14/18   Marine @done(Barracks)  | Constant: clear his scouts
-2:06    3000   15/18   SCV
-2:18    3300   16/26   SCV
-2:31    3600   17/26   SCV
-2:43    3900   18/26   SCV
-2:56    4200   19/26   SCV
-2:56    4200   20/26   Command Center  | Natural
-3:09    4500   20/26   SCV
-3:21    4800   21/26   SCV
-3:34    5100   22/26   SCV
-3:34    5100   23/26   Supply Depot
-3:34    5100   23/26   Barracks  | All at once
-3:34    5100   23/26   Barracks
-3:34    5100   23/26   Barracks
-3:46    5400   23/26   SCV
-3:59    5700   24/34   SCV
-4:12    6000   25/44   SCV
-4:12    6000   26/44   SCV
-4:24    6300   27/44   SCV
-4:24    6300   28/44   SCV
-4:37    6600   29/44   SCV
-4:37    6600   30/44   SCV
-4:49    6900   31/44   SCV
-4:49    6900   32/44   SCV
-5:02    7200   33/44   SCV
-5:02    7200   34/44   SCV
-5:02    7200   35/44   Refinery
-5:02    7200   35/44   Supply Depot  | SCVs pause for Marines
-5:02    7200   35/44   Academy
-5:02    7200   35/44   Supply Depot
+1:16    1812   10/18   SCV
+1:28    2114   11/18   SCV
+1:41    2416   12/18   SCV
+1:53    2700   13/18   Supply Depot
+1:54    2718   13/18   SCV
+2:06    3002   14/18   Marine @done(Barracks)  | Constant: clear his scouts
+2:06    3020   15/18   SCV
+2:19    3322   16/26   SCV
+2:32    3624   17/26   SCV
+2:44    3926   18/26   SCV
+2:56    4200   19/26   Command Center  | Natural
+2:57    4228   19/26   SCV
+3:10    4530   20/26   SCV
+3:22    4832   21/26   SCV
+3:34    5100   22/26   Supply Depot
+3:34    5100   22/26   Barracks  | All at once
+3:34    5100   22/26   Barracks
+3:34    5100   22/26   Barracks
+3:35    5134   22/26   SCV
+3:48    5436   23/26   SCV
+4:00    5738   24/34   SCV
+4:12    6002   25/44   SCV
+4:13    6040   26/44   SCV
+4:24    6304   27/44   SCV
+4:26    6342   28/44   SCV
+4:37    6606   29/44   SCV
+4:39    6644   30/44   SCV
+4:50    6908   31/44   SCV
+4:51    6946   32/44   SCV
+5:02    7200   33/44   Refinery
+5:02    7200   33/44   Supply Depot  | SCVs pause for Marines
+5:02    7200   33/44   Academy
+5:02    7200   33/44   Supply Depot
+5:02    7210   33/44   SCV
+5:04    7248   34/44   SCV
 6:06    8726   35/60   Stim Packs @done(Academy)
 6:16    8958   35/60   Medic
 6:25    9189   36/60   Medic
@@ -69,26 +69,26 @@ contributor = Build Order Studio | first version | 2026-12-05 | https://github.c
 6:45    9652   38/60   Medic
 6:45    9652   39/60   Marine  | Two groups and four Medics: break his natural
 6:45    9652   40/60   Marine
-6:54    9871   41/60   Marine
-7:00    10012  42/60   Marine
-7:00    10012  43/60   Marine
-7:04    10102  44/60   Marine
-7:09    10231  45/60   Marine
-7:15    10372  46/60   Marine
-7:15    10372  47/60   Marine
-7:19    10462  48/60   Marine
-7:24    10591  49/60   Marine
-7:30    10732  50/60   Marine
-7:30    10732  51/60   Engineering Bay
-7:30    10732  51/60   Comsat Station
+6:54    9873   41/60   Marine
+7:00    10014  42/60   Marine
+7:00    10014  43/60   Marine
+7:04    10104  44/60   Marine
+7:09    10235  45/60   Marine
+7:15    10376  46/60   Marine
+7:15    10376  47/60   Marine
+7:19    10466  48/60   Marine
+7:25    10597  49/60   Marine
+7:30    10732  50/60   Engineering Bay
+7:30    10732  50/60   Comsat Station
+7:30    10738  50/60   Marine
 
 [variation 1 "vs 2 Hatch: back to 1 Rax FE" from 25]
 trigger = | Early gas before a third Hatchery
-3:34    5100   23/26   Barracks
-3:34    5100   23/26   Refinery
-3:34    5100   23/26   Academy
-3:34    5100   23/26   Engineering Bay
-4:12    6000   23/44   Missile Turret @done(Engineering Bay)
+3:34    5100   22/26   Barracks
+3:34    5100   22/26   Refinery
+3:34    5100   22/26   Academy
+3:34    5100   22/26   Engineering Bay
+4:12    6002   22/44   Missile Turret @done(Engineering Bay)
 
 [variation-opponent 1]
 0:00    0      4/9     Drone

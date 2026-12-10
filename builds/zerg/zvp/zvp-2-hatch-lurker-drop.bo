@@ -71,7 +71,7 @@ contributor = Build Order Studio | first version | 2026-12-05 | https://github.c
 7:19    10470  32/34   Hatchery  | At 32, natural
 7:48    11164  31/34   Pneumatized Carapace
 8:18    11859  31/35   Muscular Augments
-8:47    12553  31/36   Grooved Spines
+9:21    13360  31/36   Grooved Spines
 
 [variation 1 "12 Hatch opening" from 7]
 trigger = | More economy, easier to spot
@@ -93,9 +93,9 @@ trigger = | More economy, easier to spot
 3:28    4959   17/18   Metabolic Boost @gas(100)
 3:47    5422   17/18   Hydralisk Den @pct(50 Lair)  | Hidden
 5:05    7274   16/18   Ventral Sacs @done(Lair)
-6:03    8663   16/18   Pneumatized Carapace
+6:46    9675   16/18   Pneumatized Carapace
 7:21    10515  16/18   Lurker Aspect @gas(200)
-8:19    11904  16/18   Muscular Augments
-9:18    13293  16/18   Grooved Spines
+8:37    12316  16/18   Muscular Augments
 9:18    13293  16/18   Hatchery @min(300)  | Third
 9:18    13293  15/18   Extractor
+9:40    13817  14/18   Grooved Spines

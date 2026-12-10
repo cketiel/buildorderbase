@@ -18,33 +18,33 @@ contributor = Build Order Studio | first version | 2026-12-05 | https://github.c
 [steps]
 # time  frame  supply  item  | note
 0:00    0      4/10    SCV
-0:12    300    5/10    SCV
-0:25    600    6/10    SCV
-0:37    900    7/10    SCV
+0:12    302    5/10    SCV
+0:25    604    6/10    SCV
+0:38    906    7/10    SCV
 0:38    920    8/10    Supply Depot
-0:50    1200   8/10    SCV
-1:03    1500   9/10    SCV
+0:50    1208   8/10    SCV
+1:03    1510   9/10    SCV
 1:05    1562   10/18   Barracks
-1:15    1800   10/18   SCV
+1:16    1812   10/18   SCV
 1:19    1886   11/18   Refinery
-1:28    2100   11/18   SCV
-1:40    2400   12/18   SCV
-1:53    2700   13/18   SCV
-2:06    3000   14/18   SCV
-2:18    3300   15/18   SCV
+1:28    2114   11/18   SCV
+1:41    2416   12/18   SCV
+1:54    2718   13/18   SCV
+2:06    3020   14/18   SCV
+2:19    3322   15/18   SCV
 2:23    3412   16/18   Factory
 2:23    3412   16/18   Supply Depot
 2:23    3412   16/18   Marine @done(Barracks)
-2:31    3600   17/18   SCV
+2:32    3624   17/18   SCV
 3:02    4338   18/26   Factory  | No Machine Shop: Vultures only
 3:52    5538   18/26   Machine Shop @done(Factory)
 3:52    5538   18/26   SCV
-4:05    5838   19/26   SCV
-4:17    6138   20/26   SCV
-4:30    6438   21/26   SCV
-4:30    6438   22/26   Supply Depot
-4:30    6438   22/26   Siege Tank @done(Machine Shop)
-4:30    6438   24/26   Vulture
+4:05    5840   19/26   SCV
+4:17    6142   20/26   SCV
+4:30    6438   21/26   Supply Depot
+4:30    6438   21/26   Siege Tank @done(Machine Shop)
+4:30    6438   23/26   Vulture
+4:30    6444   25/26   SCV
 4:39    6653   26/26   Ion Thrusters  | Or Spider Mines
 5:18    7579   26/34   Siege Tank
 5:18    7579   28/34   Vulture

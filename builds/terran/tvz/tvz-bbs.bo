@@ -18,28 +18,28 @@ contributor = Build Order Studio | first version | 2026-12-05 | https://github.c
 [steps]
 # time  frame  supply  item  | note
 0:00    0      4/10    SCV
-0:12    300    5/10    SCV
-0:25    600    6/10    SCV
-0:37    900    7/10    SCV
+0:12    302    5/10    SCV
+0:25    604    6/10    SCV
+0:38    906    7/10    SCV
 0:44    1059   8/10    Barracks
 1:01    1475   8/10    Barracks  | Before any Depot
 1:13    1753   8/10    Supply Depot
 1:52    2675   8/18    Marine @done(Barracks)  | Constant from both
-1:52    2675   9/18    Marine @done(Barracks)
-2:07    3035   10/18   Marine
-2:07    3035   11/18   Marine
-2:22    3395   12/18   Marine
-2:22    3395   13/18   Marine
-2:22    3395   14/18   Bunker  | At his natural
-2:37    3755   14/18   Marine
-2:37    3755   15/18   Marine
+1:52    2677   9/18    Marine @done(Barracks)
+2:07    3037   10/18   Marine
+2:07    3039   11/18   Marine
+2:22    3395   12/18   Bunker  | At his natural
+2:22    3399   12/18   Marine
+2:22    3401   13/18   Marine
+2:37    3761   14/18   Marine
+2:38    3763   15/18   Marine
 
 [variation 1 "vs fast Pool: retreat" from 8]
 trigger = | Fast Pool: Marines home
 1:52    2675   8/18    Marine @done(Barracks)
-1:52    2675   9/18    Marine @done(Barracks)
-1:52    2675   10/18   SCV
-2:04    2975   11/18   SCV
+1:52    2675   9/18    SCV
+1:52    2677   10/18   Marine @done(Barracks)
+2:05    2977   11/18   SCV
 2:18    3301   12/18   Command Center  | Expand, or tech with a Refinery
 2:27    3523   12/18   Refinery
 

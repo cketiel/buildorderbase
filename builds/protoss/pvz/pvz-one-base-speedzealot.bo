@@ -21,42 +21,42 @@ contributor = Build Order Studio | first version | 2026-12-05 | https://github.c
 [steps]
 # time  frame  supply  item  | note
 0:00    0      4/9     Probe
-0:12    300    5/9     Probe
-0:25    600    6/9     Probe
-0:37    900    7/9     Probe
+0:12    302    5/9     Probe
+0:25    604    6/9     Probe
+0:38    906    7/9     Probe
 0:38    920    8/9     Pylon
-0:50    1200   8/9     Probe
-1:03    1500   9/17    Probe
+0:50    1208   8/9     Probe
+1:03    1510   9/17    Probe
 1:05    1562   10/17   Gateway
-1:15    1800   10/17   Probe
-1:28    2100   11/17   Probe
-1:28    2100   12/17   Assimilator
-1:40    2400   12/17   Probe
-1:43    2462   13/17   Zealot @done(Gateway)
-1:53    2700   15/17   Probe
-1:53    2700   16/17   Pylon
-2:06    3000   16/17   Probe
+1:16    1812   10/17   Probe
+1:28    2100   11/17   Assimilator
+1:28    2114   11/17   Probe
+1:41    2416   12/17   Probe
+1:46    2533   13/17   Zealot @done(Gateway)
+1:53    2700   15/17   Pylon
+1:54    2718   15/17   Probe
+2:06    3020   16/17   Probe
 2:12    3150   17/25   Zealot
-2:18    3300   19/25   Probe
-2:18    3300   20/25   Cybernetics Core
-2:31    3600   20/25   Probe
-2:37    3750   21/25   Zealot
-2:37    3750   23/25   Pylon
-2:43    3900   23/25   Probe
-2:56    4200   24/33   Probe
-3:02    4350   25/33   Dragoon @done(Cybernetics Core)
-3:02    4350   27/33   Citadel of Adun
-3:09    4500   27/33   Probe
-3:21    4800   28/33   Probe
-3:21    4800   29/33   Gateway
-3:34    5100   29/33   Zealot
-3:34    5100   31/33   Pylon
+2:18    3300   19/25   Cybernetics Core
+2:19    3322   19/25   Probe
+2:32    3624   20/25   Probe
+2:37    3750   21/25   Pylon
+2:37    3752   21/25   Zealot
+2:44    3926   23/25   Probe
+2:57    4228   24/33   Probe
+3:02    4350   25/33   Citadel of Adun
+3:02    4354   25/33   Dragoon @done(Cybernetics Core)
+3:10    4530   27/33   Probe
+3:21    4800   28/33   Gateway
+3:22    4832   28/33   Probe
+3:34    5100   29/33   Pylon
+3:34    5106   29/33   Zealot
 3:50    5478   31/33   Leg Enhancements @done(Citadel of Adun)
-3:59    5700   31/41   Zealot
-3:59    5700   33/41   Zealot
-3:59    5700   35/41   Probe
-4:12    6000   36/41   Probe
-4:12    6000   37/41   Pylon
+3:59    5700   31/41   Probe
+3:59    5708   32/41   Zealot
+4:02    5771   34/41   Zealot
+4:12    6000   36/41   Pylon
+4:12    6002   36/41   Probe
 5:07    7330   37/49   Templar Archives
 5:07    7330   37/49   Zealot
 5:07    7330   39/49   Zealot
@@ -66,6 +66,6 @@ contributor = Build Order Studio | first version | 2026-12-05 | https://github.c
 
 [variation 1 "Dark Templars" from 41]
 trigger = | What the scouting shows
-5:46    8256   41/49   Dark Templar @done(Templar Archives)
+5:48    8301   41/49   Dark Templar @done(Templar Archives)
 6:25    9182   43/49   Dark Templar @done(Templar Archives)
 6:25    9182   45/49   Nexus  | During the attack

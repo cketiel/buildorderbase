@@ -18,41 +18,41 @@ contributor = Build Order Studio | first version | 2026-12-05 | https://github.c
 [steps]
 # time  frame  supply  item  | note
 0:00    0      4/10    SCV
-0:12    300    5/10    SCV
-0:25    600    6/10    SCV
-0:37    900    7/10    SCV
-0:50    1200   8/10    SCV
-0:50    1200   9/10    Supply Depot
-1:03    1500   9/10    SCV
-1:15    1800   10/18   SCV
-1:15    1800   11/18   Barracks
-1:28    2100   11/18   SCV
-1:28    2100   12/18   Refinery
-1:40    2400   12/18   SCV
-1:53    2700   13/18   SCV
-2:06    3000   14/18   SCV
-2:06    3000   15/18   Marine @done(Barracks)
+0:12    302    5/10    SCV
+0:25    604    6/10    SCV
+0:38    906    7/10    SCV
+0:50    1200   8/10    Supply Depot
+0:50    1208   8/10    SCV
+1:03    1510   9/10    SCV
+1:15    1800   10/18   Barracks
+1:16    1812   10/18   SCV
+1:28    2100   11/18   Refinery
+1:28    2114   11/18   SCV
+1:41    2416   12/18   SCV
+1:54    2718   13/18   SCV
+2:06    3002   14/18   Marine @done(Barracks)
+2:06    3020   15/18   SCV
 2:32    3626   16/18   Factory
 2:32    3626   16/18   Supply Depot
 2:32    3626   16/18   SCV
-2:44    3926   17/18   SCV
-2:57    4226   18/26   SCV
-3:10    4526   19/26   SCV
-3:22    4826   20/26   SCV
-3:35    5126   21/26   SCV
-3:35    5126   22/26   Vulture @done(Factory)
-3:35    5126   24/26   Command Center
-3:35    5126   24/26   Supply Depot
+2:44    3928   17/18   SCV
+2:57    4230   18/26   SCV
+3:10    4532   19/26   SCV
+3:23    4834   20/26   SCV
+3:35    5126   21/26   Vulture @done(Factory)
+3:35    5126   23/26   Command Center
+3:35    5126   23/26   Supply Depot
+3:35    5136   23/26   SCV
 3:54    5576   24/26   Machine Shop @done(Vulture)
 3:54    5576   24/26   SCV
-4:06    5876   25/34   SCV
-4:19    6176   26/34   SCV
-4:31    6476   27/34   SCV
-4:31    6476   28/34   Factory
-4:31    6476   28/34   Siege Tank @done(Machine Shop)
+4:06    5878   25/34   SCV
+4:19    6180   26/34   SCV
+4:31    6476   27/34   Factory
+4:31    6476   27/34   Siege Tank @done(Machine Shop)
+4:32    6482   29/34   SCV
 4:48    6867   30/34   Spider Mines
 4:48    6867   30/34   Marine
 5:27    7793   31/44   Siege Tank
 6:06    8719   33/44   Siege Tank  | The 3 tank stab: out with 3-5 tanks
 6:06    8719   35/44   Vulture
-6:25    9169   37/44   Vulture
+6:25    9171   37/44   Vulture

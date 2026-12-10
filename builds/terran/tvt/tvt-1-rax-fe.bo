@@ -16,38 +16,38 @@ contributor = Build Order Studio | first version | 2026-12-05 | https://github.c
 [steps]
 # time  frame  supply  item  | note
 0:00    0      4/10    SCV
-0:12    300    5/10    SCV
-0:25    600    6/10    SCV
-0:37    900    7/10    SCV
-0:50    1200   8/10    SCV
-0:50    1200   9/10    Supply Depot
-1:03    1500   9/10    SCV
-1:15    1800   10/18   SCV
-1:15    1800   11/18   Barracks
-1:28    2100   11/18   SCV
-1:40    2400   12/18   SCV  | Scout
-1:53    2700   13/18   SCV
-2:06    3000   14/18   Marine @done(Barracks)
-2:06    3000   15/18   Command Center
-2:06    3000   15/18   Refinery
-2:21    3360   15/18   Marine
-2:21    3360   16/18   Supply Depot
-2:21    3360   16/18   Bunker
+0:12    302    5/10    SCV
+0:25    604    6/10    SCV
+0:38    906    7/10    SCV
+0:50    1200   8/10    Supply Depot
+0:50    1208   8/10    SCV
+1:03    1510   9/10    SCV
+1:15    1800   10/18   Barracks
+1:16    1812   10/18   SCV
+1:28    2114   11/18   SCV
+1:41    2416   12/18   SCV  | Scout
+1:54    2718   13/18   SCV
+2:06    3000   14/18   Command Center
+2:06    3000   14/18   Refinery
+2:06    3002   14/18   Marine @done(Barracks)
+2:21    3360   15/18   Supply Depot
+2:21    3360   15/18   Bunker
+2:21    3364   15/18   Marine
 2:23    3425   16/18   SCV
-2:36    3725   17/18   SCV
-2:49    4025   18/26   SCV
-3:01    4325   19/26   SCV
-3:14    4625   20/26   SCV
-3:14    4625   21/26   Factory
+2:36    3727   17/18   SCV
+2:49    4029   18/26   SCV
+3:01    4331   19/26   SCV
+3:14    4625   20/26   Factory
+3:14    4633   20/26   SCV
 
 [variation 1 "Into 2 Port Wraith (Flash)" from 25]
 trigger = | Natural gas as soon as possible
 3:14    4625   21/26   Refinery  | Natural
-4:04    5825   21/36   Starport @done(Factory)
-4:04    5825   21/36   Starport
+4:04    5827   21/36   Starport @done(Factory)
+4:04    5827   21/36   Starport
 4:13    6033   21/36   Machine Shop
-4:48    6875   21/36   Control Tower @done(Starport)
-4:48    6875   21/36   Wraith
+4:48    6879   21/36   Control Tower @done(Starport)
+4:48    6879   21/36   Wraith
 5:02    7191   23/36   Siege Tank @done(Machine Shop)
 5:31    7885   25/36   Cloaking Field @done(Control Tower)
 5:50    8348   25/36   Wraith
